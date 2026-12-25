@@ -9,7 +9,7 @@ title: Travel and Transport
 .travel-index #trips { --accent: #0e715d; --base: #e9f6f1; --rule: #cfe7de; margin-top: 1.15rem; }
 .travel-index summary { display: flex; position: relative; align-items: center; justify-content: space-between; padding: 0 clamp(1.25rem,4vw,2.1rem); height: clamp(6.6rem,12vw,8.35rem); background: var(--base); color: var(--accent); list-style: none; cursor: pointer; overflow: hidden; }
 .travel-index summary::-webkit-details-marker { display:none; }
-.travel-index summary strong { font-size: clamp(1.6rem,4vw,2rem); line-height: 1.2; letter-spacing: -.035em; }
+.travel-index summary strong { font-size: clamp(1.6rem,4vw,2rem); line-height: 1.2; letter-spacing: .025em; }
 .travel-index summary svg { position:absolute; width: min(52%,24rem); height:100%; bottom:0; right: 12%; pointer-events:none; }
 .travel-index summary::after { content: ''; width: .68rem; height:.68rem; border: solid currentColor; border-width: 0 .15rem .15rem 0; transform: translateY(-20%) rotate(45deg); }
 .travel-index details[open] summary::after { transform: translateY(20%) rotate(225deg); }
@@ -25,10 +25,11 @@ title: Travel and Transport
 .travel-index .entries a:hover b, .travel-index .entries a:focus-visible b { text-decoration:underline; text-underline-offset:.2em; color:var(--accent); }
 .travel-index .dates { color:#536b7b; font-size:.88rem; font-variant-numeric:tabular-nums; white-space:nowrap; }
 .travel-index #annual .dates { font-size:1.1rem; font-weight:700; color:var(--accent); }
-.travel-index .places { display:block; font-size:.92rem; color:#516b73; }
+.travel-index .places { display:block; font-size:.92rem; color:#516b73; text-wrap:pretty; }
 .travel-index .home-link { display:inline-block; margin-top:1.7rem; font-size:.98rem; }
 @media (max-width:38rem) {
   .travel-index summary { height:5.8rem; }
+  .travel-index summary strong { font-size:clamp(1.25rem,6.1vw,1.6rem); }
   .travel-index summary svg { width:46%; right:13%; }
   .travel-index .entries a { grid-template-columns:minmax(0,1fr) 1.25rem; gap:.15rem .5rem; padding:.88rem 0; }
   .travel-index .entries a::after { grid-area:1/2/3/3; }
@@ -40,7 +41,7 @@ title: Travel and Transport
 <div class="travel-index" id="travel-and-transport">
   <details id="annual">
     <summary>
-      <strong>annual</strong>
+      <strong>ANNUAL</strong>
       <svg viewBox="0 0 360 124" preserveAspectRatio="xMidYMax meet" aria-hidden="true" focusable="false">
         <g transform="translate(207 122) rotate(-23)">
           <circle r="100" fill="#cfe5f6"/>
@@ -62,7 +63,7 @@ title: Travel and Transport
   </details>
   <details id="trips">
     <summary>
-      <strong>trips</strong>
+      <strong>TRIPS</strong>
       <svg viewBox="0 0 360 124" preserveAspectRatio="xMidYMax meet" aria-hidden="true" focusable="false">
         <circle cx="225" cy="46" r="27" fill="#efb857"/>
         <path fill="#fff" d="M238 45q3-7 12-6 8-15 20-4 13-1 16 10zM66 41q3-6 9-6 6-12 15-3 10 0 12 9z"/>
@@ -80,17 +81,17 @@ title: Travel and Transport
     </summary>
     <div class="entries">
       <h2>2024</h2>
-      <a href="./20240426UK"><span class="dates"><time datetime="2024-04-26">26 Apr</time> – <time datetime="2024-05-03">03 May</time></span><span><b>United Kingdom</b></span></a>
+      <a href="./20240426UK"><span class="dates"><time datetime="2024-04-26">26 Apr</time> – <time datetime="2024-05-03">03 May</time></span><span><b>United Kingdom</b> <span class="places">London, Reading, Salisbury, Windsor, Swindon, Gloucester, Birmingham, Manchester, Salford, Nottingham, Sheffield, Leeds, Bradford, Glasgow, Edinburgh, York, Peterborough, Cambridge and Oxford</span></span></a>
       <a href="./20240519CN"><span class="dates"><time datetime="2024-05-19">19 May</time> – <time datetime="2024-05-22">22 May</time></span><span><b>China</b> <span class="places">Kashgar and Kizilsu Kyrgyz</span></span></a>
       <a href="./20240621JP"><span class="dates"><time datetime="2024-06-21">21 Jun</time> – <time datetime="2024-06-24">24 Jun</time></span><span><b>Japan</b> <span class="places">Aichi, Gifu, Kanazawa, Takayama and Nagano</span></span></a>
-      <a href="./20240828KR"><span class="dates"><time datetime="2024-08-28">28 Aug</time> – <time datetime="2024-08-31">31 Aug</time></span><span><b>Republic of Korea</b> <span class="places">Mainland</span></span></a>
+      <a href="./20240828KR"><span class="dates"><time datetime="2024-08-28">28 Aug</time> – <time datetime="2024-08-31">31 Aug</time></span><span><b>Republic of Korea</b> <span class="places">Mainland · Suwon, Seoul, Gwangju, Iksan, Gokseong, Jeonju, Gyeongju, Busan, Yangsan and Daegu</span></span></a>
       <a href="./20240927MYS"><span class="dates"><time datetime="2024-09-27">27 Sep</time> – <time datetime="2024-09-29">29 Sep</time></span><span><b>Malaysia</b> <span class="places">Penang, Ipoh and Kuala Lumpur</span></span></a>
-      <a href="./20240930EU"><span class="dates"><time datetime="2024-09-30">30 Sep</time> – <time datetime="2024-10-08">08 Oct</time></span><span><b>Schengen Area</b> <span class="places">France, Switzerland, Belgium and Denmark</span></span></a>
+      <a href="./20240930EU"><span class="dates"><time datetime="2024-09-30">30 Sep</time> – <time datetime="2024-10-08">08 Oct</time></span><span><b>Schengen Area</b> <span class="places">France (Paris, Vincennes and Versailles) · Switzerland (Geneva, Lausanne, Bern, Zurich, Lucerne, Thun, Schaffhausen and Basel) · Belgium (Brussels, Antwerp and Ghent) · Denmark (Copenhagen)</span></span></a>
       <a href="./20241125JP"><span class="dates"><time datetime="2024-11-25">25 Nov</time> – <time datetime="2024-11-27">27 Nov</time></span><span><b>Japan</b> <span class="places">Hiroshima, Okayama and Fukuoka</span></span></a>
-      <a href="./20241202KR"><span class="dates"><time datetime="2024-12-02">02 Dec</time> – <time datetime="2024-12-05">05 Dec</time></span><span><b>Republic of Korea</b> <span class="places">Jeju Island</span></span></a>
+      <a href="./20241202KR"><span class="dates"><time datetime="2024-12-02">02 Dec</time> – <time datetime="2024-12-05">05 Dec</time></span><span><b>Republic of Korea</b> <span class="places">Jeju Island · Seogwipo and Jeju City</span></span></a>
       <h2>2025</h2>
       <a href="./20250101JP"><span class="dates"><time datetime="2025-01-01">01 Jan</time> – <time datetime="2025-01-08">08 Jan</time></span><span><b>Japan</b> <span class="places">Tokyo and Hokkaido</span></span></a>
-      <a href="./20250114ASIA"><span class="dates"><time datetime="2025-01-14">14 Jan</time> – <time datetime="2025-01-26">26 Jan</time></span><span><b>Republic of Korea, China, Laos and Thailand</b></span></a>
+      <a href="./20250114ASIA"><span class="dates"><time datetime="2025-01-14">14 Jan</time> – <time datetime="2025-01-26">26 Jan</time></span><span><b>Republic of Korea, China, Laos and Thailand</b> <span class="places">Seoul, Jinghong (Xishuangbanna), Luang Prabang, Vientiane, Bangkok, Chiang Mai and Nanchang</span></span></a>
       <a href="./20250227CN"><span class="dates"><time datetime="2025-02-27">27 Feb</time> – <time datetime="2025-03-02">02 Mar</time></span><span><b>China</b> <span class="places">Wenzhou and Taizhou</span></span></a>
       <a href="./20250320JP"><span class="dates"><time datetime="2025-03-20">20 Mar</time> – <time datetime="2025-03-24">24 Mar</time></span><span><b>Japan</b> <span class="places">Tottori, Shimane and Saitama</span></span></a>
       <a href="./20250405CN"><span class="dates"><time datetime="2025-04-05">05 Apr</time> – <time datetime="2025-04-07">07 Apr</time></span><span><b>China</b> <span class="places">Linfen and Yuncheng</span></span></a>
@@ -98,7 +99,7 @@ title: Travel and Transport
       <a href="./20250503CN"><span class="dates"><time datetime="2025-05-03">03 May</time> – <time datetime="2025-05-07">07 May</time></span><span><b>China</b> <span class="places">Jiayuguan, Jiuquan and Zhangye</span></span></a>
       <a href="./20250513CN"><span class="dates"><time datetime="2025-05-13">13 May</time> – <time datetime="2025-05-17">17 May</time></span><span><b>China</b> <span class="places">Urumqi, Ili and Kumul</span></span></a>
       <a href="./20250809VN"><span class="dates"><time datetime="2025-08-09">09 Aug</time> – <time datetime="2025-08-10">10 Aug</time></span><span><b>Vietnam</b> <span class="places">Hanoi</span></span></a>
-      <a href="./20250825ME"><span class="dates"><time datetime="2025-08-25">25 Aug</time> – <time datetime="2025-09-07">07 Sep</time></span><span><b>UAE, Egypt and Türkiye</b></span></a>
+      <a href="./20250825ME"><span class="dates"><time datetime="2025-08-25">25 Aug</time> – <time datetime="2025-09-07">07 Sep</time></span><span><b>UAE, Egypt and Türkiye</b> <span class="places">Dubai, Giza, Cairo, Alexandria, Aswan, Abu Simbel, Luxor, Hurghada and Istanbul</span></span></a>
       <a href="./20250913CN"><span class="dates"><time datetime="2025-09-13">13 Sep</time> – <time datetime="2025-09-15">15 Sep</time></span><span><b>China</b> <span class="places">Kunming and Honghe</span></span></a>
       <a href="./20251024CN"><span class="dates"><time datetime="2025-10-24">24 Oct</time> – <time datetime="2025-10-27">27 Oct</time></span><span><b>China</b> <span class="places">Bijie, Guiyang and Qiandongnan</span></span></a>
       <a href="./20251114CN"><span class="dates"><time datetime="2025-11-14">14 Nov</time> – <time datetime="2025-11-19">19 Nov</time></span><span><b>China</b> <span class="places">Tiemenguan, Bayingolin, Hotan and Kashgar</span></span></a>
