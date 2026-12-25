@@ -448,20 +448,6 @@ summary::-webkit-details-marker{display:none}
 .photoViewer{width:min(94vw,1320px);background:#0b223d;color:var(--cream);--hair:#d1e4ff45}
 .photoViewer .dlghead{padding-bottom:.8em;margin-bottom:.8em}
 .fullPhoto{width:100%;height:min(70dvh,840px);background-size:contain}
-.milestones{background:#f8efe2;--blue:#b33d22}
-.milestones .page{grid-template-columns:1.2fr 1fr;gap:5vw}
-.milestones h2{font-size:clamp(32px,min(3.55vw,6.1vh),70px)}
-.milecard{padding:clamp(26px,3vw,60px);box-shadow:0 15px 38px #562b051b;background:#fffcf4;transform:rotate(1.5deg)}
-.milecard>.row:first-child{color:var(--blue);border-bottom:2px solid currentColor;padding-bottom:1.7vh}
-.milecard>.row i{font-size:1.4em}
-.milestep{padding:clamp(12px,2.3vh,32px) 0}
-.milestep+.milestep,.milefoot{border-top:1px dashed var(--hair)}
-.milestep strong{display:block;margin:.18em 0;font-size:clamp(20px,1.9vw,36px);letter-spacing:-.04em}
-.milestep .mono{color:var(--blue)}
-.milestep p{font-size:clamp(14px,1.08vw,21px)}
-.milefoot{padding-top:2vh;line-height:1.3}
-.milefoot strong{font:650 clamp(25px,2.1vw,44px) var(--number);color:var(--blue)}
-.milefoot small{font-size:.64em}
 @media(max-width:800px),(max-aspect-ratio:5/6),(max-height:600px){
  .toTravel{font-size:13px;gap:.36em;min-height:34px}
  .rankline{grid-template-columns:1.6em minmax(7em,47%) 1fr 1.5em auto}
@@ -477,18 +463,8 @@ summary::-webkit-details-marker{display:none}
  .clockplot{min-height:115px;height:19vh;margin:12px 0}
  .clockcard .legend{font-size:12px}
  #hourInfo{font-size:13px;margin-top:1em;padding-top:.85em}
- .milestones .page{grid-template-columns:100%;gap:23px}
  .busy .page{gap:15px}
  .end #souvenir{width:min(65vw,36.5vh)}
- .milecard{width:97%;margin:auto;padding:21px}
- .milestones h2{font-size:clamp(27px,6.4vw,36px)}
- .milestones h2 br{display:none}
- .milestones .jumbo{font-size:clamp(55px,17vw,108px)}
- .milestep{padding:12px 0}
- .milestep strong{font-size:18px}
- .milestep p{font-size:14px;line-height:1.6}
- .milecard>.row:first-child{padding-bottom:10px}
- .milefoot{padding-top:12px}
 }
 @media(max-width:380px){
  .rankline{font-size:12px;grid-template-columns:1.45em 48% 1fr 1.5em auto}
@@ -497,19 +473,102 @@ summary::-webkit-details-marker{display:none}
  .hour b{font-size:10px}
  .dayNote h3{font-size:17px}
  .clockplot{height:16vh;min-height:110px}
- .milestones .lead{font-size:14px;line-height:1.55}
- .milestep{padding:9px 0}
- .milestones h2{font-size:24px}
  .overview .split{gap:9px}
  .overview #years{margin-block:8px}
  .rhythm #bars{height:19vh}
  .end #souvenir{width:min(56vw,34vh)}
  .end .split{gap:8px}
- .milestones .page{gap:14px}
- .milecard{padding:15px}
 }
-@media(min-aspect-ratio:2/1) and (min-height:601px){
- .milecard{padding:1.9vw}
+
+.wk{background:#f8efe2;--wkGreen:#0c5653;--wkRed:#b83f22;--wkPaper:#fffbee;--blue:var(--wkGreen)}
+.wk .page{display:grid;grid-template-columns: .9fr 1.1fr;gap:5.7vw;align-items:center}
+.wk .wkIntro h2{font-size:clamp(34px,min(4.5vw,7.85vh),84px);line-height:1.26;letter-spacing:-.05em}
+.wk h2 em{font:800 1.37em/.8 var(--number);letter-spacing:-.075em;color:var(--wkRed)}
+.wk .lead{max-width:23em;line-height:1.8}
+.wkSum{display:flex;align-items:center;margin-top:clamp(15px,3.8vh,38px);font-size:clamp(14px,1.08vw,21px);line-height:1.2;color:var(--wkGreen)}
+.wkSum strong{font:700 clamp(33px,3.1vw,62px)/1 var(--number);letter-spacing:-.04em;margin-right:.09em}
+.wkSum span+span{border-left:1px solid #205f5655;margin-left:1.85em;padding-left:1.85em}
+.wkRail{width:100%;margin:1.55vh 0 0;max-height:18vh;mask-image:linear-gradient(to right,transparent,#000 7%,#000 93%,transparent);mix-blend-mode:multiply}
+.wkPass{--inset:clamp(19px,2.1vw,42px);position:relative;min-width:0;background:var(--wkPaper);color:var(--wkGreen);border-radius:8px;filter:drop-shadow(0 13px 15px #5928081a) drop-shadow(0 1px 2px #3721071f);overflow:hidden}
+.wkTop,.wkTop strong,.wkMeta{display:flex;justify-content:space-between;align-items:center}
+.wkTop{background:var(--wkGreen);color:#fff7dd;padding:clamp(13px,1.8vh,26px) var(--inset);border-bottom:4px solid #e3aa5b}
+.wkTop strong{gap:.52em;font-size:clamp(17px,1.46vw,30px);letter-spacing:.04em}
+.wkTop span{font-size:clamp(13px,1.02vw,20px);color:#ffefc9}
+.wkPick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:var(--inset);gap:clamp(6px,.65vw,14px)}
+.wkPick button{border:1px solid #32726861;border-radius:4px;background:#f1f3df;min-width:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:.28em;color:var(--wkGreen);font-size:clamp(14px,1.29vw,25px);padding:.5em .7em;position:relative;min-height:clamp(60px,min(5.55vw,9.5vh),111px)}
+.wkPick button span{font:600 clamp(11px,.87vw,16px)/1.22 var(--mono);letter-spacing:.015em}
+.wkPick button b{letter-spacing:.01em;white-space:nowrap;line-height:1.35}
+.wkPick button[aria-pressed=true]{color:#fff9e6;background:var(--wkRed);border-color:var(--wkRed);box-shadow:0 2px 6px #7f291433}
+.wkPick button[aria-pressed=true]:after{content:'';position:absolute;top:.55em;right:.55em;width:.47em;height:.47em;background:var(--wkPaper);border-radius:50%;box-shadow:inset 0 2px 1px #571d1444}
+.wk .wkPick button:hover{opacity:1;transform:translateY(-2px);box-shadow:0 3px 8px #0e4b4930}
+.wk #wkStory{position:relative;border-top:2px dashed #0d55534a;padding:clamp(16px,2.3vh,32px) var(--inset) clamp(18px,2.8vh,42px);display:grid;background:#fff8e4}
+.wk #wkStory:before,.wk #wkStory:after{content:'';width:1.6em;height:1.6em;position:absolute;top:-.88em;left:-.8em;background:#f8efe2;border-radius:50%;box-shadow:inset 0 1px 3px #50271125}
+.wk #wkStory:after{left:auto;right:-.8em}
+.wk #wkStory>div{grid-area:1/1}
+.wk #wkStory>div[hidden]{display:block;visibility:hidden;pointer-events:none}
+.wk .wkMeta{font:600 clamp(13px,1vw,20px)/1.45 var(--mono);color:var(--wkRed);letter-spacing:.04em}
+.wk #wkStory h3{margin:.44em 0 .28em;color:var(--ink);font-size:clamp(21px,1.74vw,34px);letter-spacing:-.02em}
+.wk #wkStory p{font-size:clamp(14px,1.12vw,21px);line-height:1.65}
+@media(min-width:801px) and (max-width:1100px) and (min-aspect-ratio:5/6) and (min-height:601px){
+ .wk .page{gap:3vw;grid-template-columns: .84fr 1.16fr}
+ .wk .wkPick button{padding:.52em .38em}
+ .wk .wkPick button[aria-pressed=true]:after{display:none}
+ .wk .wkPass{--inset:15px}
+ .wk .wkSum span+span{margin-left:1.1em;padding-left:1.1em}
+}
+@media(max-width:800px),(max-aspect-ratio:5/6),(max-height:600px){
+ .wk .page{grid-template-columns:100%;gap:clamp(14px,2.25vh,26px)}
+ .wk .wkIntro{position:relative}
+ .wk .wkIntro h2{font-size:clamp(27px,7.65vw,40px);line-height:1.28}
+ .wk .lead{font-size:clamp(14px,3.7vw,17px);max-width:100%;line-height:1.66;margin-top:10px}
+ .wk .kicker{margin-bottom:10px}
+ .wk .wkRail{position:absolute;right:0;top:3em;width:44%;max-height:none;display:none}
+ .wk .wkSum{font-size:13px;margin-top:13px}
+ .wk .wkSum strong{font-size:28px}
+ .wk .wkSum span+span{margin-left:1.2em;padding-left:1.2em}
+ .wk .wkPass{--inset:clamp(12px,3.8vw,22px)}
+ .wk .wkTop{padding:10px var(--inset);border-bottom-width:3px}
+ .wk .wkTop strong{font-size:16px}
+ .wk .wkTop span,.wk .wkMeta{font-size:12px}
+ .wk .wkPick{gap:5px}
+ .wk .wkPick button{font-size:clamp(13px,3.45vw,18px);min-height:clamp(49px,6.65vh,72px);align-items:center;gap:3px;padding:5px 0}
+ .wk .wkPick button span{font-size:clamp(10px,2.8vw,14px);letter-spacing:0}
+ .wk .wkPick button[aria-pressed=true]:after{display:none}
+ .wk #wkStory{padding:13px var(--inset) 15px}
+ .wk #wkStory:before,.wk #wkStory:after{font-size:12px}
+ .wk #wkStory h3{font-size:19px;margin:.32em 0 .24em}
+ .wk #wkStory p{font-size:14px;line-height:1.6}
+}
+@media(min-width:350px) and (max-aspect-ratio:5/6){
+ .wk .wkRail{display:block;top:3.2em;width:38%;margin:0}
+}
+@media(max-width:360px),(max-height:740px) and (max-width:800px){
+ .wk .page{gap:12px;padding-block:12px}
+ .wk .kicker{margin-bottom:8px}
+ .wk .wkIntro h2{font-size:25px}
+ .wk .wkSum{margin-top:8px}
+ .wk .wkSum strong{font-size:23px}
+ .wk .lead{font-size:13px;margin-top:7px;line-height:1.55}
+ .wk .wkPass{--inset:10px}
+ .wk .wkTop{padding:8px var(--inset)}
+ .wk .wkTop strong{font-size:14px}
+ .wk .wkPick button{font-size:12px;min-height:43px;padding:4px 0}
+ .wk .wkPick button span{font-size:10px}
+ .wk #wkStory{padding:10px 12px}
+ .wk #wkStory h3{font-size:17px}
+ .wk #wkStory p{font-size:13px;line-height:1.55}
+}
+@media(max-width:380px) and (max-height:670px){
+ .wk .wkRail{top:.4em}
+ .wk .page{gap:9px;padding-block:9px}
+ .wk .kicker{display:none}
+ .wk .wkIntro h2{font-size:22px}
+ .wk .wkSum{margin-top:5px}
+ .wk .wkSum strong{font-size:21px}
+ .wk .wkPass{--inset:8px}
+ .wk .wkPick{gap:4px}
+ .wk .wkPick button{min-height:42px}
+ .wk #wkStory{padding:9px 11px}
 }
 </style>
 </head>
@@ -633,21 +692,86 @@ summary::-webkit-details-marker{display:none}
   <div class="postcard"><button id="pcImage" class="postPhoto q0" aria-label="查看照片原比例"><span><i data-icon="fit"></i></span></button><div class="letter"><div class="row"><div class="mono" id="pcdate"></div><div id="stamp"></div></div><div id="words"></div><button id="nextpc" class="link">下一张<i data-icon="arrow"></i></button></div></div>
  </div>
 </section>
-<section class="milestones" aria-label="里程碑">
- <div class="page split">
-  <div>
-   <div class="kicker">里程碑 <span>HALF A MILLION</span></div>
-   <h2>从塔什干回北京，<br>累计里程突破</h2>
-   <div class="jumbo">500,000<small> 公里</small></div>
-   <p class="lead">十月的这趟夜航起飞前，六年累计里程停在 497,551 公里。等到次日清晨落地，数字已经跳到了 501,504。</p>
+<section class="wk" aria-label="周末联票">
+ <div class="page">
+  <div class="wkIntro">
+   <div class="kicker">周末联票 <span>WEEKEND PASS</span></div>
+   <h2>连续 <em>12</em> 个周末，<br>我都坐了火车。</h2>
+   <p class="lead">6 月 20 日，我坐了 23 公里的火车到满洲里。9 月 5 日，最后一段只有 9 公里，车窗外已是南半球的布里斯班。</p>
+   <div class="wkSum"><span><strong>63</strong> 段铁路</span><span><strong>8,796</strong> 公里</span></div>
+   <svg class="wkRail" viewBox="0 0 620 149" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <g id="wkTree"><path fill="#185151" d="M0 0l-7 20h3l-7 12h5l-8 14h12v8h4v-8h12L6 32h5L4 20h3Z"/></g>
+  <pattern id="wkWindows" width="13.5" height="9" patternUnits="userSpaceOnUse" y="71"><rect x="1" y="1" width="10" height="5.6" rx="1.6" fill="#163947"/></pattern>
+  <g id="wkCar">
+   <path fill="#113747" d="M0 69h121v16H0zM6 84h17v4H6zm94 0h17v4h-17z"/>
+   <rect x="1" y="67" width="118" height="17" rx="2.5" fill="#fff9dc"/>
+   <path fill="#d84e2a" d="M1 79h118v4H1z"/>
+   <rect x="8" y="71" width="105" height="7" fill="url(#wkWindows)"/>
+   <path d="M4 71v11m112-11v11" stroke="#647970" stroke-width="1.5"/>
+  </g>
+ </defs>
+ <circle fill="#ee7842" cx="439" cy="50" r="44"/>
+ <path fill="#fff1d2" d="M362 34h75l-18 3h-68zm70 12h108l-14 3h-107z"/>
+ <path fill="#b3c9b8" d="M0 95L47 77 80 74 132 46 154 52 178 39 230 62 267 44 311 60 367 41 402 58 422 53 478 76 536 53 620 76V105H0Z"/>
+ <path fill="#7cac9c" d="M0 120V70L76 54 100 59 141 44 185 63 226 60 268 78 318 67 334 70 381 57 426 68 466 63 533 86 580 52 620 64V124Z"/>
+ <path fill="#397f75" d="M0 71L72 82 110 67 179 82 219 73 254 86 291 79 340 83 417 72 451 80 520 64 555 70 620 37V111H0Z"/>
+ <path fill="#83b9aa" d="M0 97H620V143H0z"/>
+ <path d="M0 119h98m24-10h102m69 5h90m-123 10h34m56 2h93m-134 8h130m-227 3h30m170-31h67m-214 25h58" stroke="#e9e9c9" stroke-width="2"/>
+ <g fill="#163d46"><path d="M0 88h620v8H0Z"/><path d="M94 94h22l-5 6-2 36h-9l-2-36zm124 0h22l-5 6-2 26h-9l-2-26zm124 0h22l-5 6-2 28h-9l-2-28zm124 0h22l-5 6-2 23h-9l-2-23z"/></g>
+ <path d="M0 91h620" stroke="#74998b" stroke-width="1.5"/>
+ <g><use href="#wkCar" x="14"/><use href="#wkCar" x="135"/><use href="#wkCar" x="256"/></g>
+ <path fill="#113747" d="M377 69h97l46 14-10 3h-82l-2 2h-18l-3-3h-28Z"/>
+ <path fill="#fff9dc" d="M378 67h91q12 0 23 5l27 9q5 3-3 3H378Z"/>
+ <rect x="387" y="71" width="78" height="7" fill="url(#wkWindows)"/>
+ <path fill="#153e49" d="M466 69h13q6 0 14 4l9 3h-19q-6 0-17-7Z"/>
+ <path fill="#d74e29" d="M378 79h119l22 4H378z"/>
+ <path d="M265 67l12-9-13-6h17m-153 15 13-9-12-6h17" fill="none" stroke="#1b424c" stroke-width="1.5"/>
+ <path fill="#174e4d" d="M0 100q65 4 131 26l56 8 45 9H0zm620-18q-53 17-92 35l-54 9-64 17h210z"/>
+ <use href="#wkTree" transform="translate(40 43) scale(1.4)"/><use href="#wkTree" transform="translate(65 69) scale(1)"/><use href="#wkTree" transform="translate(83 85) scale(.8)"/>
+ <use href="#wkTree" transform="translate(555 56) scale(1.2)"/><use href="#wkTree" transform="translate(584 27) scale(1.65)"/><use href="#wkTree" transform="translate(528 81) scale(.78)"/>
+ <path d="M214 21q8-2 15 5 5-10 15-12m7 16q6-3 11 2 4-6 11-7m34-15q5-1 9 2 4-6 10-7" stroke="#24485b" stroke-width="2" fill="none" stroke-linecap="round"/>
+</svg>
+
   </div>
-  <div class="milecard">
-   <div class="row"><h3>两次跨过整十万公里</h3><i data-icon="ticket"></i></div>
-   <div class="milestep"><div class="mono">07 &nbsp; / &nbsp; 七月结束</div><strong>还差 39 公里</strong><p>今年的里程停在了 99,961。八月，从庆元往金华的列车载着我跨过了十万公里。</p></div>
-   <div class="milestep"><div class="mono">10 &nbsp; / &nbsp; 塔什干起飞前</div><strong>还差 2,449 公里</strong><p>六年累计里程距离五十万还差这段路。回京途中，飞了约六成就跨过了这条线。</p></div>
-   <div class="row milefoot"><b>六年累计</b><strong>534,351 <small>公里</small></strong></div>
+  <div class="wkPass">
+   <div class="wkTop"><strong><i data-icon="train"></i> 2026 周末联票</strong><span>点选一个周末</span></div>
+   <div class="wkPick" role="group" aria-label="选择周末，查看铁路故事">
+    <button type="button" aria-label="6 月 20 日至 21 日，满洲里" aria-pressed="false" aria-controls="wkStory"><span>06.20–21</span><b>满洲里</b></button>
+<button type="button" aria-label="6 月 27 日至 28 日，兰溪" aria-pressed="false" aria-controls="wkStory"><span>06.27–28</span><b>兰溪</b></button>
+<button type="button" aria-label="7 月 4 日至 5 日，武当山" aria-pressed="false" aria-controls="wkStory"><span>07.04–05</span><b>武当山</b></button>
+<button type="button" aria-label="7 月 11 日至 12 日，苏州" aria-pressed="false" aria-controls="wkStory"><span>07.11–12</span><b>苏州</b></button>
+<button type="button" aria-label="7 月 18 日至 19 日，马鞍山" aria-pressed="true" aria-controls="wkStory"><span>07.18–19</span><b>马鞍山</b></button>
+<button type="button" aria-label="7 月 25 日至 26 日，湛江" aria-pressed="false" aria-controls="wkStory"><span>07.25–26</span><b>湛江</b></button>
+<button type="button" aria-label="8 月 1 日至 2 日，庆元" aria-pressed="false" aria-controls="wkStory"><span>08.01–02</span><b>庆元</b></button>
+<button type="button" aria-label="8 月 8 日至 9 日，昆山" aria-pressed="false" aria-controls="wkStory"><span>08.08–09</span><b>昆山</b></button>
+<button type="button" aria-label="8 月 15 日至 16 日，大邱" aria-pressed="false" aria-controls="wkStory"><span>08.15–16</span><b>大邱</b></button>
+<button type="button" aria-label="8 月 22 日至 23 日，郑州" aria-pressed="false" aria-controls="wkStory"><span>08.22–23</span><b>郑州</b></button>
+<button type="button" aria-label="8 月 29 日至 30 日，北京" aria-pressed="false" aria-controls="wkStory"><span>08.29–30</span><b>北京</b></button>
+<button type="button" aria-label="9 月 5 日至 6 日，布里斯班" aria-pressed="false" aria-controls="wkStory"><span>09.05–06</span><b>布里斯班</b></button>
+   </div>
+   <div id="wkStory" aria-live="polite" aria-atomic="true"><div hidden><div class="wkMeta"><span>第 01 个周末</span><span>铁路 4 段　197 公里</span></div><h3>从北疆到长江边</h3><p>周六傍晚还在满洲里，周日已经沿着长江，坐火车从安庆一路到了芜湖。</p></div>
+<div hidden><div class="wkMeta"><span>第 02 个周末</span><span>铁路 9 段　895 公里</span></div><h3>两次路过义乌</h3><p>从上海出发，绕到横店，又回到义乌。在兰溪下了车，第二天接着往金华走。</p></div>
+<div hidden><div class="wkMeta"><span>第 03 个周末</span><span>铁路 11 段　2,672 公里</span></div><h3>坐得最远的周末</h3><p>周六从金华出发，坐到了武当山脚下。周日又从十堰往回走，最后在黄石上了夜车。</p></div>
+<div hidden><div class="wkMeta"><span>第 04 个周末</span><span>铁路 2 段　165 公里</span></div><h3>来回只用 51 分钟</h3><p>去程在苏州北下车，回程从苏州站出发。两段车程加在一起，还不到一小时。</p></div>
+<div><div class="wkMeta"><span>第 05 个周末</span><span>铁路 13 段　736 公里</span></div><h3>沿着太湖，绕到马鞍山</h3><p>周六坐了 8 段，周日又坐了 5 段。最短的一段，从江宁到南京南，只有 12 公里。</p></div>
+<div hidden><div class="wkMeta"><span>第 06 个周末</span><span>铁路 9 段　465 公里</span></div><h3>往粤西去</h3><p>从白云机场东出发，第一段只坐了 5 公里。这一天的第 9 段，终于坐到了湛江西。</p></div>
+<div hidden><div class="wkMeta"><span>第 07 个周末</span><span>铁路 2 段　606 公里</span></div><h3>今年的第十万公里</h3><p>七月底，全年里程停在 99,961 公里。周日从庆元开往金华，列车驶出 39 公里就凑齐了十万。</p></div>
+<div hidden><div class="wkMeta"><span>第 08 个周末</span><span>铁路 2 段　134 公里</span></div><h3>这次从昆山回来</h3><p>又是一个去苏州的周六。这次从上海站出发，晚上在昆山南上车，23 分钟就回到了上海。</p></div>
+<div hidden><div class="wkMeta"><span>第 09 个周末</span><span>铁路 2 段　206 公里</span></div><h3>在鸟致院换车</h3><p>周六飞到韩国清州，傍晚在鸟致院换了趟火车，夜里抵达大邱。周日又飞回了上海。</p></div>
+<div hidden><div class="wkMeta"><span>第 10 个周末</span><span>铁路 7 段　1,264 公里</span></div><h3>把周日留给夜车</h3><p>周末去了巩义、洛阳和济源。最后从郑州上了夜车，去上海的这段路足足有 998 公里。</p></div>
+<div hidden><div class="wkMeta"><span>第 11 个周末</span><span>铁路 1 段　1,447 公里</span></div><h3>一张票，坐到第二天</h3><p>这周末只坐了一趟火车。周六中午从上海出发，硬卧上过了一夜，周日上午才到北京丰台。</p></div>
+<div hidden><div class="wkMeta"><span>第 12 个周末</span><span>铁路 1 段　9 公里</span></div><h3>最后一段在南半球</h3><p>周六早晨，在布里斯班坐了 9 公里的市郊列车。中午换乘飞机，往圣灵海岸去了。</p></div></div>
   </div>
  </div>
+ <script>
+ (()=>{
+  const pass=document.querySelector('.wkPass'), buttons=[...pass.querySelectorAll('.wkPick button')], stories=pass.querySelector('#wkStory').children;
+  buttons.forEach((b,i)=>b.addEventListener('click',()=>{
+   buttons.forEach((t,j)=>{t.setAttribute('aria-pressed',String(i===j));stories[j].hidden=i!==j});
+  }));
+ })();
+ </script>
 </section>
 <section class="end" aria-label="年度纪念票">
  <div class="page split">
