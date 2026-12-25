@@ -1,5 +1,10 @@
 ## Travel and Transport
 
+<details id="annual" style="margin: 1.25rem 0 2rem;">
+  <summary style="width: fit-content; padding: .55rem 1.25rem; border-radius: .35rem; background: linear-gradient(120deg, #155799, #137c52); color: white; font-weight: 700; cursor: pointer;">annual</summary>
+  <a href="/travel/annual/2026.html" style="display: block; width: fit-content; margin: .75rem 0 0 .4rem; padding: .45rem .9rem; border-left: 3px solid #159957;"><strong>2026</strong> &nbsp; Air &amp; Rail Year in Review</a>
+</details>
+
 **2024**
 
 [26/Apr/2024-03/May/2024: United Kingdom](./20240426UK).
