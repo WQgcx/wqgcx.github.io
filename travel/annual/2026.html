@@ -893,6 +893,17 @@ p,.lead,.mapcontent p,.letter p,.tbody p,.wk .lead,.wk #wkStory p{line-height:1.
 .cards #picks button{display:grid;grid-template-columns:1fr;gap:5px;width:100%;padding:0;background:none;color:var(--ink);box-shadow:none;border-radius:4px;line-height:1.28;white-space:nowrap;font-size:clamp(12px,1.02vw,17px);font-weight:600;outline-offset:1px}
 #picks button>span{display:block;width:100%;height:clamp(44px,min(7.5vh,5.25vw),84px);border:2px solid #fffaf0;border-radius:4px;box-shadow:0 1px 3px #553c2538;background-size:cover;background-position:center}
 .cards #picks button.sel{font-weight:750;color:var(--blue)}
+.cards #picks button b{font-weight:inherit;line-height:1.35;letter-spacing:-.012em}
+.cards #picks button small{font-size:max(11px,.87em);letter-spacing:.01em;font-weight:500;line-height:1.35;color:#465c70;margin-top:-3px}
+.cards #picks button.sel small{color:inherit}
+.cards .pcMeasure{white-space:nowrap}
+.photoViewer #modtitle{text-wrap:balance;line-height:1.35}
+.photoViewer #modtitle span{white-space:nowrap}
+.photoViewer #modtitle span:before{content:" · "}
+@media(max-width:600px){
+ .photoViewer #modtitle span{display:block;color:#cad9e8;font:600 12px/1.35 var(--mono);letter-spacing:.06em;margin-top:3px}
+ .photoViewer #modtitle span:before{content:none}
+}
 #picks button.sel>span{outline:2px solid var(--blue);outline-offset:0}
 .cards #picks button:hover{opacity:1;color:var(--blue)}
 #picks button:hover>span{box-shadow:0 2px 6px #152b4c59}
@@ -1312,12 +1323,13 @@ function hour(h){
 }
 hour(18);
 clock.onclick=e=>{const btn=e.target.closest('.hour');if(btn)hour(+btn.dataset.hour)};
-const cards=[["Italy","26 JAN","MANAROLA","12 minutes after arrival","Ten minutes on the train took me 5 km along the coast from Vernazza to Manarola. We were due in at 15:34. About 12 minutes later, I took this photo of the houses above the sea.","sun","Colorful houses climb the cliffs above Manarola’s harbor."],["Cambodia","05 APR","ANGKOR","Angkor Wat, twice","At 10:27, I had the towers in my frame twice, once against the sky and once in the pool. The next day I flew 1,536 km from Phnom Penh back to Kunming.","sun","The towers of Angkor Wat and a row of palms reflected in the pool."],["Qinghai","14 APR","GOLOG","Snow in April","At 13:16, I walked out onto the apron at Golog Maqên. Behind the plane, the mountains were still white. Ahead of me was my shortest flight of the year, just 282 km to Xining.","plane","Passengers walk toward a Tibet Airlines plane below snow-covered mountains."],["Singapore","02 MAY","SINGAPORE","Five minutes to Malaysia","I flew into Singapore at 08:00 and watched the Supertrees light up that evening. At 22:30, I left Woodlands by train. Five minutes and 2 km later, I was in Malaysia.","train","Looking up into red, blue and violet Supertrees at Gardens by the Bay."],["Vietnam","23 MAY","SE3","20 minutes to Da Nang","At 10:08, this little cove came into view from my train window. I’d left Huế at 07:55. The 103 km ride on the SE3 was due to end in Da Nang at 10:28.","train","A crescent of pale sand tucked between a green headland and blue water."],["Japan","08 JUN","KUMAMOTO","3 minutes after arrival","The Aso Boy! covered the 5 km from Shin-Suizenji to Kumamoto in 8 minutes. Arrival was scheduled for 17:08. At 17:11, I could still see raindrops on the train window.","train","Rain on the window of the Aso Boy! in Kumamoto."],["Australia","09 SEP","SYDNEY","From peaks to harbor","I set out early from Sydney Central for Katoomba, a 220 km round trip by rail. Back by the water at 17:52, I caught the Opera House and Harbour Bridge in the sunset.","plane","Sydney Opera House and the Harbour Bridge in the evening light."],["Xinjiang","21 SEP","KANAS","Between two night trains","Two days after reaching Altay, I photographed this bend in the Kanas River. That night I rode the 760 km back to Urumqi in 9 h 26 min, two minutes faster than on the way out.","train","A turquoise bend in the Kanas River surrounded by green and gold forest."],["Uzbekistan","04 OCT","SAMARKAND","Before leaving Samarkand","At 20:05, the domes of Registan Square glowed turquoise. Long reflections stretched across the paving. My train to Bukhara was still 2 hours and 18 minutes away.","train","The illuminated domes of Registan Square in Samarkand after dark."],["Sichuan","17 NOV","GUANCUNBA","The shorter ride took longer","That morning I’d covered 93 km in 54 minutes. Then it took 2 h 9 min to go just 57 km from Ganluo to Guancunba. At 12:56, I could see the tracks squeezed between the houses and the river.","train","Tracks run between the houses and a green river in a steep gorge at Guancunba."]];
+const cards=[["Manarola","26 JAN","MANAROLA","12 minutes after arrival","Ten minutes on the train took me 5 km along the coast from Vernazza to Manarola. We were due in at 15:34. About 12 minutes later, I took this photo of the houses above the sea.","sun","Colorful houses climb the cliffs above Manarola’s harbor.","Italy","Manarola, Italy"],["Angkor Wat","05 APR","ANGKOR","Angkor Wat, twice","At 10:27, I had the towers in my frame twice, once against the sky and once in the pool. The next day I flew 1,536 km from Phnom Penh back to Kunming.","sun","The towers of Angkor Wat and a row of palms reflected in the pool.","Cambodia","Angkor Wat, Cambodia"],["Golog","14 APR","GOLOG","Snow in April","At 13:16, I walked out onto the apron at Golog Maqên. Behind the plane, the mountains were still white. Ahead of me was my shortest flight of the year, just 282 km to Xining.","plane","Passengers walk toward a Tibet Airlines plane below snow-covered mountains.","China","Golog, Qinghai, China"],["Marina Bay","02 MAY","SINGAPORE","Five minutes to Malaysia","I flew into Singapore at 08:00 and watched the Supertrees light up that evening. At 22:30, I left Woodlands by train. Five minutes and 2 km later, I was in Malaysia.","train","Looking up into red, blue and violet Supertrees at Gardens by the Bay.","Singapore","Marina Bay, Singapore"],["Da Nang","23 MAY","SE3","20 minutes to Da Nang","At 10:08, this little cove came into view from my train window. I’d left Huế at 07:55. The 103 km ride on the SE3 was due to end in Da Nang at 10:28.","train","A crescent of pale sand tucked between a green headland and blue water.","Vietnam","Da Nang, Vietnam"],["Kumamoto","08 JUN","KUMAMOTO","3 minutes after arrival","The Aso Boy! covered the 5 km from Shin-Suizenji to Kumamoto in 8 minutes. Arrival was scheduled for 17:08. At 17:11, I could still see raindrops on the train window.","train","Rain on the window of the Aso Boy! in Kumamoto.","Japan","Kumamoto, Japan"],["Sydney","09 SEP","SYDNEY","From peaks to harbor","I set out early from Sydney Central for Katoomba, a 220 km round trip by rail. Back by the water at 17:52, I caught the Opera House and Harbour Bridge in the sunset.","plane","Sydney Opera House and the Harbour Bridge in the evening light.","Australia","Sydney, Australia"],["Kanas","21 SEP","KANAS","Between two night trains","Two days after reaching Altay, I photographed this bend in the Kanas River. That night I rode the 760 km back to Urumqi in 9 h 26 min, two minutes faster than on the way out.","train","A turquoise bend in the Kanas River surrounded by green and gold forest.","China","Kanas, Xinjiang, China"],["Samarkand","04 OCT","SAMARKAND","Before leaving Samarkand","At 20:05, the domes of Registan Square glowed turquoise. Long reflections stretched across the paving. My train to Bukhara was still 2 hours and 18 minutes away.","train","The illuminated domes of Registan Square in Samarkand after dark.","Uzbekistan","Samarkand, Uzbekistan"],["Guancunba","17 NOV","GUANCUNBA","The shorter ride took longer","That morning I’d covered 93 km in 54 minutes. Then it took 2 h 9 min to go just 57 km from Ganluo to Guancunba. At 12:56, I could see the tracks squeezed between the houses and the river.","train","Tracks run between the houses and a green river in a steep gorge at Guancunba.","China","Guancunba, Sichuan, China"]];
 let shown=0;
 const strip=$('#picks');
-strip.innerHTML=cards.map(([place,date],i)=>`<button data-card="${i}" aria-label="${place}, ${date}" aria-controls="words"><span aria-hidden="true" class="thumb${i}"></span>${place}</button>`).join('');
+strip.innerHTML=cards.map(([place,date,,,,,,country,address],i)=>`<button data-card="${i}" aria-label="${address}, ${date}" aria-controls="words"><span aria-hidden="true" class="thumb${i}"></span><b>${place}</b><small>${country}</small></button>`).join('');
 const picks=[...strip.children];
-$('#words').innerHTML=cards.map(c=>`<div hidden><h3>${c[3]}</h3><p>${c[4]}</p></div>`).join('');
+const keepUnits=text=>text.replace(/\b(?:[Aa]t \d\d:\d\d|\d[\d,]* (?:h \d+ min|hours? and \d+ minutes?|km|minutes?|hours?))\b/g,'<span class="pcMeasure">$&</span>');
+$('#words').innerHTML=cards.map(c=>`<div hidden><h3>${keepUnits(c[3])}</h3><p>${keepUnits(c[4])}</p></div>`).join('');
 function revealCard(instant=false){
  const t=picks[shown];
  if(!t.offsetWidth||strip.scrollWidth<=strip.clientWidth)return;
@@ -1328,9 +1340,9 @@ function revealCard(instant=false){
 }
 function postcard(index){
  shown=(index+cards.length)%cards.length;
- const [place,date,loc,title,body,symbol,alt]=cards[shown];
+ const [,date,loc,,,symbol,alt,,address]=cards[shown];
  $('#pcImage').className='postPhoto q'+shown;
- $('#pcImage').setAttribute('aria-label','Enlarge photo from '+place+'. '+alt);
+ $('#pcImage').setAttribute('aria-label','Enlarge photo from '+address+'. '+alt);
  $('#stamp').innerHTML=icon(symbol)+loc;
  $('#pcdate').textContent=date+' 2026';
  $('#pcIndex').textContent=pad(shown+1)+' / '+cards.length;
@@ -1351,13 +1363,14 @@ strip.addEventListener('keydown',e=>{
  picks[shown].focus({preventScroll:true});
 });
 function viewPostcard(){
- const [place,date,,,,,alt]=cards[shown];
- const caption=place+' · '+date+' 2026';
+ const [,date,,,,,alt,,address]=cards[shown];
  if(!modal.open){
-  show('photoViewer',caption,`<div class="fullPhoto" role="img"></div><div class="pcViewerNav"><button aria-label="Previous photo">${icon('back')}</button><span class="mono" aria-live="polite"></span><button aria-label="Next photo">${icon('arrow')}</button></div>`);
+  show('photoViewer',address,`<div class="fullPhoto" role="img"></div><div class="pcViewerNav"><button aria-label="Previous photo">${icon('back')}</button><span class="mono" aria-live="polite"></span><button aria-label="Next photo">${icon('arrow')}</button></div>`);
   $$('.pcViewerNav button').forEach((b,i)=>b.onclick=()=>shiftPhoto(i?1:-1));
  }
- $('#modtitle').textContent=caption;
+ const stampDate=document.createElement('span');
+ stampDate.textContent=date+' 2026';
+ $('#modtitle').replaceChildren(address,stampDate);
  $('.photoViewer .fullPhoto').className='fullPhoto q'+shown;
  $('.photoViewer .fullPhoto').setAttribute('aria-label',alt);
  $('.pcViewerNav span').textContent=$('#pcIndex').textContent;
