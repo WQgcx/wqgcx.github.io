@@ -919,9 +919,14 @@ p,.lead,.mapcontent p,.letter p,.tbody p,.wk .lead,.wk #wkStory p{line-height:1.
 .pcLinks .link{min-height:32px;gap:.45em}
 #prevpc{color:#455d74;font-weight:600}
 #prevpc:hover i{transform:translateX(-3px)}
-.pcViewerNav{display:flex;gap:22px;align-items:center;justify-content:center;margin-top:8px}
+.photoViewer #modbody{display:flex;flex-direction:column;min-height:0;overflow:clip}
+.pcViewerNav{display:flex;flex:none;gap:22px;align-items:center;justify-content:center;margin-top:8px}
 .pcViewerNav button{width:42px;height:38px;font-size:20px}
-.photoViewer .fullPhoto{height:min(88dvh - 175px,69vw - 22px,840px)}
+.pcViewerNav button:focus-visible{outline-offset:-3px}
+.pcViewerNav button:active:not(:disabled){transform:none}
+.pcViewerNav button i{transition:transform .2s}
+.pcViewerNav button:active i{transform:translateY(2px)}
+.photoViewer .fullPhoto{min-height:0;height:min(88dvh - 175px,69vw - 22px,840px)}
 #pcImage.q9,#picks .thumb9{background-position:center 87%}
 #pcImage.q1{background-position:center 60%}
 .photoViewer .dlghead h3{font-size:clamp(16px,2vw,22px)}
