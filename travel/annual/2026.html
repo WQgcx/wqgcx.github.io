@@ -192,7 +192,9 @@ h1{font:900 min(15vw,24vh)/.95 Arial,sans-serif;letter-spacing:-.078em;margin:.0
 .mapmeta{font-size:clamp(13px,.95vw,18px);color:var(--sub);padding:1.1vh 0 1.6vh}
 .mapcard>.row{border-top:1px dashed var(--hair)}
 .mapcard button{min-height:44px}
-.maparea{position:relative}
+.maparea{position:relative;min-width:0}
+/* Keep the high-DPI backing store out of the grid's intrinsic sizing. */
+#earth{position:absolute;inset:0;display:block;width:100%;height:100%}
 #map{position:relative;overflow:hidden;height:clamp(390px,58vh,815px);background:#0b2947;border-radius:8px;touch-action:none;cursor:grab}
 #map:active{cursor:grabbing}
 #plane{position:absolute;top:0;left:0;line-height:0;pointer-events:none;color:#fff4ce;font-size:19px;filter:drop-shadow(0 1px 3px #502300aa)}
@@ -812,9 +814,19 @@ const airports=Object.keys(ports).map(k=>{
 const loc=p=>[mw/2+panX+p[0]*scale,mh/2+panY+(p[1]+11)*scale];
 const alias={PEK:'北京首都',PKX:'北京大兴',HND:'东京羽田',KUL:'吉隆坡',SYD:'悉尼',FCO:'罗马',MXP:'米兰',PVG:'上海浦东',PPP:'圣灵海岸',PRG:'布拉格',TAS:'塔什干',URC:'乌鲁木齐',KMG:'昆明',XMN:'厦门',HLD:'海拉尔',KTI:'金边',SGN:'胡志明市',BNE:'布里斯班',CAN:'广州',YIN:'伊宁',GMP:'首尔金浦',TNA:'济南',XSP:'实里达',GMO:'果洛'};
 function resizeMap(){
- if(page!==4)return;mw=map.clientWidth;mh=map.clientHeight;
- const pr=Math.min(3,window.devicePixelRatio||1);cv.width=Math.round(mw*pr);cv.height=Math.round(mh*pr);
- ctx.setTransform(pr,0,0,pr,0,0);draw();
+ if(page!==4)return;
+ const w=map.clientWidth,h=map.clientHeight;
+ if(!w||!h)return;
+ if(mw&&mh&&zoom>1){
+  const ratio=Math.min(w/173,h/109)/Math.min(mw/173,mh/109);
+  panX*=ratio;panY*=ratio;
+ }
+ mw=w;mh=h;clampPan();
+ const pr=Math.min(3,window.devicePixelRatio||1,8192/Math.max(w,h),Math.sqrt(12000000/(w*h)));
+ const bw=Math.max(1,Math.round(w*pr)),bh=Math.max(1,Math.round(h*pr));
+ if(cv.width!==bw)cv.width=bw;
+ if(cv.height!==bh)cv.height=bh;
+ ctx.setTransform(bw/w,0,0,bh/h,0,0);draw();
 }
 function resetView(){zoom=1;panX=panY=0;$('#eastAsia').textContent='放大东亚';draw()}
 $('#eastAsia').onclick=()=>{
@@ -899,7 +911,9 @@ map.onpointerup=e=>{
  let near=pts.map(([k,a,b])=>[k,Math.hypot(x-a,y-b)]).sort((a,b)=>a[1]-b[1])[0];
  if(near&&near[1]<15)selectPort(near[0],false)
 };
-new ResizeObserver(resizeMap).observe(map);
+if(window.ResizeObserver)new ResizeObserver(resizeMap).observe(map);
+window.addEventListener('resize',resizeMap);
+cv.addEventListener('contextrestored',resizeMap);
 selectPort(selected);
 
 const art=new Image(),pass=$('#souvenir'),paint=pass.getContext('2d');
