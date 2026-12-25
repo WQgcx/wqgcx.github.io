@@ -24,7 +24,7 @@ title: Travel and Transport
 .travel-index .entries a:hover { text-decoration:none; }
 .travel-index .entries a:hover b, .travel-index .entries a:focus-visible b { text-decoration:underline; text-underline-offset:.2em; color:var(--accent); }
 .travel-index .dates { color:#536b7b; font-size:.88rem; font-variant-numeric:tabular-nums; white-space:nowrap; }
-.travel-index #annual .dates { font-size:1.1rem; font-weight:700; color:var(--accent); }
+.travel-index #annuals .dates { font-size:1.1rem; font-weight:700; color:var(--accent); }
 .travel-index .places { display:block; font-size:.92rem; color:#516b73; text-wrap:pretty; }
 .travel-index .home-link { display:inline-block; margin-top:1.7rem; font-size:.98rem; }
 @media (max-width:38rem) {
@@ -39,9 +39,9 @@ title: Travel and Transport
 </style>
 
 <div class="travel-index" id="travel-and-transport">
-  <details id="annual">
+  <details id="annuals">
     <summary>
-      <strong>ANNUAL</strong>
+      <strong>ANNUALS</strong>
       <svg viewBox="0 0 360 124" preserveAspectRatio="xMidYMax meet" aria-hidden="true" focusable="false">
         <g transform="translate(207 122) rotate(-23)">
           <circle r="100" fill="#cfe5f6"/>
