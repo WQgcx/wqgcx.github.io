@@ -22,7 +22,7 @@ h1,h2,h3,p,figure{margin:0}
 h1,h2,h3{font:400 1em/1.04 var(--serif);letter-spacing:-.043em;text-wrap:balance}
 .back{transform:rotate(180deg)}.up{transform:rotate(-90deg)}.down{transform:rotate(90deg)}
 .wrap{width:var(--wrap);margin:auto}
-.link,.over,.explore,.changer,.switches,.count,.caption,.tripline,.rail,.miniall,.minimark,.brand{display:flex;align-items:center}
+.link,.over,.explore,.changer,.count,.caption,.tripline,.rail,.miniall,.minimark,.brand{display:flex;align-items:center}
 .link,.over,.count,.miniall,.tripline,.caption small,.time,.hint,#fraction,.fullcaption #position{font:600 11px/1.45 var(--sans);letter-spacing:.155em;text-transform:uppercase}
 .over{gap:14px;letter-spacing:.19em}
 .link{gap:12px;padding:12px 0;letter-spacing:.14em}
@@ -121,14 +121,18 @@ h3{font-size:clamp(40px,4vw,75px)}
 .bleed .pic:after{content:"";position:absolute;inset:0;background:linear-gradient(15deg,#061813b0,transparent 49%);pointer-events:none}
 .bleedtext{position:absolute;bottom:11%;left:calc((100% - var(--wrap))/2);pointer-events:none}
 .bleed h3{font-size:clamp(55px,6vw,114px);margin-top:17px}
-.reelhead,.comparefoot,.gallerybar,.viewerbar,footer .wrap{display:flex;align-items:center;justify-content:space-between}
-.reelhead{margin-bottom:36px}
+.comparefoot,.gallerybar,.viewerbar,footer .wrap{display:flex;align-items:center;justify-content:space-between}
+.reelhead{margin-bottom:36px;scroll-margin-top:clamp(22px,5vh,60px)}
 .reelhead h3,.trainheading h3{margin-top:.34em}
-.switches{gap:12px}
-.switches .circle:hover:not(:disabled),.gallerybar .circle:hover{color:var(--paper);background:var(--ink)}
-.switches button:disabled{opacity:.34;cursor:default}
+.gallerybar .circle:hover{color:var(--paper);background:var(--ink)}
 .reel{display:flex;gap:var(--gap);padding-inline:calc((100% - var(--wrap))/2);scroll-padding-inline:calc((100% - var(--wrap))/2);overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none;margin-bottom:var(--pad)}
 .reel::-webkit-scrollbar{display:none}
+.reel{-webkit-user-select:none;user-select:none;cursor:grab}
+.reel .pic,.reel img{cursor:inherit;-webkit-user-drag:none}
+.reel.mouse{scroll-snap-type:none}
+.reel.dragging{cursor:grabbing}
+.reel.dragging .pic img{transform:none}
+.reel.dragging .pic>svg{opacity:0}
 .reel figure{flex:0 0 min(41vw,590px);scroll-snap-align:start}
 .reel figure:nth-child(even){flex-basis:min(33vw,493px)}
 .reel .pic{height:min(32vw,455px)}
@@ -286,8 +290,7 @@ h1{font-size:min(23.6vw,129px);margin-left:-.03em}.seal{width:.21em;left:calc(10
 .bleed .pic{min-height:390px;height:58svh}
 .bleed .pic img{object-position:63% center}
 .bleedtext{max-width:80%;bottom:8%}.bleed h3{font-size:12vw;margin-top:8px}
-.reelhead{margin-bottom:24px;align-items:flex-end}.reelhead h3{font-size:8.6vw}
-.switches{gap:6px}.switches .circle{width:36px;height:36px}
+.reelhead{margin-bottom:24px}.reelhead h3{font-size:8.6vw}
 .reel{margin-bottom:48px}.reel figure,.reel figure:nth-child(even){flex-basis:76vw}.reel .pic{height:57vw}
 .compare{aspect-ratio:.93}.divider span{width:44px;height:44px}
 .comparefoot{margin-top:17px}.comparefoot button{font-size:20px;gap:8px}.comparefoot small{font-size:10px}.comparefoot .hint{display:none}
@@ -316,7 +319,7 @@ footer .wrap{display:grid;grid-template-columns:1fr 1fr;row-gap:30px}footer .lin
 }
 @media(max-width:365px){
 .miniall{display:none}.days a{font-size:10.5px}#where{display:none}.mast .all svg{display:none}
-.switches .circle{width:32px;height:32px}.reelhead h3{font-size:8vw}
+.reelhead h3{font-size:8vw}
 }
 @media(max-height:520px) and (orientation:landscape){
 .cover{height:100svh;min-height:320px}.mast{height:60px}.brand span{display:none}.coverfoot{bottom:14px}h1{font-size:21svh}.headline{top:49%}.headline p{font-size:6svh}.country{font-size:10px}
@@ -400,7 +403,7 @@ footer .wrap{display:grid;grid-template-columns:1fr 1fr;row-gap:30px}footer .lin
  </div>
  <div class="bleed"><a class="pic" data-n="80" href="../../travel_static/20251101CN_photos/SC_14.avif"><img src="../../travel_static/20251101CN_photos/SC_14.avif" alt="Water sliding down the rocks beside the path." width="2100" height="1575" loading="lazy" decoding="async"><svg class="expand" aria-hidden="true"><use href="#expand"/></svg></a><div class="bleedtext"><span class="over">15:55 &nbsp; / &nbsp; Jiuzhaigou</span><h3>Pearl Shoal Waterfall</h3></div></div>
  <div class="wrap">
-  <div class="reelhead"><div><span class="over tinted">Late afternoon</span><h3>Along the water</h3></div><div class="switches"><button class="circle" id="reelBack" aria-label="Scroll photographs left"><svg class="back" aria-hidden="true"><use href="#arrow"/></svg></button><button class="circle" id="reelNext" aria-label="Scroll photographs right"><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></button></div></div>
+  <div class="reelhead" id="along-the-water"><span class="over tinted">Late afternoon</span><h3>Along the water</h3></div>
  </div>
  <div class="reel" tabindex="0" aria-label="Afternoon photographs" role="region"><figure><a class="pic" data-n="87" href="../../travel_static/20251101CN_photos/SC_15.avif"><img src="../../travel_static/20251101CN_photos/SC_15.avif" alt="The falls stretch almost from one side of the frame to the other." width="1900" height="1425" loading="lazy" decoding="async"><svg class="expand" aria-hidden="true"><use href="#expand"/></svg></a><figcaption class="caption"><small>16:24</small> Nuorilang Waterfall</figcaption></figure><figure><a class="pic" data-n="91" href="../../travel_static/20251101CN_photos/SC_16.avif"><img src="../../travel_static/20251101CN_photos/SC_16.avif" alt="Two mountains and their reflections meet in the middle of the lake." width="2240" height="1679" loading="lazy" decoding="async"><svg class="expand" aria-hidden="true"><use href="#expand"/></svg></a><figcaption class="caption"><small>16:49</small> Shuzheng Valley</figcaption></figure><figure><a class="pic" data-n="92" href="../../travel_static/20251101CN_photos/SC_17.avif"><img src="../../travel_static/20251101CN_photos/SC_17.avif" alt="A red tree leans out over the blue." width="1494" height="1120" loading="lazy" decoding="async"><svg class="expand" aria-hidden="true"><use href="#expand"/></svg></a><figcaption class="caption"><small>16:53</small> Shuzheng Valley</figcaption></figure><figure><a class="pic" data-n="95" href="../../travel_static/20251101CN_photos/SC_18.avif"><img src="../../travel_static/20251101CN_photos/SC_18.avif" alt="A single branch against ripples of open water." width="1330" height="998" loading="lazy" decoding="async"><svg class="expand" aria-hidden="true"><use href="#expand"/></svg></a><figcaption class="caption"><small>16:53</small> Shuzheng Valley</figcaption></figure><figure><a class="pic" data-n="107" href="../../travel_static/20251101CN_photos/SC_19.avif"><img src="../../travel_static/20251101CN_photos/SC_19.avif" alt="The last falls under a canopy of gold." width="1197" height="897" loading="lazy" decoding="async"><svg class="expand" aria-hidden="true"><use href="#expand"/></svg></a><figcaption class="caption"><small>17:26</small> Shuzheng Valley</figcaption></figure></div>
  <div class="wrap"><figure class="wide"><a class="pic" data-n="109" href="../../travel_static/20251101CN_photos/SC_20.avif"><img src="../../travel_static/20251101CN_photos/SC_20.avif" alt="A chain of blue lakes separated by bands of trees." width="1900" height="1069" loading="lazy" decoding="async"><svg class="expand" aria-hidden="true"><use href="#expand"/></svg></a><figcaption class="caption"><small>17:29</small> Shuzheng Valley from above</figcaption></figure></div>
@@ -485,12 +488,37 @@ function stepReel(direction){
  let next=direction>0?coords.find(v=>v>reel.scrollLeft+5):coords.reverse().find(v=>v<reel.scrollLeft-5);
  reel.scrollTo({left:next??(direction>0?reel.scrollWidth:0),behavior:smooth()});
 }
-function reelControls(){
- $('#reelBack').disabled=reel.scrollLeft<2;
- $('#reelNext').disabled=reel.scrollLeft+reel.clientWidth>=reel.scrollWidth-2;
+// Keep touch scrolling native. Mouse drags track the pointer even outside the strip.
+let drag=null,dragged=false;
+reel.addEventListener('dragstart',e=>e.preventDefault());
+reel.addEventListener('pointerdown',e=>{
+ if(!e.isPrimary)return;
+ dragged=false;
+ reel.classList.toggle('mouse',e.pointerType==='mouse');
+ if(e.pointerType!=='mouse'||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+ const origin=e.target.closest('.pic')||reel;
+ origin.setPointerCapture(e.pointerId);
+ drag={id:e.pointerId,x:e.clientX,left:reel.scrollLeft};
+ reel.classList.add('dragging');
+});
+reel.addEventListener('pointermove',e=>{
+ if(!drag||drag.id!==e.pointerId)return;
+ const distance=e.clientX-drag.x;
+ if(!dragged&&Math.abs(distance)<5)return;
+ dragged=true;
+ reel.scrollLeft=drag.left-distance;
+});
+function release(e){
+ if(!drag||(e.pointerId!==undefined&&e.pointerId!==drag.id))return;
+ drag=null;
+ reel.classList.remove('dragging');
 }
-$('#reelBack').onclick=()=>stepReel(-1);$('#reelNext').onclick=()=>stepReel(1);
-reel.addEventListener('scroll',reelControls,{passive:true});reelControls();
+for(const name of ['pointerup','pointercancel','lostpointercapture'])reel.addEventListener(name,release);
+window.addEventListener('blur',release);
+// A click can still follow pointerup on a captured link. Keep keyboard activation intact.
+reel.addEventListener('click',e=>{
+ if(dragged&&e.detail>0){e.preventDefault();e.stopPropagation();dragged=false}
+},true);
 $('.compare input').oninput=e=>{let v=e.target.value;$('.compare').style.setProperty('--cut',v+'%');e.target.setAttribute('aria-valuetext',v+'% autumn, '+(100-v)+'% snow')};
 let raf=0;
 function update(){
@@ -500,7 +528,7 @@ function update(){
  $('.reading').style.transform='scaleX('+Math.min(1,Math.max(0,(scrollY-cover.offsetHeight)/(document.documentElement.scrollHeight-innerHeight-cover.offsetHeight)))+')';
 }
 window.addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(update)},{passive:true});
-window.addEventListener('resize',()=>{update();reelControls()});update();
+window.addEventListener('resize',update);update();
 function show(i){
  current=(i+photos.length)%photos.length;let p=photos[current],id=++nonce;
  full.alt=p.alt;full.src=p.src;
