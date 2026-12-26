@@ -159,7 +159,7 @@ h3{font-size:clamp(40px,4vw,75px)}
 .stack .pic{aspect-ratio:1.39}
 .stack>div>.pic+.pic{margin-top:var(--gap)}
 .stack p+.pic{margin-top:38px;aspect-ratio:1.15}
-.train{margin-top:var(--pad);background:#edece2;padding:calc(var(--pad)*.72) 0}
+div.train{margin-top:var(--pad);background:#edece2;padding:calc(var(--pad)*.72) 0}
 .stations{grid-template-columns:repeat(4,1fr);gap:14px}
 .stations figure{position:relative;min-width:0}
 .stations .pic{aspect-ratio:1.4}
@@ -533,6 +533,8 @@ body{--muted:color-mix(in srgb,var(--ink) 77%,var(--paper));--rule:color-mix(in 
  .days:not(:has([aria-current])) a:first-child b{color:var(--red)}
 }
 @media(max-width:360px){.days a{min-width:28px}.days a b{font-size:14px}}
+.passage>svg,.railways>svg.train{flex:none;width:22px;height:22px;margin:0;padding:0;background:none}
+.thumbs .passage{align-items:center}
 </style></head>
 <body class="{{ page.variant }}" data-trip="{{ page.idcode }}" style="{{ page.paint }}">
 {{ content }}
