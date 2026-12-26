@@ -14,11 +14,9 @@ Here is my [CV](./self/CV.pdf).
 
 2. Adversarial Learning, Generative Models, Variational Inference.
 
-<!--
 ## Courses
 
 Here are my [lecture notes](./notes). Available for research and non-commercial purposes only.
--->
  
 ## Travel and Transport 
 
