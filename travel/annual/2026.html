@@ -1250,7 +1250,7 @@ function goto(n){
  if(n<1||n>chapters.length||!Number.isInteger(n))return;
  if(modal.open)modal.close();
  
- page=n;document.body.dataset.page=n;
+ page=n;mapLanding=null;document.body.dataset.page=n;
  document.body.classList.toggle('dark',[1,4,6,10].includes(n));
  chapters.forEach((s,i)=>s.classList.toggle('active',i===n-1));
  chapters[n-1].scrollTop=0;
@@ -1512,7 +1512,59 @@ function zoomAt(f,x=mw/2,y=mh/2){
  const z=Math.max(1,Math.min(16,zoom*f)),k=z/zoom;panX=panX*k+(1-k)*(x-mw/2);panY=panY*k+(1-k)*(y-mh/2);zoom=z;clampPan();draw()
 }
 $('#zoomIn').onclick=()=>zoomAt(1.65);$('#zoomOut').onclick=()=>zoomAt(1/1.65);$('#fit').onclick=resetView;
-map.onwheel=e=>{if(e.ctrlKey||e.metaKey)return;e.preventDefault();zoomAt(e.deltaY<0?1.27:1/1.27,e.offsetX,e.offsetY)};
+// A single wheel gesture can emit many events, even after the next page appears.
+let mapLanding=null;
+function engageMap(){mapLanding=null}
+map.addEventListener('pointerdown',engageMap);
+document.addEventListener('pointermove',e=>{
+ if(mapLanding&&Math.hypot(e.clientX-mapLanding.x,e.clientY-mapLanding.y)>6)engageMap();
+});
+{
+ let last=-Infinity,turnedAt=-Infinity,direction=0,distance=0,mode='';
+ document.addEventListener('wheel',e=>{
+  if(e.defaultPrevented||modal.open||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||
+     Math.abs(e.deltaY)<=Math.abs(e.deltaX)||e.target.closest('input,select,textarea,[contenteditable]'))return;
+  const step=Math.sign(e.deltaY),section=chapters[page-1];
+  // Wait for both the end of the gesture and the page's entrance animation.
+  const idle=e.timeStamp-last>170;
+  if(step!==direction||(idle&&(mode!=='turned'||e.timeStamp-turnedAt>=550))){
+   distance=0;
+   mode='';
+  }
+  last=e.timeStamp;
+  direction=step;
+  if(mode==='turned'){e.preventDefault();return}
+
+  // Keep paging under a stationary cursor. Moving onto the atlas restores zoom.
+  if(map.contains(e.target)&&!mapLanding&&mode!=='reading'){
+   e.preventDefault();
+   mode='map';
+   zoomAt(step<0?1.27:1/1.27,e.offsetX,e.offsetY);
+   return;
+  }
+  if(mode==='map'){e.preventDefault();return}
+  const dy=e.deltaY*(e.deltaMode===1?32:e.deltaMode===2?section.clientHeight:1);
+  const remaining=step>0?section.scrollHeight-section.clientHeight-section.scrollTop:section.scrollTop;
+  if(page!==1&&(mode==='reading'||remaining>1)){
+   // Let the entire gesture finish inside the page, including its momentum.
+   mode='reading';
+   if(!section.contains(e.target)){
+    e.preventDefault();
+    section.scrollBy({top:dy,behavior:'instant'});
+   }
+   return;
+  }
+  e.preventDefault();
+  distance+=Math.abs(dy);
+  const next=page+step;
+  if(distance<24||next<1||next>chapters.length)return;
+  mode='turned';
+  turnedAt=e.timeStamp;
+  goto(next);
+  if(next===4)mapLanding={x:e.clientX,y:e.clientY};
+  if(step<0&&next!==1)chapters[next-1].scrollTop=chapters[next-1].scrollHeight;
+ },{passive:false});
+}
 map.onpointerdown=e=>{if(!e.isPrimary)return;drag=[e.clientX,e.clientY,panX,panY];map.setPointerCapture(e.pointerId)};
 map.onpointermove=e=>{if(!drag||!e.isPrimary)return;panX=drag[2]+e.clientX-drag[0];panY=drag[3]+e.clientY-drag[1];clampPan();draw()};
 map.onpointercancel=()=>drag=null;
