@@ -1,19 +1,40 @@
 ---
 layout: default
 title: Travel and Transport
+# Group new essays by publication day, not the date of the trip.
+# Trip IDs match the album field on the corresponding journal pages.
+essay_releases:
+  - published: "2026-12-26"
+    stories:
+      - { trip: "20251219CN", place: "Mount Hua, China", taken: "2025-12-21", alt: "A pavilion on a snow-covered ridge of Mount Hua" }
+      - { trip: "20251127JP", place: "Kyoto, Japan", taken: "2025-11-30", alt: "The veranda of Kiyomizu-dera above red maple leaves at sunset" }
+      - { trip: "20251009JP", place: "Naha, Japan", taken: "2025-10-10", alt: "A plane crossing the setting sun over the water in Naha" }
+      - { trip: "20250928CN", place: "Pingtan, China", taken: "2025-09-30", alt: "The sea through a white frame on the shore of Pingtan" }
+      - { trip: "20250705CN", place: "Wuzhen, China", taken: "2025-07-05", alt: "A covered bridge reflected in the canal after dark" }
+      - { trip: "20240712CN", place: "Shangri-La, China", taken: "2024-07-13", alt: "Cloud shadows over the fields near Shangri-La" }
+      - { trip: "20240511CN", place: "Zhangjiakou, China", taken: "2024-05-11", alt: "Pink light in the night sky above Zhangjiakou" }
+      - { trip: "20240404CN", place: "Qingdao, China", taken: "2024-04-04", alt: "Silhouettes along a beach in the evening" }
+      - { trip: "20240123CN", place: "Fujian, China", taken: "2024-01-27", alt: "Lanterns around the circular courtyard of a tulou" }
+      - { trip: "20240114JP", place: "Mount Fuji, Japan", taken: "2024-01-18", alt: "Mount Fuji seen from the train to Tokyo" }
 ---
 
 <style>
-.page-header { padding: clamp(1.7rem,4vw,2.875rem) 1rem; }
-.page-header .project-name { margin: 0; font: 400 clamp(1.625rem,1.1rem + 2.1vw,2.5rem)/1.18 Georgia,"Times New Roman",serif; letter-spacing: -.02em; text-wrap: balance; }
-.page-header .project-tagline:empty { display: none; }
-.travel-index { --book: Georgia,"Times New Roman","Songti SC",serif; margin: 0 auto; color: #173c55; }
+/* The site theme supplies the original Travel and Transport banner. */
+@media (max-width:22rem) {
+  .page-header .project-name { font-size:clamp(1.45rem,8vw,1.75rem); }
+}
+.main-content { max-width:68rem; padding-inline:clamp(1rem,6vw,4rem); margin-inline:auto; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; }
+.travel-index { --book: Georgia,"Times New Roman","Songti SC",serif; width:100%; min-width:0; margin:.75rem auto 1.25rem; padding-bottom:2.1rem; border-bottom:1px solid #dbe7e6; color: #173c55; }
 .travel-index details { --accent: #155799; --base: #eaf4fc; --rule: #d3e4ef; border: 1px solid var(--rule); border-radius: .85rem; overflow: hidden; }
 .travel-index #trips { --accent: #0e715d; --base: #e9f6f1; --rule: #cfe7de; margin-top: 1.15rem; }
 .travel-index summary { display: flex; position: relative; align-items: center; justify-content: space-between; padding: 0 clamp(1.25rem,4vw,2.1rem); height: clamp(5rem,10vw,6.875rem); background: var(--base); color: var(--accent); list-style: none; cursor: pointer; overflow: hidden; }
 .travel-index summary::-webkit-details-marker { display:none; }
 .travel-index summary strong { font-size: clamp(1.125rem,1rem + .65vw,1.4375rem); line-height: 1.2; letter-spacing: .055em; }
-.travel-index summary svg { position:absolute; width: min(52%,24rem); height:100%; bottom:0; right: 12%; pointer-events:none; }
+.travel-index .section-name { display:grid; gap:.3rem; max-width:48%; }
+.travel-index .section-name small { font-size:.91rem; line-height:1.45; color:#45627a; }
+#trips .section-name small { color:#3e665e; }
+.travel-index .dot { padding-inline:.28rem; }
+.travel-index summary svg { position:absolute; width: min(44%,24rem); height:100%; bottom:0; right:9%; pointer-events:none; }
 .travel-index summary::after { content: ''; width: .58rem; height:.58rem; border: solid currentColor; border-width: 0 .125rem .125rem 0; transform: translateY(-20%) rotate(45deg); }
 .travel-index details[open] summary::after { transform: translateY(20%) rotate(225deg); }
 .travel-index summary:hover { background: color-mix(in srgb,var(--base) 94%,var(--accent)); }
@@ -30,14 +51,17 @@ title: Travel and Transport
 #annuals .entries a b, #annuals .dates { font: 400 1.25rem/1.26 var(--book); font-variant-numeric: lining-nums; }
 #annuals .dates { color:var(--accent); }
 .travel-index .places { display:block; font-size:.92rem; color:#516b73; text-wrap:pretty; }
-.travel-index .home-link { display:inline-block; margin-top:1.7rem; font-size:.98rem; }
+.travel-home { font-size:.92rem; }
+.travel-home a { color:#175e85; }
+.main-content .site-footer { margin:0; padding:0; border:0; }
+.site-footer .site-footer-credits { color:#627986; font-size:.8rem; }
+.site-footer .site-footer-credits a { color:inherit; }
 @media (max-width:42rem) {
   #annuals .entries a { grid-template-columns:auto minmax(0,1fr) 1rem; gap:.8rem; padding:.88rem 0; }
   #annuals .entries a b, #annuals .dates { font-size:1.1rem; }
 }
 @media (max-width:38rem) {
   .travel-index summary { height:clamp(4.5rem,20vw,5.25rem); }
-  .travel-index summary svg { width:46%; right:13%; }
 }
 @media (max-width:23rem) {
   .travel-index summary { padding-inline:1rem; }
@@ -93,13 +117,66 @@ title: Travel and Transport
 }
 @media(max-width:355px){#trips .essay-toggle:not([hidden]){gap:.7rem}#trips .essay-toggle button{font-size:.8rem}}
 
-
+.latest { margin-top:2.1rem; }
+#trips[open] ~ .latest { display:none; }
+.latest .dateline { display:flex; align-items:center; gap:1rem; margin-bottom:1.05rem; }
+.latest .dateline h2 { display:flex; align-items:center; gap:1.1rem; flex:1; margin:0; font:400 1.55rem/1.26 var(--book); color:#233f48; }
+.latest .dateline h2::after { content:""; height:1px; background:#cddfdb; flex:1; }
+.latest .dateline time { font-size:.84rem; color:#52686e; font-variant-numeric:lining-nums; }
+.story-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.15rem; }
+.story-grid a { display:flex; flex-direction:column; color:#233f48; }
+.story-grid .caption { display:flex; flex-direction:column; flex:1; justify-content:space-between; }
+.story-grid a:hover { text-decoration:none; }
+.story-grid a:is(:hover,:focus-visible) .story-title { color:#0e715d; text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:.2em; }
+.story-grid .picture { display:block; overflow:hidden; border-radius:.42rem; }
+.story-grid img { display:block; width:100%; aspect-ratio:1.59; object-fit:cover; }
+.story-grid .story-title { font:400 clamp(1.11rem,1.8vw,1.28rem)/1.22 var(--book); margin:.7rem 0 .24rem; text-wrap:balance; }
+.story-grid .place { color:#52686e; font-size:.87rem; line-height:1.5; text-wrap:balance; }
+.story-grid .place time { white-space:nowrap; }
+.story-grid a:focus-visible { outline-offset:4px; }
+@media(prefers-reduced-motion:no-preference) and (hover:hover) {
+  .story-grid img { transition:transform .35s ease; }
+  .story-grid a:hover img { transform:scale(1.035); }
+}
+@media (max-width:60rem) {
+  .main-content { padding-inline:clamp(1rem,4vw,2.4rem); }
+  .story-grid { gap:.95rem; }
+  .story-grid .place { font-size:.8rem; }
+  .story-grid img { aspect-ratio:1.4; }
+}
+@media(max-width:44rem) {
+  .travel-index { padding-bottom:1.6rem; margin-bottom:1rem; }
+  .travel-index .section-name small { display:none; }
+  .travel-index .section-name { max-width:none; }
+  .travel-index summary svg { right:12%; width:46%; }
+  .latest { margin-top:1.6rem; }
+  .latest .dateline { margin-bottom:.84rem; gap:.65rem; }
+  .latest .dateline h2 { font-size:1.36rem; gap:.65rem; }
+  .latest .dateline time { font-size:.78rem; }
+  .story-grid { grid-template-columns:minmax(0,1fr); gap:.95rem; }
+  .story-grid a { display:grid; grid-template-columns:34% minmax(0,1fr); align-items:center; gap:clamp(.85rem,3.8vw,1.35rem); }
+  .story-grid .story-title { font-size:1.12rem; margin:0 0 .25rem; }
+  .story-grid img { aspect-ratio:1.38; min-height:5rem; }
+  .main-content .site-footer { margin-right:auto; }
+  .travel-home { width:100%; margin-bottom:.5rem; }
+}
+@media(max-width:25rem) {
+  .latest .dateline time span { display:none; }
+}
+@media(max-width:23rem) {
+  .latest .dateline h2 { font-size:1.22rem; }
+  .story-grid .story-title { font-size:1.02rem; }
+  .story-grid .place { font-size:.76rem; }
+}
+@media(max-width:19rem) {
+  .travel-index summary svg, .latest .dateline time { display:none; }
+}
 </style>
 
 <div class="travel-index" id="travel-and-transport">
   <details id="annuals">
     <summary>
-      <strong>ANNUALS</strong>
+      <span class="section-name"><strong>ANNUALS</strong><small>2026 <span class="dot">·</span> Air &amp; Rail Year in Review</small></span>
       <svg viewBox="0 0 360 124" preserveAspectRatio="xMidYMax meet" aria-hidden="true" focusable="false">
         <g transform="translate(207 122) rotate(-23)">
           <circle r="100" fill="#cfe5f6"/>
@@ -121,7 +198,7 @@ title: Travel and Transport
   </details>
   <details id="trips">
     <summary>
-      <strong>TRIPS</strong>
+      <span class="section-name"><strong>TRIPS</strong><small><span id="trip-count">88</span> trips <span class="dot">·</span> <span id="essay-count">32</span> photo essays</small></span>
       <svg viewBox="0 0 360 124" preserveAspectRatio="xMidYMax meet" aria-hidden="true" focusable="false">
         <circle cx="225" cy="46" r="27" fill="#efb857"/>
         <path fill="#fff" d="M238 45q3-7 12-6 8-15 20-4 13-1 16 10zM66 41q3-6 9-6 6-12 15-3 10 0 12 9z"/>
@@ -232,13 +309,43 @@ title: Travel and Transport
       <a href="./20261219CN/" id="trip-20261219CN"><span class="dates"><time datetime="2026-12-19">19 Dec</time> – <time datetime="2026-12-24">24 Dec</time></span><span><b>China</b> <span class="places">Guangzhou, Shaoguan, Qingyuan and Zhongshan</span></span></a>
     </div>
   </details>
-  <a class="home-link" href="..">← Back to homepage</a>
+  {% assign releases = page.essay_releases | sort: "published" | reverse %}
+  <section class="latest" aria-labelledby="latest-heading">
+    <div class="dateline">
+      <h2 id="latest-heading">Latest photo essays</h2>
+      <time datetime="{{ releases.first.published }}"><span>Updated </span>{{ releases.first.published | date: "%d %b %Y" }}</time>
+    </div>
+    <div class="story-grid">
+      {% assign shown = 0 %}
+      {% for release in releases %}
+        {% assign stories = release.stories | sort: "trip" | reverse %}
+        {% for story in stories %}
+          {% assign journal = site.pages | where: "album", story.trip | first %}
+          {% unless journal.cover %}{% continue %}{% endunless %}
+          <a href="./{{ story.trip }}/" data-published="{{ release.published }}">
+            <span class="picture"><img src="{{ journal.cover | escape }}" alt="{{ story.alt | escape }}" decoding="async"></span>
+            <span class="caption">
+              <span class="story-title">{{ journal.title | split: " · " | first | escape }}</span>
+              <span class="place">{{ story.place | escape }} · <time datetime="{{ story.taken }}">{{ story.taken | date: "%b %Y" }}</time></span>
+            </span>
+          </a>
+          {% assign shown = shown | plus: 1 %}
+          {% if shown == 3 %}{% break %}{% endif %}
+        {% endfor %}
+        {% if shown == 3 %}{% break %}{% endif %}
+      {% endfor %}
+    </div>
+  </section>
 </div>
+<div class="travel-home"><a class="home-link" href="..">← Back to homepage</a></div>
 
 <script>
 (()=>{
  const trips=document.querySelector('#trips'),tabs=trips.querySelector('.essay-toggle'),buttons=[...tabs.querySelectorAll('button')];
  const links=[...trips.querySelectorAll('.entries > a')];
+ const essays=links.filter(link=>link.classList.contains('essay'));
+ document.getElementById('trip-count').textContent=buttons[0].querySelector('small').textContent=links.length;
+ document.getElementById('essay-count').textContent=buttons[1].querySelector('small').textContent=essays.length;
  tabs.hidden=false;
  buttons.forEach((b,i)=>b.onclick=()=>{
    buttons.forEach((el,j)=>el.setAttribute('aria-pressed',String(j===i)));
