@@ -19,42 +19,60 @@ Independence Monument, Statue of King Norodom Sihanouk and Cambodia-Vietnam Frie
 Royal Palace
 
 <a href="../../travel_static/20260401KH_photos/KH_007.jpeg"><img src="../../travel_static/20260401KH_photos/KH_007.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The Throne Hall seen from the garden"></a>
+<a href="../../travel_static/20260401KH_photos/KH_091.avif"><img src="../../travel_static/20260401KH_photos/KH_091.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A long colonnade below the golden roof"></a>
+<a href="../../travel_static/20260401KH_photos/KH_092.avif"><img src="../../travel_static/20260401KH_photos/KH_092.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A cluster of spires above the palace wall"></a>
+<a href="../../travel_static/20260401KH_photos/KH_093.avif"><img src="../../travel_static/20260401KH_photos/KH_093.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A straight path leading to an open pavilion"></a>
 <a href="../../travel_static/20260401KH_photos/KH_008.jpeg"><img src="../../travel_static/20260401KH_photos/KH_008.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Steps and gilded window frames at the Royal Palace"></a>
 <a href="../../travel_static/20260401KH_photos/KH_009.jpeg"><img src="../../travel_static/20260401KH_photos/KH_009.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The Napoleon III Pavilion"></a>
 
 Silver Pagoda
 
 <a href="../../travel_static/20260401KH_photos/KH_010.jpeg"><img src="../../travel_static/20260401KH_photos/KH_010.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Entrance to the Silver Pagoda"></a>
+<a href="../../travel_static/20260401KH_photos/KH_094.avif"><img src="../../travel_static/20260401KH_photos/KH_094.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Gilded doors at the top of a white stairway"></a>
 <a href="../../travel_static/20260401KH_photos/KH_011.jpeg"><img src="../../travel_static/20260401KH_photos/KH_011.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The Silver Pagoda seen across the lawn"></a>
+<a href="../../travel_static/20260401KH_photos/KH_095.avif"><img src="../../travel_static/20260401KH_photos/KH_095.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A pale stupa silhouetted against the evening sky"></a>
 <a href="../../travel_static/20260401KH_photos/KH_012.jpeg"><img src="../../travel_static/20260401KH_photos/KH_012.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Stupas in the Silver Pagoda compound"></a>
+<a href="../../travel_static/20260401KH_photos/KH_096.avif"><img src="../../travel_static/20260401KH_photos/KH_096.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Blue and gold roof tiles in the last light of day"></a>
 
 Phnom Penh at Night
 
 <a href="../../travel_static/20260401KH_photos/KH_013.jpeg"><img src="../../travel_static/20260401KH_photos/KH_013.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Illuminated signs in central Phnom Penh"></a>
+<a href="../../travel_static/20260401KH_photos/KH_097.avif"><img src="../../travel_static/20260401KH_photos/KH_097.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Neon signs lighting up a row of shophouses"></a>
+<a href="../../travel_static/20260401KH_photos/KH_098.avif"><img src="../../travel_static/20260401KH_photos/KH_098.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Street stalls beneath trees on a busy corner"></a>
 <a href="../../travel_static/20260401KH_photos/KH_014.jpeg"><img src="../../travel_static/20260401KH_photos/KH_014.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Riverboats moored along the waterfront"></a>
-<a href="../../travel_static/20260401KH_photos/KH_015.jpeg"><img src="../../travel_static/20260401KH_photos/KH_015.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="City lights reflected in the river"></a>
+<a href="../../travel_static/20260401KH_photos/KH_099.avif"><img src="../../travel_static/20260401KH_photos/KH_099.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Pink lights on the boats and blue lights on the bridge"></a>
+<a href="../../travel_static/20260401KH_photos/KH_100.avif"><img src="../../travel_static/20260401KH_photos/KH_100.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Light from a passing boat reflected on the water"></a>
 
 **03/Apr/2026: Siem Reap**
 
 Banteay Samré
 
 <a href="../../travel_static/20260401KH_photos/KH_016.jpeg"><img src="../../travel_static/20260401KH_photos/KH_016.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The outer entrance to Banteay Samré"></a>
+<a href="../../travel_static/20260401KH_photos/KH_101.avif"><img src="../../travel_static/20260401KH_photos/KH_101.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The temple wall at the edge of a grassy clearing"></a>
+<a href="../../travel_static/20260401KH_photos/KH_102.avif"><img src="../../travel_static/20260401KH_photos/KH_102.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A figure carved into the sandstone"></a>
+<a href="../../travel_static/20260401KH_photos/KH_103.avif"><img src="../../travel_static/20260401KH_photos/KH_103.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Looking up at the stepped corner of a tower"></a>
 <a href="../../travel_static/20260401KH_photos/KH_017.jpeg"><img src="../../travel_static/20260401KH_photos/KH_017.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A series of doorways through the gallery"></a>
 <a href="../../travel_static/20260401KH_photos/KH_018.jpeg"><img src="../../travel_static/20260401KH_photos/KH_018.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The central sanctuary of Banteay Samré"></a>
 
 Banteay Srei
 
+<a href="../../travel_static/20260401KH_photos/KH_104.avif"><img src="../../travel_static/20260401KH_photos/KH_104.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The red path between two rows of boundary stones"></a>
 <a href="../../travel_static/20260401KH_photos/KH_019.jpeg"><img src="../../travel_static/20260401KH_photos/KH_019.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Red sandstone pediment"></a>
 <a href="../../travel_static/20260401KH_photos/KH_020.jpeg"><img src="../../travel_static/20260401KH_photos/KH_020.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Carved gateway at Banteay Srei"></a>
 <a href="../../travel_static/20260401KH_photos/KH_021.jpeg"><img src="../../travel_static/20260401KH_photos/KH_021.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Floral carving above a doorway"></a>
+<a href="../../travel_static/20260401KH_photos/KH_105.avif"><img src="../../travel_static/20260401KH_photos/KH_105.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Two carved towers against a pale sky"></a>
 <a href="../../travel_static/20260401KH_photos/KH_022.jpeg"><img src="../../travel_static/20260401KH_photos/KH_022.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A narrative relief at Banteay Srei"></a>
 <a href="../../travel_static/20260401KH_photos/KH_023.jpeg"><img src="../../travel_static/20260401KH_photos/KH_023.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A sanctuary tower"></a>
+<a href="../../travel_static/20260401KH_photos/KH_106.avif"><img src="../../travel_static/20260401KH_photos/KH_106.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The stone paws of a guardian at the foot of the wall"></a>
 <a href="../../travel_static/20260401KH_photos/KH_024.jpeg"><img src="../../travel_static/20260401KH_photos/KH_024.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The temple framed by trees"></a>
 
 Beng Mealea
 
 <a href="../../travel_static/20260401KH_photos/KH_025.jpeg"><img src="../../travel_static/20260401KH_photos/KH_025.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Fallen stone blocks at Beng Mealea"></a>
 <a href="../../travel_static/20260401KH_photos/KH_026.jpeg"><img src="../../travel_static/20260401KH_photos/KH_026.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A carved panel in the ruins"></a>
+<a href="../../travel_static/20260401KH_photos/KH_107.avif"><img src="../../travel_static/20260401KH_photos/KH_107.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A doorway at the top of a short flight of steps"></a>
+<a href="../../travel_static/20260401KH_photos/KH_108.avif"><img src="../../travel_static/20260401KH_photos/KH_108.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Trees growing through a tumble of stone blocks"></a>
+<a href="../../travel_static/20260401KH_photos/KH_109.avif"><img src="../../travel_static/20260401KH_photos/KH_109.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A boulder lodged in a stone doorway"></a>
 <a href="../../travel_static/20260401KH_photos/KH_027.jpeg"><img src="../../travel_static/20260401KH_photos/KH_027.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A gallery beneath the trees"></a>
 
 Lolei
@@ -103,8 +121,11 @@ South and North Gates of Angkor Thom
 
 Preah Khan
 
+<a href="../../travel_static/20260401KH_photos/KH_110.avif"><img src="../../travel_static/20260401KH_photos/KH_110.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Three towers above the approach to Preah Khan"></a>
 <a href="../../travel_static/20260401KH_photos/KH_049.jpeg"><img src="../../travel_static/20260401KH_photos/KH_049.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Stone lions flanking a doorway at Preah Khan"></a>
+<a href="../../travel_static/20260401KH_photos/KH_111.avif"><img src="../../travel_static/20260401KH_photos/KH_111.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Stone steps up to the terrace"></a>
 <a href="../../travel_static/20260401KH_photos/KH_050.jpeg"><img src="../../travel_static/20260401KH_photos/KH_050.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The two-storey structure at Preah Khan"></a>
+<a href="../../travel_static/20260401KH_photos/KH_112.avif"><img src="../../travel_static/20260401KH_photos/KH_112.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A carved figure against a wall of warm stone"></a>
 <a href="../../travel_static/20260401KH_photos/KH_051.jpeg"><img src="../../travel_static/20260401KH_photos/KH_051.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Aligned doorways in the galleries"></a>
 
 Neak Pean
@@ -139,8 +160,11 @@ Srah Srang
 
 Banteay Kdei and Prasat Kravan
 
+<a href="../../travel_static/20260401KH_photos/KH_113.avif"><img src="../../travel_static/20260401KH_photos/KH_113.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The entrance to Banteay Kdei framed by leaves"></a>
 <a href="../../travel_static/20260401KH_photos/KH_067.jpeg"><img src="../../travel_static/20260401KH_photos/KH_067.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The approach to Banteay Kdei"></a>
 <a href="../../travel_static/20260401KH_photos/KH_068.jpeg"><img src="../../travel_static/20260401KH_photos/KH_068.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A row of pillars at Banteay Kdei"></a>
+<a href="../../travel_static/20260401KH_photos/KH_114.avif"><img src="../../travel_static/20260401KH_photos/KH_114.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Sunlight falling into an open gallery"></a>
+<a href="../../travel_static/20260401KH_photos/KH_115.avif"><img src="../../travel_static/20260401KH_photos/KH_115.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A carving on a round column"></a>
 <a href="../../travel_static/20260401KH_photos/KH_069.jpeg"><img src="../../travel_static/20260401KH_photos/KH_069.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The brick towers of Prasat Kravan"></a>
 
 Dinner in Siem Reap
@@ -154,9 +178,12 @@ Dinner in Siem Reap
 Angkor Wat
 
 <a href="../../travel_static/20260401KH_photos/KH_073.jpeg"><img src="../../travel_static/20260401KH_photos/KH_073.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Angkor Wat reflected in the pool"></a>
+<a href="../../travel_static/20260401KH_photos/KH_116.avif"><img src="../../travel_static/20260401KH_photos/KH_116.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The three towers rising above the palms"></a>
+<a href="../../travel_static/20260401KH_photos/KH_117.avif"><img src="../../travel_static/20260401KH_photos/KH_117.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Lions at the foot of a stairway"></a>
 <a href="../../travel_static/20260401KH_photos/KH_074.jpeg"><img src="../../travel_static/20260401KH_photos/KH_074.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="An inner courtyard at Angkor Wat"></a>
 <a href="../../travel_static/20260401KH_photos/KH_075.jpeg"><img src="../../travel_static/20260401KH_photos/KH_075.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Steps to a sanctuary tower"></a>
 <a href="../../travel_static/20260401KH_photos/KH_076.jpeg"><img src="../../travel_static/20260401KH_photos/KH_076.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Light through a series of doorways"></a>
+<a href="../../travel_static/20260401KH_photos/KH_118.avif"><img src="../../travel_static/20260401KH_photos/KH_118.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A view down the palm-lined causeway"></a>
 <a href="../../travel_static/20260401KH_photos/KH_077.jpeg"><img src="../../travel_static/20260401KH_photos/KH_077.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The western entrance framed by trees"></a>
 <a href="../../travel_static/20260401KH_photos/KH_078.jpeg"><img src="../../travel_static/20260401KH_photos/KH_078.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The central towers seen from the causeway"></a>
 
@@ -169,18 +196,27 @@ Bayon
 Phimeanakas, Baphuon and Prasat Suor Prat
 
 <a href="../../travel_static/20260401KH_photos/KH_082.jpeg"><img src="../../travel_static/20260401KH_photos/KH_082.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The stepped pyramid of Phimeanakas"></a>
+<a href="../../travel_static/20260401KH_photos/KH_119.avif"><img src="../../travel_static/20260401KH_photos/KH_119.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A worn staircase climbing the red terraces"></a>
+<a href="../../travel_static/20260401KH_photos/KH_120.avif"><img src="../../travel_static/20260401KH_photos/KH_120.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The upper levels of Baphuon framed by trees"></a>
+<a href="../../travel_static/20260401KH_photos/KH_121.avif"><img src="../../travel_static/20260401KH_photos/KH_121.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The stone causeway leading to the temple"></a>
 <a href="../../travel_static/20260401KH_photos/KH_083.jpeg"><img src="../../travel_static/20260401KH_photos/KH_083.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The eastern approach to Baphuon"></a>
 <a href="../../travel_static/20260401KH_photos/KH_084.jpeg"><img src="../../travel_static/20260401KH_photos/KH_084.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The towers of Prasat Suor Prat"></a>
 
 Thommanon, Chau Say Tevoda and Ta Keo
 
 <a href="../../travel_static/20260401KH_photos/KH_085.jpeg"><img src="../../travel_static/20260401KH_photos/KH_085.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The towers of Thommanon"></a>
+<a href="../../travel_static/20260401KH_photos/KH_122.avif"><img src="../../travel_static/20260401KH_photos/KH_122.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Carved doorways and a narrow tower in the shade"></a>
+<a href="../../travel_static/20260401KH_photos/KH_123.avif"><img src="../../travel_static/20260401KH_photos/KH_123.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A low entrance flanked by trees"></a>
 <a href="../../travel_static/20260401KH_photos/KH_086.jpeg"><img src="../../travel_static/20260401KH_photos/KH_086.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Chau Say Tevoda beneath the trees"></a>
 <a href="../../travel_static/20260401KH_photos/KH_087.jpeg"><img src="../../travel_static/20260401KH_photos/KH_087.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The upper levels of Ta Keo"></a>
+<a href="../../travel_static/20260401KH_photos/KH_124.avif"><img src="../../travel_static/20260401KH_photos/KH_124.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A close view of the stacked stone doorways"></a>
 
 Ta Prohm
 
+<a href="../../travel_static/20260401KH_photos/KH_125.avif"><img src="../../travel_static/20260401KH_photos/KH_125.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A sunlit gateway in a clearing"></a>
+<a href="../../travel_static/20260401KH_photos/KH_126.avif"><img src="../../travel_static/20260401KH_photos/KH_126.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Looking up at a weathered face above the gate"></a>
 <a href="../../travel_static/20260401KH_photos/KH_088.jpeg"><img src="../../travel_static/20260401KH_photos/KH_088.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Tree roots climbing a tower at Ta Prohm"></a>
+<a href="../../travel_static/20260401KH_photos/KH_127.avif"><img src="../../travel_static/20260401KH_photos/KH_127.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A tall sanctuary in a quiet courtyard"></a>
 <a href="../../travel_static/20260401KH_photos/KH_089.jpeg"><img src="../../travel_static/20260401KH_photos/KH_089.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Roots framing a stone doorway"></a>
 <a href="../../travel_static/20260401KH_photos/KH_090.jpeg"><img src="../../travel_static/20260401KH_photos/KH_090.jpeg" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A curtain of roots covering the gallery"></a>
 
