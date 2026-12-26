@@ -160,7 +160,7 @@ h3{font-size:clamp(40px,4vw,75px)}
 .stack .pic{aspect-ratio:1.39}
 .stack>div>.pic+.pic{margin-top:var(--gap)}
 .stack p+.pic{margin-top:38px;aspect-ratio:1.15}
-.train{margin-top:var(--pad);background:#edece2;padding:calc(var(--pad)*.72) 0}
+div.train{margin-top:var(--pad);background:#edece2;padding:calc(var(--pad)*.72) 0}
 .stations{grid-template-columns:repeat(4,1fr);gap:14px}
 .stations figure{position:relative;min-width:0}
 .stations .pic{aspect-ratio:1.4}
@@ -334,6 +334,10 @@ footer .wrap{display:grid;grid-template-columns:1fr 1fr;row-gap:30px}footer .lin
 .comparehead p,.chaphead p,.note p,.end p,.asidecopy,.trainheading p{font-family:Georgia,'Times New Roman',serif}
 @media(max-width:650px){.changer{max-width:calc(100% - 52px)}#where{font-size:15px}.comparefoot small{white-space:nowrap}.comparefoot button{gap:6px}.coverfoot .circle{width:38px;height:38px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::after{transition:none!important}}
+.passage>svg,.railways>svg.train{flex:none;width:22px;height:22px;margin:0;padding:0;background:none}
+.thumbs .passage{align-items:center}
+.viewerbar .full-size{margin-left:auto;margin-right:clamp(12px,2vw,24px);padding:10px 0;color:#e0e5e3;font:500 13px/1.3 var(--sans);letter-spacing:.015em}
+.viewerbar .full-size:hover{text-decoration:underline;text-underline-offset:.25em}
 </style>
 </head>
 <body>
@@ -529,9 +533,69 @@ function update(){
 }
 window.addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(update)},{passive:true});
 window.addEventListener('resize',update);update();
+// The published dimensions of a thumbnail do not determine the size in the viewer.
+const albumID=document.body.dataset.trip||'20251101CN';
+const keepLandscape=new Set(['20240930EU-218','20240930EU-275','20240930EU-309','20250101JP-19','20250825ME-258']);
+const originals=photos.map((p,i)=>keepLandscape.has(albumID+'-'+(i+1))?'':
+ 'https://raw.githubusercontent.com/WQgcx/wqgcx.github.io/travel-hd/travel_hd/'+albumID+'-'+String(i+1).padStart(3,'0')+'.avif');
+const originalByName=new Map(photos.map((p,i)=>[p.src.split('/').pop(),originals[i]]));
+const fullLink=document.createElement('a');
+fullLink.className='full-size';fullLink.hidden=true;fullLink.target='_blank';fullLink.rel='noopener noreferrer';
+fullLink.setAttribute('aria-label','Open full size photograph in a new tab');
+$('#fraction').after(fullLink);
+let detailRequest=null;
+function detailAt(i){
+ const src=originals[i];
+ if(detailRequest){detailRequest.onload=detailRequest.onerror=null;detailRequest.removeAttribute('src');detailRequest=null}
+ fullLink.hidden=true;fullLink.removeAttribute('href');
+ if(!src)return;
+ const candidate=new Image();
+ detailRequest=candidate;
+ candidate.fetchPriority='high';
+ candidate.referrerPolicy='no-referrer';
+ candidate.decoding='async';
+ candidate.onerror=()=>{if(candidate===detailRequest)detailRequest=null};
+ candidate.onload=async()=>{
+  try{await candidate.decode()}catch{return}
+  if(detailRequest!==candidate||!viewer.open||current!==i||!candidate.naturalWidth)return;
+  full.src=src;
+  fullLink.href=src;
+  fullLink.textContent='Full size ↗';
+  fullLink.title=candidate.naturalWidth+' × '+candidate.naturalHeight;
+  fullLink.hidden=false;
+  detailRequest=null;
+ };
+ candidate.src=src;
+}
+// Only upgrade pictures displayed large enough to benefit. Never preload a whole album.
+const pendingHD=new WeakSet();
+function upgrade(img){
+ if(!img||pendingHD.has(img)||!img.complete||!img.naturalWidth)return;
+ const src=originalByName.get(img.src.split('/').pop());
+ if(!src||img.closest('.scene:not(.current),[hidden]'))return;
+ const box=img.getBoundingClientRect();
+ const density=window.devicePixelRatio||1;
+ if(!box.width||!box.height||box.bottom<0||box.top>innerHeight)return;
+ if(Math.max(box.width/img.naturalWidth,box.height/img.naturalHeight)*density<.83&&Math.max(box.width,box.height)<860)return;
+ pendingHD.add(img);
+ const candidate=new Image();
+ candidate.fetchPriority='low';candidate.referrerPolicy='no-referrer';
+ candidate.onload=()=>{if(candidate.naturalWidth>img.naturalWidth)img.src=src};
+ candidate.src=src;
+}
+if('IntersectionObserver' in window&&!navigator.connection?.saveData){
+ const watch=new IntersectionObserver(events=>events.forEach(e=>{if(e.isIntersecting)upgrade(e.target)}));
+ for(const img of all('.cover .scene img,main .pic img,main .compare img')){
+  img.addEventListener('load',()=>upgrade(img),{once:true});
+  watch.observe(img);
+ }
+ const changes=new MutationObserver(events=>events.forEach(e=>upgrade($('img',e.target))));
+ for(const el of all('.cover .scene,.sequencepics .pic'))changes.observe(el,{attributes:true,attributeFilter:['class','hidden']});
+}
+
 function show(i){
  current=(i+photos.length)%photos.length;let p=photos[current],id=++nonce;
- full.alt=p.alt;full.src=p.src;
+ full.alt=p.alt;full.src=p.src;detailAt(current);
  $('#fraction').textContent=pad(current+1)+' / '+photos.length;
  $('#position').textContent=p.title+'   ·   '+pad(p.day)+' Nov   '+p.time;
  $('#description').textContent=p.alt;
