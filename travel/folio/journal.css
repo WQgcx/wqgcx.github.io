@@ -235,7 +235,9 @@ html.in-viewer{overflow:hidden;overscroll-behavior:none}
 .reel::-webkit-scrollbar{display:none}
 .reel .film-shot{flex:none;cursor:inherit;height:clamp(235px,min(36vw,57svh),560px);scroll-snap-align:start}
 .reel img{height:100%;width:auto;pointer-events:none}
-.reel.dragged{cursor:grabbing;scroll-snap-type:none}
+/* Re-enabling snap at mouseup would move the strip to a nearby photo. */
+.reel.mouse{scroll-snap-type:none}
+.reel.dragged{cursor:grabbing}
 .reel:focus-visible,.reel a:focus-visible{outline-offset:-4px}
 .plate.ribbon figcaption{width:min(var(--wrap),830px)}
 .gesture{text-align:center;font:500 12px/1.4 var(--sans);letter-spacing:.06em;color:var(--soft);margin-top:6px}

@@ -124,34 +124,44 @@
     });
   }
   for (const strip of document.querySelectorAll('.reel')) {
-    let drag, skip = false;
+    let drag, moved = false;
     strip.addEventListener('dragstart', e => e.preventDefault());
     strip.addEventListener('pointerdown', e => {
-      skip = false;
-      if (e.pointerType === 'mouse' && e.button===0) drag = [e.pointerId,e.clientX,strip.scrollLeft];
+      if (!e.isPrimary) return;
+      moved = false;
+      // Mouse scrolling stays free after release. Touch uses native snapping.
+      strip.classList.toggle('mouse', e.pointerType === 'mouse');
+      if (e.pointerType !== 'mouse' || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      (e.target.closest('a') || strip).setPointerCapture(e.pointerId);
+      drag = {id:e.pointerId, x:e.clientX, left:strip.scrollLeft};
     });
     strip.addEventListener('pointermove', e => {
-      if (!drag || drag[0] !== e.pointerId || !(e.buttons&1)) return;
-      const dx = e.clientX - drag[1];
-      if (!skip && Math.abs(dx) < 5) return;
-      if (!skip) {
-        strip.setPointerCapture(e.pointerId);
+      if (!drag || drag.id !== e.pointerId) return;
+      if (!(e.buttons & 1)) return stop(e);
+      const dx = e.clientX - drag.x;
+      if (!moved && Math.abs(dx) < 5) return;
+      if (!moved) {
         strip.classList.add('dragged');
-        skip = true;
+        moved = true;
       }
-      e.preventDefault();
-      strip.scrollLeft = drag[2]-dx;
+      strip.scrollLeft = drag.left - dx;
     });
     function stop(e) {
-      if (!drag || e.pointerId !== drag[0]) return;
+      if (!drag || (e.pointerId !== undefined && e.pointerId !== drag.id)) return;
       drag = null;
       strip.classList.remove('dragged');
-      setTimeout(() => {skip=false}, 0);
     }
     strip.addEventListener('pointerup',stop);
     strip.addEventListener('pointercancel',stop);
     strip.addEventListener('lostpointercapture',stop);
-    strip.addEventListener('click', e => { if (skip) {e.preventDefault();e.stopPropagation()} },true);
+    window.addEventListener('blur',stop);
+    strip.addEventListener('click', e => {
+      if (!moved || !e.detail) return;
+      e.preventDefault();
+      e.stopPropagation();
+      moved = false;
+    },true);
     strip.addEventListener('keydown', e => {
       if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
       e.preventDefault();
