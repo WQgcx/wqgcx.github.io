@@ -18,8 +18,11 @@ Clay Sculptures of Maijishan
 
 The Hu Family Residence and Ji Xin Temple
 
-<a href="../../travel_static/20261107CN_photos/CN_007.avif"><img src="../../travel_static/20261107CN_photos/CN_007.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A courtyard between timber buildings"></a>
+<a href="../../travel_static/20261107CN_photos/CN_040.avif"><img src="../../travel_static/20261107CN_photos/CN_040.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Lanterns across the front of a timber hall"></a>
+<a href="../../travel_static/20261107CN_photos/CN_041.avif"><img src="../../travel_static/20261107CN_photos/CN_041.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Painted panels inside a wooden room"></a>
+<a href="../../travel_static/20261107CN_photos/CN_042.avif"><img src="../../travel_static/20261107CN_photos/CN_042.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A lantern hanging from the end of a wooden beam"></a>
 <a href="../../travel_static/20261107CN_photos/CN_008.avif"><img src="../../travel_static/20261107CN_photos/CN_008.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Painted panels above the doorway"></a>
+<a href="../../travel_static/20261107CN_photos/CN_043.avif"><img src="../../travel_static/20261107CN_photos/CN_043.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="An octagonal panel above the passage"></a>
 <a href="../../travel_static/20261107CN_photos/CN_009.avif"><img src="../../travel_static/20261107CN_photos/CN_009.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A passage lined with red columns"></a>
 
 Yuquan Temple
@@ -38,7 +41,7 @@ Fuxi Temple
 
 Weiyuan Tower and the Dongyue Temple Archway
 
-<a href="../../travel_static/20261107CN_photos/CN_016.avif"><img src="../../travel_static/20261107CN_photos/CN_016.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The tower at the end of the road"></a>
+<a href="../../travel_static/20261107CN_photos/CN_044.avif"><img src="../../travel_static/20261107CN_photos/CN_044.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Weiyuan Tower in sunlight beneath a clear blue sky"></a>
 <a href="../../travel_static/20261107CN_photos/CN_017.avif"><img src="../../travel_static/20261107CN_photos/CN_017.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Three storeys of upturned eaves"></a>
 <a href="../../travel_static/20261107CN_photos/CN_018.avif"><img src="../../travel_static/20261107CN_photos/CN_018.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A stone archway in the afternoon light"></a>
 
@@ -46,19 +49,28 @@ Weiyuan Tower and the Dongyue Temple Archway
 
 Mount Kongtong
 
-<a href="../../travel_static/20261107CN_photos/CN_019.avif"><img src="../../travel_static/20261107CN_photos/CN_019.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A reservoir far below the slope"></a>
+<a href="../../travel_static/20261107CN_photos/CN_045.avif"><img src="../../travel_static/20261107CN_photos/CN_045.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Bands of blue hills above the sunlit water"></a>
+<a href="../../travel_static/20261107CN_photos/CN_046.avif"><img src="../../travel_static/20261107CN_photos/CN_046.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A pale streak down the cliff framed by branches"></a>
 <a href="../../travel_static/20261107CN_photos/CN_020.avif"><img src="../../travel_static/20261107CN_photos/CN_020.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A rocky ridge against the blue sky"></a>
-<a href="../../travel_static/20261107CN_photos/CN_021.avif"><img src="../../travel_static/20261107CN_photos/CN_021.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A deep valley beyond the autumn trees"></a>
+<a href="../../travel_static/20261107CN_photos/CN_047.avif"><img src="../../travel_static/20261107CN_photos/CN_047.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Light breaking over the ridges above the reservoir"></a>
+<a href="../../travel_static/20261107CN_photos/CN_048.avif"><img src="../../travel_static/20261107CN_photos/CN_048.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Temple roofs on a wooded spur"></a>
+<a href="../../travel_static/20261107CN_photos/CN_049.avif"><img src="../../travel_static/20261107CN_photos/CN_049.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The temple complex spread along the ridge"></a>
 
 Temples on the Mountain
 
 <a href="../../travel_static/20261107CN_photos/CN_022.avif"><img src="../../travel_static/20261107CN_photos/CN_022.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="An ornate entryway behind a tree"></a>
 <a href="../../travel_static/20261107CN_photos/CN_023.avif"><img src="../../travel_static/20261107CN_photos/CN_023.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Bright ribbons hanging below an altar"></a>
 <a href="../../travel_static/20261107CN_photos/CN_024.avif"><img src="../../travel_static/20261107CN_photos/CN_024.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Painted figures along a wall"></a>
+<a href="../../travel_static/20261107CN_photos/CN_050.avif"><img src="../../travel_static/20261107CN_photos/CN_050.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Bright ribbons below a painted canopy"></a>
+<a href="../../travel_static/20261107CN_photos/CN_051.avif"><img src="../../travel_static/20261107CN_photos/CN_051.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Temple roofs among bare branches"></a>
+<a href="../../travel_static/20261107CN_photos/CN_052.avif"><img src="../../travel_static/20261107CN_photos/CN_052.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Painted figures filling the wall behind an altar"></a>
 
 Wangmugong Grottoes
 
 <a href="../../travel_static/20261107CN_photos/CN_025.avif"><img src="../../travel_static/20261107CN_photos/CN_025.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A pair of seated figures"></a>
+<a href="../../travel_static/20261107CN_photos/CN_053.avif"><img src="../../travel_static/20261107CN_photos/CN_053.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A seated figure high in a rectangular niche"></a>
+<a href="../../travel_static/20261107CN_photos/CN_054.avif"><img src="../../travel_static/20261107CN_photos/CN_054.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Traces of colour on a reclining figure"></a>
+<a href="../../travel_static/20261107CN_photos/CN_055.avif"><img src="../../travel_static/20261107CN_photos/CN_055.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A small tower carved beside a Buddha"></a>
 <a href="../../travel_static/20261107CN_photos/CN_026.avif"><img src="../../travel_static/20261107CN_photos/CN_026.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A large statue inside a cave"></a>
 <a href="../../travel_static/20261107CN_photos/CN_027.avif"><img src="../../travel_static/20261107CN_photos/CN_027.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The building in front of the grottoes"></a>
 
@@ -85,8 +97,11 @@ Xumishan Grottoes
 From Xumishan to Zhongwei
 
 <a href="../../travel_static/20261107CN_photos/CN_037.avif"><img src="../../travel_static/20261107CN_photos/CN_037.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The monumental seated Buddha"></a>
+<a href="../../travel_static/20261107CN_photos/CN_056.avif"><img src="../../travel_static/20261107CN_photos/CN_056.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A distant view of the grottoes across the valley"></a>
+<a href="../../travel_static/20261107CN_photos/CN_057.avif"><img src="../../travel_static/20261107CN_photos/CN_057.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A green river bending between dry hills"></a>
 <a href="../../travel_static/20261107CN_photos/CN_038.avif"><img src="../../travel_static/20261107CN_photos/CN_038.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A bridge crossing the winding river"></a>
 <a href="../../travel_static/20261107CN_photos/CN_039.avif"><img src="../../travel_static/20261107CN_photos/CN_039.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The illuminated drum tower in Zhongwei"></a>
+<a href="../../travel_static/20261107CN_photos/CN_058.avif"><img src="../../travel_static/20261107CN_photos/CN_058.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Golden outlines of the eaves against a dark sky"></a>
 
 **Take the overnight train back to Beijing**
 

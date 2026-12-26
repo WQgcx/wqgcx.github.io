@@ -8,7 +8,7 @@ Kunming City Museum
 
 <a href="../../travel_static/20261114CN_photos/CN_001.avif"><img src="../../travel_static/20261114CN_photos/CN_001.avif" width="32%" style="aspect-ratio:4/3" alt="A bronze fish on a stand"></a>
 <a href="../../travel_static/20261114CN_photos/CN_002.avif"><img src="../../travel_static/20261114CN_photos/CN_002.avif" width="32%" style="aspect-ratio:4/3" alt="Miniature animals on a bronze vessel"></a>
-<a href="../../travel_static/20261114CN_photos/CN_003.avif"><img src="../../travel_static/20261114CN_photos/CN_003.avif" width="32%" style="aspect-ratio:4/3" alt="An ornament with a rectangular opening"></a>
+<a href="../../travel_static/20261114CN_photos/CN_040.avif"><img src="../../travel_static/20261114CN_photos/CN_040.avif" width="32%" style="aspect-ratio:4/3" alt="A face in relief on a round green disc"></a>
 
 Golden Temple
 
@@ -19,7 +19,10 @@ Golden Temple
 Yunnan University and Crossing-the-Bridge Rice Noodles
 
 <a href="../../travel_static/20261114CN_photos/CN_007.avif"><img src="../../travel_static/20261114CN_photos/CN_007.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Sunlight on an old brick building on campus"></a>
+<a href="../../travel_static/20261114CN_photos/CN_041.avif"><img src="../../travel_static/20261114CN_photos/CN_041.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A brick building with white window frames on campus"></a>
+<a href="../../travel_static/20261114CN_photos/CN_042.avif"><img src="../../travel_static/20261114CN_photos/CN_042.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="An avenue of trees leading to a red doorway"></a>
 <a href="../../travel_static/20261114CN_photos/CN_008.avif"><img src="../../travel_static/20261114CN_photos/CN_008.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Ingredients in separate dishes on a wooden tray"></a>
+<a href="../../travel_static/20261114CN_photos/CN_043.avif"><img src="../../travel_static/20261114CN_photos/CN_043.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Three small bowls of colourful toppings"></a>
 <a href="../../travel_static/20261114CN_photos/CN_009.avif"><img src="../../travel_static/20261114CN_photos/CN_009.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The bowl of broth after the ingredients went in"></a>
 
 **Take the train north from Kunming to Yuanmou**
@@ -35,7 +38,10 @@ Yuanmouxi Railway Station and Yuanmou Man Museum
 Yuanmou Earth Forest
 
 <a href="../../travel_static/20261114CN_photos/CN_013.avif"><img src="../../travel_static/20261114CN_photos/CN_013.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Pinnacles beyond a green valley"></a>
+<a href="../../travel_static/20261114CN_photos/CN_044.avif"><img src="../../travel_static/20261114CN_photos/CN_044.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A cluster of reddish columns seen from the ridge"></a>
 <a href="../../travel_static/20261114CN_photos/CN_014.avif"><img src="../../travel_static/20261114CN_photos/CN_014.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A solitary earthen spire"></a>
+<a href="../../travel_static/20261114CN_photos/CN_045.avif"><img src="../../travel_static/20261114CN_photos/CN_045.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A panorama of earthen towers under scattered clouds"></a>
+<a href="../../travel_static/20261114CN_photos/CN_046.avif"><img src="../../travel_static/20261114CN_photos/CN_046.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Pointed formations framing the path"></a>
 <a href="../../travel_static/20261114CN_photos/CN_015.avif"><img src="../../travel_static/20261114CN_photos/CN_015.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Tall columns of earth against a blue sky"></a>
 
 Between the Pillars
@@ -48,15 +54,18 @@ Between the Pillars
 
 Yishala Village
 
+<a href="../../travel_static/20261114CN_photos/CN_047.avif"><img src="../../travel_static/20261114CN_photos/CN_047.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Tiled roofs below a square tower"></a>
 <a href="../../travel_static/20261114CN_photos/CN_019.avif"><img src="../../travel_static/20261114CN_photos/CN_019.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A tree spreading over a red wall"></a>
 <a href="../../travel_static/20261114CN_photos/CN_020.avif"><img src="../../travel_static/20261114CN_photos/CN_020.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Red houses climbing the slope"></a>
 <a href="../../travel_static/20261114CN_photos/CN_021.avif"><img src="../../travel_static/20261114CN_photos/CN_021.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Fields below the village"></a>
+<a href="../../travel_static/20261114CN_photos/CN_048.avif"><img src="../../travel_static/20261114CN_photos/CN_048.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Village rooftops framed by branches"></a>
+<a href="../../travel_static/20261114CN_photos/CN_049.avif"><img src="../../travel_static/20261114CN_photos/CN_049.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A wind turbine on the ridge above the village"></a>
 
 The Jinsha River
 
 <a href="../../travel_static/20261114CN_photos/CN_022.avif"><img src="../../travel_static/20261114CN_photos/CN_022.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The river cutting through a mountain valley"></a>
 <a href="../../travel_static/20261114CN_photos/CN_023.avif"><img src="../../travel_static/20261114CN_photos/CN_023.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Blue water far below the cliffs"></a>
-<a href="../../travel_static/20261114CN_photos/CN_024.avif"><img src="../../travel_static/20261114CN_photos/CN_024.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A red courtyard wall back in Yishala"></a>
+<a href="../../travel_static/20261114CN_photos/CN_050.avif"><img src="../../travel_static/20261114CN_photos/CN_050.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Red houses and tiled roofs framed by leaves"></a>
 
 **Continue by train to Xichang**
 
@@ -65,7 +74,10 @@ The Jinsha River
 On the Original Chengdu–Kunming Railway
 
 <a href="../../travel_static/20261114CN_photos/CN_025.avif"><img src="../../travel_static/20261114CN_photos/CN_025.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The brick facade of Ganluo Railway Station"></a>
+<a href="../../travel_static/20261114CN_photos/CN_051.avif"><img src="../../travel_static/20261114CN_photos/CN_051.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A pale green river winding between steep slopes"></a>
 <a href="../../travel_static/20261114CN_photos/CN_026.avif"><img src="../../travel_static/20261114CN_photos/CN_026.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The name above the entrance to Guancunba Station"></a>
+<a href="../../travel_static/20261114CN_photos/CN_052.avif"><img src="../../travel_static/20261114CN_photos/CN_052.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A view upstream from the water’s edge"></a>
+<a href="../../travel_static/20261114CN_photos/CN_053.avif"><img src="../../travel_static/20261114CN_photos/CN_053.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Railway tracks and a tunnel seen from above"></a>
 <a href="../../travel_static/20261114CN_photos/CN_027.avif"><img src="../../travel_static/20261114CN_photos/CN_027.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Tracks passing between the houses and the Dadu River"></a>
 
 Guancunba Tunnel and the Dadu River Gorge
@@ -73,6 +85,9 @@ Guancunba Tunnel and the Dadu River Gorge
 <a href="../../travel_static/20261114CN_photos/CN_028.avif"><img src="../../travel_static/20261114CN_photos/CN_028.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The railway tunnel portal"></a>
 <a href="../../travel_static/20261114CN_photos/CN_029.avif"><img src="../../travel_static/20261114CN_photos/CN_029.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A bridge crossing the green river"></a>
 <a href="../../travel_static/20261114CN_photos/CN_030.avif"><img src="../../travel_static/20261114CN_photos/CN_030.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A narrow road at the foot of the cliffs"></a>
+<a href="../../travel_static/20261114CN_photos/CN_054.avif"><img src="../../travel_static/20261114CN_photos/CN_054.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A pink suspension bridge stretching across the gorge"></a>
+<a href="../../travel_static/20261114CN_photos/CN_055.avif"><img src="../../travel_static/20261114CN_photos/CN_055.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The roadway over the water seen from the bridge"></a>
+<a href="../../travel_static/20261114CN_photos/CN_056.avif"><img src="../../travel_static/20261114CN_photos/CN_056.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Jagged peaks beyond the gorge"></a>
 
 Along the Old Railway
 
@@ -93,8 +108,11 @@ Yongling Mausoleum of Wang Jian
 From Yongling to Ping’an Bridge Cathedral
 
 <a href="../../travel_static/20261114CN_photos/CN_037.avif"><img src="../../travel_static/20261114CN_photos/CN_037.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The vaulted central passage"></a>
+<a href="../../travel_static/20261114CN_photos/CN_057.avif"><img src="../../travel_static/20261114CN_photos/CN_057.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A fragment of carved stone on display"></a>
+<a href="../../travel_static/20261114CN_photos/CN_058.avif"><img src="../../travel_static/20261114CN_photos/CN_058.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A green glazed disc with a raised pattern"></a>
 <a href="../../travel_static/20261114CN_photos/CN_038.avif"><img src="../../travel_static/20261114CN_photos/CN_038.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The front of the cathedral in the afternoon sun"></a>
 <a href="../../travel_static/20261114CN_photos/CN_039.avif"><img src="../../travel_static/20261114CN_photos/CN_039.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A covered passage along the courtyard"></a>
+<a href="../../travel_static/20261114CN_photos/CN_059.avif"><img src="../../travel_static/20261114CN_photos/CN_059.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A round turret on the side of the cathedral"></a>
 
 **Fly Hainan Airlines from Chengdu to Beijing**
 

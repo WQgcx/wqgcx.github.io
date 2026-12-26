@@ -12,8 +12,11 @@ ANA at Haneda
 
 Inside the Maintenance Hangar
 
+<a href="../../travel_static/20261126JP_photos/JP_058.avif"><img src="../../travel_static/20261126JP_photos/JP_058.avif" width="32%" style="aspect-ratio:4/3" alt="An aircraft seen from above in the open hangar"></a>
 <a href="../../travel_static/20261126JP_photos/JP_004.avif"><img src="../../travel_static/20261126JP_photos/JP_004.avif" width="32%" style="aspect-ratio:4/3" alt="An ANA jet surrounded by work platforms"></a>
+<a href="../../travel_static/20261126JP_photos/JP_059.avif"><img src="../../travel_static/20261126JP_photos/JP_059.avif" width="32%" style="aspect-ratio:4/3" alt="A close view of the cockpit and front door"></a>
 <a href="../../travel_static/20261126JP_photos/JP_005.avif"><img src="../../travel_static/20261126JP_photos/JP_005.avif" width="32%" style="aspect-ratio:4/3" alt="Looking into an engine"></a>
+<a href="../../travel_static/20261126JP_photos/JP_060.avif"><img src="../../travel_static/20261126JP_photos/JP_060.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A blue ANA tail beside the open hangar doors"></a>
 <a href="../../travel_static/20261126JP_photos/JP_006.avif"><img src="../../travel_static/20261126JP_photos/JP_006.avif" width="32%" style="aspect-ratio:4/3" alt="A nose-on view beneath the steel roof"></a>
 
 **27/Nov/2026: Takachiho and Nobeoka**
@@ -42,19 +45,25 @@ Aoshima
 
 <a href="../../travel_static/20261126JP_photos/JP_016.avif"><img src="../../travel_static/20261126JP_photos/JP_016.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A torii gate beside the sea"></a>
 <a href="../../travel_static/20261126JP_photos/JP_017.avif"><img src="../../travel_static/20261126JP_photos/JP_017.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The shrine seen through the red gate"></a>
+<a href="../../travel_static/20261126JP_photos/JP_061.avif"><img src="../../travel_static/20261126JP_photos/JP_061.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A small red shrine under the trees"></a>
+<a href="../../travel_static/20261126JP_photos/JP_062.avif"><img src="../../travel_static/20261126JP_photos/JP_062.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The shrine courtyard beneath a clearing sky"></a>
 <a href="../../travel_static/20261126JP_photos/JP_018.avif"><img src="../../travel_static/20261126JP_photos/JP_018.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Rows of rock stretching out into the waves"></a>
+<a href="../../travel_static/20261126JP_photos/JP_063.avif"><img src="../../travel_static/20261126JP_photos/JP_063.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The path across the beach to the wooded island"></a>
 
 Sun Messe Nichinan
 
-<a href="../../travel_static/20261126JP_photos/JP_019.avif"><img src="../../travel_static/20261126JP_photos/JP_019.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Seven moai on the hillside"></a>
+<a href="../../travel_static/20261126JP_photos/JP_064.avif"><img src="../../travel_static/20261126JP_photos/JP_064.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The statues rising above shrubs with the Pacific beyond"></a>
 <a href="../../travel_static/20261126JP_photos/JP_020.avif"><img src="../../travel_static/20261126JP_photos/JP_020.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The statues and the Pacific from above"></a>
 <a href="../../travel_static/20261126JP_photos/JP_021.avif"><img src="../../travel_static/20261126JP_photos/JP_021.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The line of statues against the blue sky"></a>
 
 Udo Shrine
 
 <a href="../../travel_static/20261126JP_photos/JP_022.avif"><img src="../../travel_static/20261126JP_photos/JP_022.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A bright red gate on the coast"></a>
+<a href="../../travel_static/20261126JP_photos/JP_065.avif"><img src="../../travel_static/20261126JP_photos/JP_065.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Red torii gates lining a stone staircase"></a>
+<a href="../../travel_static/20261126JP_photos/JP_066.avif"><img src="../../travel_static/20261126JP_photos/JP_066.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A stone lantern beside the red railings above the sea"></a>
 <a href="../../travel_static/20261126JP_photos/JP_023.avif"><img src="../../travel_static/20261126JP_photos/JP_023.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A vermilion shrine beneath the rock"></a>
 <a href="../../travel_static/20261126JP_photos/JP_024.avif"><img src="../../travel_static/20261126JP_photos/JP_024.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Waves washing through the gap between the rocks"></a>
+<a href="../../travel_static/20261126JP_photos/JP_067.avif"><img src="../../travel_static/20261126JP_photos/JP_067.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Sunlight on jagged rocks along the coast"></a>
 
 **29/Nov/2026: Ibusuki and Kagoshima**
 
@@ -72,7 +81,7 @@ Cape Nagasakibana
 
 Along the Coast
 
-<a href="../../travel_static/20261126JP_photos/JP_031.avif"><img src="../../travel_static/20261126JP_photos/JP_031.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The outline of the volcano beyond the sea"></a>
+<a href="../../travel_static/20261126JP_photos/JP_068.avif"><img src="../../travel_static/20261126JP_photos/JP_068.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A wooded headland above a rocky shore"></a>
 <a href="../../travel_static/20261126JP_photos/JP_032.avif"><img src="../../travel_static/20261126JP_photos/JP_032.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A path leading down to the white lighthouse"></a>
 <a href="../../travel_static/20261126JP_photos/JP_033.avif"><img src="../../travel_static/20261126JP_photos/JP_033.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Mount Kaimon framed by branches"></a>
 
@@ -87,8 +96,11 @@ Back to Kagoshima
 Sengan-en
 
 <a href="../../travel_static/20261126JP_photos/JP_037.avif"><img src="../../travel_static/20261126JP_photos/JP_037.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The foundations of the reverberatory furnace"></a>
+<a href="../../travel_static/20261126JP_photos/JP_069.avif"><img src="../../travel_static/20261126JP_photos/JP_069.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Pots of flowers on both sides of a timber gateway"></a>
 <a href="../../travel_static/20261126JP_photos/JP_038.avif"><img src="../../travel_static/20261126JP_photos/JP_038.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A sculpted pine in the garden"></a>
+<a href="../../travel_static/20261126JP_photos/JP_070.avif"><img src="../../travel_static/20261126JP_photos/JP_070.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A vermilion gate beneath the wooded hillside"></a>
 <a href="../../travel_static/20261126JP_photos/JP_039.avif"><img src="../../travel_static/20261126JP_photos/JP_039.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The volcano beyond the garden hedge"></a>
+<a href="../../travel_static/20261126JP_photos/JP_071.avif"><img src="../../travel_static/20261126JP_photos/JP_071.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Sunshine falling through golden leaves in the garden"></a>
 
 Inside the Shimadzu Estate
 
@@ -100,6 +112,9 @@ Across Kagoshima Bay
 
 <a href="../../travel_static/20261126JP_photos/JP_043.avif"><img src="../../travel_static/20261126JP_photos/JP_043.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Sakurajima from the water"></a>
 <a href="../../travel_static/20261126JP_photos/JP_044.avif"><img src="../../travel_static/20261126JP_photos/JP_044.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A plume above the crater"></a>
+<a href="../../travel_static/20261126JP_photos/JP_072.avif"><img src="../../travel_static/20261126JP_photos/JP_072.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A field of dark volcanic rocks above the bay"></a>
+<a href="../../travel_static/20261126JP_photos/JP_073.avif"><img src="../../travel_static/20261126JP_photos/JP_073.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The deeply furrowed slopes of Sakurajima"></a>
+<a href="../../travel_static/20261126JP_photos/JP_074.avif"><img src="../../travel_static/20261126JP_photos/JP_074.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The coastline fading into the hazy distance"></a>
 <a href="../../travel_static/20261126JP_photos/JP_045.avif"><img src="../../travel_static/20261126JP_photos/JP_045.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The view back towards Kagoshima"></a>
 
 **01/Dec/2026: Kirishima**
@@ -108,7 +123,10 @@ Kirishima Onsen
 
 <a href="../../travel_static/20261126JP_photos/JP_046.avif"><img src="../../travel_static/20261126JP_photos/JP_046.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Orange foliage on the hillside"></a>
 <a href="../../travel_static/20261126JP_photos/JP_047.avif"><img src="../../travel_static/20261126JP_photos/JP_047.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Steam rising through the trees"></a>
+<a href="../../travel_static/20261126JP_photos/JP_075.avif"><img src="../../travel_static/20261126JP_photos/JP_075.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Bright orange branches against a dark evergreen canopy"></a>
 <a href="../../travel_static/20261126JP_photos/JP_048.avif"><img src="../../travel_static/20261126JP_photos/JP_048.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Red leaves above a roadside stop"></a>
+<a href="../../travel_static/20261126JP_photos/JP_076.avif"><img src="../../travel_static/20261126JP_photos/JP_076.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A golden maple on the wooded slope"></a>
+<a href="../../travel_static/20261126JP_photos/JP_077.avif"><img src="../../travel_static/20261126JP_photos/JP_077.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A close view of scarlet maple leaves"></a>
 
 From the Kirishima Highlands
 
@@ -119,8 +137,14 @@ From the Kirishima Highlands
 Kirishima Jingū
 
 <a href="../../travel_static/20261126JP_photos/JP_052.avif"><img src="../../travel_static/20261126JP_photos/JP_052.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Red railings beneath the maple trees"></a>
+<a href="../../travel_static/20261126JP_photos/JP_078.avif"><img src="../../travel_static/20261126JP_photos/JP_078.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A lantern beneath a canopy of red leaves"></a>
+<a href="../../travel_static/20261126JP_photos/JP_079.avif"><img src="../../travel_static/20261126JP_photos/JP_079.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A tall vermilion torii framing the approach"></a>
 <a href="../../travel_static/20261126JP_photos/JP_053.avif"><img src="../../travel_static/20261126JP_photos/JP_053.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A torii gate on the wooded approach"></a>
+<a href="../../travel_static/20261126JP_photos/JP_080.avif"><img src="../../travel_static/20261126JP_photos/JP_080.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Orange leaves above a red crossbeam"></a>
+<a href="../../travel_static/20261126JP_photos/JP_081.avif"><img src="../../travel_static/20261126JP_photos/JP_081.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The shrine buildings seen from the courtyard"></a>
 <a href="../../travel_static/20261126JP_photos/JP_054.avif"><img src="../../travel_static/20261126JP_photos/JP_054.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Colourful carvings above the shrine entrance"></a>
+<a href="../../travel_static/20261126JP_photos/JP_082.avif"><img src="../../travel_static/20261126JP_photos/JP_082.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Looking back through the torii towards the sky"></a>
+<a href="../../travel_static/20261126JP_photos/JP_083.avif"><img src="../../travel_static/20261126JP_photos/JP_083.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Red maple branches arching over a tiled roof"></a>
 
 **01/Dec/2026–02/Dec/2026: From Kagoshima to Beijing via Tokyo Haneda**
 

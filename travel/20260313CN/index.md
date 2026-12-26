@@ -14,6 +14,9 @@ From the Caves to the Fields
 
 <a href="../../travel_static/20260313CN_photos/CN_004.avif"><img src="../../travel_static/20260313CN_photos/CN_004.avif" width="32%" style="aspect-ratio:4/3" alt="Illuminated limestone formations"></a>
 <a href="../../travel_static/20260313CN_photos/CN_005.avif"><img src="../../travel_static/20260313CN_photos/CN_005.avif" width="32%" style="aspect-ratio:4/3" alt="A blue arch reflected in the water"></a>
+<a href="../../travel_static/20260313CN_photos/CN_025.avif"><img src="../../travel_static/20260313CN_photos/CN_025.avif" width="32%" style="aspect-ratio:4/3" alt="Reflections of the lit cavern in still water"></a>
+<a href="../../travel_static/20260313CN_photos/CN_026.avif"><img src="../../travel_static/20260313CN_photos/CN_026.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Blue light along the waterline beneath the rocks"></a>
+<a href="../../travel_static/20260313CN_photos/CN_027.avif"><img src="../../travel_static/20260313CN_photos/CN_027.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Red and gold bands of light on the limestone"></a>
 <a href="../../travel_static/20260313CN_photos/CN_006.avif"><img src="../../travel_static/20260313CN_photos/CN_006.avif" width="32%" style="aspect-ratio:4/3" alt="Yellow fields between the peaks"></a>
 
 **15/Mar/2026: Xingyi**
@@ -23,6 +26,9 @@ Wanfenglin
 <a href="../../travel_static/20260313CN_photos/CN_007.avif"><img src="../../travel_static/20260313CN_photos/CN_007.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Rounded hills rising out of the farmland"></a>
 <a href="../../travel_static/20260313CN_photos/CN_008.avif"><img src="../../travel_static/20260313CN_photos/CN_008.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A village tucked between the peaks"></a>
 <a href="../../travel_static/20260313CN_photos/CN_009.avif"><img src="../../travel_static/20260313CN_photos/CN_009.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Concentric rings in the fields"></a>
+<a href="../../travel_static/20260313CN_photos/CN_028.avif"><img src="../../travel_static/20260313CN_photos/CN_028.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A field of green below the hazy ridgeline"></a>
+<a href="../../travel_static/20260313CN_photos/CN_029.avif"><img src="../../travel_static/20260313CN_photos/CN_029.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Patches of sun on the fields between the peaks"></a>
+<a href="../../travel_static/20260313CN_photos/CN_030.avif"><img src="../../travel_static/20260313CN_photos/CN_030.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A wide view of the farmland below the village"></a>
 
 Through the Valley
 
@@ -37,8 +43,11 @@ Through the Valley
 Mount Fanjing
 
 <a href="../../travel_static/20260313CN_photos/CN_013.avif"><img src="../../travel_static/20260313CN_photos/CN_013.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A tiled gateway at the foot of the mountain"></a>
+<a href="../../travel_static/20260313CN_photos/CN_031.avif"><img src="../../travel_static/20260313CN_photos/CN_031.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A wooden walkway disappearing into the fog"></a>
+<a href="../../travel_static/20260313CN_photos/CN_032.avif"><img src="../../travel_static/20260313CN_photos/CN_032.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The silhouette of a temple roof in the mist"></a>
 <a href="../../travel_static/20260313CN_photos/CN_014.avif"><img src="../../travel_static/20260313CN_photos/CN_014.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A narrow stone bridge in the mist"></a>
 <a href="../../travel_static/20260313CN_photos/CN_015.avif"><img src="../../travel_static/20260313CN_photos/CN_015.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A path along the cliff"></a>
+<a href="../../travel_static/20260313CN_photos/CN_033.avif"><img src="../../travel_static/20260313CN_photos/CN_033.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Gold characters on a stone pillar"></a>
 
 Up to Mushroom Stone
 
