@@ -4,8 +4,11 @@
 
 Jade Emperor Pavilion in Yuzhou
 
+<a href="../../travel_static/20260531CN_photos/CN_031.avif"><img src="../../travel_static/20260531CN_photos/CN_031.avif" width="32%" style="aspect-ratio:4/3" alt="The pavilion rising above a sunlit wall"></a>
 <a href="../../travel_static/20260531CN_photos/CN_001.avif"><img src="../../travel_static/20260531CN_photos/CN_001.avif" width="32%" style="aspect-ratio:4/3" alt="The front courtyard of the pavilion"></a>
+<a href="../../travel_static/20260531CN_photos/CN_032.avif"><img src="../../travel_static/20260531CN_photos/CN_032.avif" width="32%" style="aspect-ratio:4/3" alt="Green roof tiles seen from the courtyard"></a>
 <a href="../../travel_static/20260531CN_photos/CN_002.avif"><img src="../../travel_static/20260531CN_photos/CN_002.avif" width="32%" style="aspect-ratio:4/3" alt="Murals and painted beams inside the hall"></a>
+<a href="../../travel_static/20260531CN_photos/CN_033.avif"><img src="../../travel_static/20260531CN_photos/CN_033.avif" width="32%" style="aspect-ratio:4/3" alt="A mural of figures in colourful robes"></a>
 <a href="../../travel_static/20260531CN_photos/CN_003.avif"><img src="../../travel_static/20260531CN_photos/CN_003.avif" width="32%" style="aspect-ratio:4/3" alt="The upper storeys from the terrace"></a>
 
 Changping Granary and Lingyan Temple
@@ -17,7 +20,10 @@ Changping Granary and Lingyan Temple
 Zhenwu Temple and Nan’an Temple Pagoda
 
 <a href="../../travel_static/20260531CN_photos/CN_007.avif"><img src="../../travel_static/20260531CN_photos/CN_007.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A tiled roof over the entrance"></a>
+<a href="../../travel_static/20260531CN_photos/CN_034.avif"><img src="../../travel_static/20260531CN_photos/CN_034.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A carved timber canopy seen from below"></a>
 <a href="../../travel_static/20260531CN_photos/CN_008.avif"><img src="../../travel_static/20260531CN_photos/CN_008.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Figures painted along the wall"></a>
+<a href="../../travel_static/20260531CN_photos/CN_035.avif"><img src="../../travel_static/20260531CN_photos/CN_035.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The glazed roof ridge in the sun"></a>
+<a href="../../travel_static/20260531CN_photos/CN_036.avif"><img src="../../travel_static/20260531CN_photos/CN_036.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The pagoda between willow branches"></a>
 <a href="../../travel_static/20260531CN_photos/CN_009.avif"><img src="../../travel_static/20260531CN_photos/CN_009.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The pagoda rising above the tiled roofs"></a>
 
 Geyuan Temple
@@ -37,7 +43,10 @@ Xingwen Pagoda
 Western Qing Tombs · Tailing
 
 <a href="../../travel_static/20260531CN_photos/CN_016.avif"><img src="../../travel_static/20260531CN_photos/CN_016.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Stone arches across the approach"></a>
+<a href="../../travel_static/20260531CN_photos/CN_037.avif"><img src="../../travel_static/20260531CN_photos/CN_037.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A golden roof above the red walls"></a>
 <a href="../../travel_static/20260531CN_photos/CN_017.avif"><img src="../../travel_static/20260531CN_photos/CN_017.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A carved stone elephant beside the path"></a>
+<a href="../../travel_static/20260531CN_photos/CN_038.avif"><img src="../../travel_static/20260531CN_photos/CN_038.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A glazed dragon panel between stone posts"></a>
+<a href="../../travel_static/20260531CN_photos/CN_039.avif"><img src="../../travel_static/20260531CN_photos/CN_039.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The entrance gate with mountains in the background"></a>
 <a href="../../travel_static/20260531CN_photos/CN_018.avif"><img src="../../travel_static/20260531CN_photos/CN_018.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The red and gold main hall"></a>
 
 Western Qing Tombs · Muling
@@ -49,7 +58,10 @@ Western Qing Tombs · Muling
 Western Qing Tombs · Chongling
 
 <a href="../../travel_static/20260531CN_photos/CN_022.avif"><img src="../../travel_static/20260531CN_photos/CN_022.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The gate against the mountains"></a>
+<a href="../../travel_static/20260531CN_photos/CN_040.avif"><img src="../../travel_static/20260531CN_photos/CN_040.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A double roof above an arched doorway"></a>
+<a href="../../travel_static/20260531CN_photos/CN_041.avif"><img src="../../travel_static/20260531CN_photos/CN_041.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The main hall seen across the stone terrace"></a>
 <a href="../../travel_static/20260531CN_photos/CN_023.avif"><img src="../../travel_static/20260531CN_photos/CN_023.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Green and blue panels on the ceiling"></a>
+<a href="../../travel_static/20260531CN_photos/CN_042.avif"><img src="../../travel_static/20260531CN_photos/CN_042.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Stone vessels in front of the tower"></a>
 <a href="../../travel_static/20260531CN_photos/CN_024.avif"><img src="../../travel_static/20260531CN_photos/CN_024.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The vaulted passage into the burial chamber"></a>
 
 Yongfu Temple

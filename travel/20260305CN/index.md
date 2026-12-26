@@ -7,7 +7,7 @@
 Xingcheng Ancient City
 
 <a href="../../travel_static/20260305CN_photos/CN_001.avif"><img src="../../travel_static/20260305CN_photos/CN_001.avif" width="32%" style="aspect-ratio:4/3" alt="Snow on the ground around the city gate"></a>
-<a href="../../travel_static/20260305CN_photos/CN_002.avif"><img src="../../travel_static/20260305CN_photos/CN_002.avif" width="32%" style="aspect-ratio:4/3" alt="The drum tower at the end of the street"></a>
+<a href="../../travel_static/20260305CN_photos/CN_028.avif"><img src="../../travel_static/20260305CN_photos/CN_028.avif" width="32%" style="aspect-ratio:4/3" alt="The drum tower beyond red lanterns lining the snowy road"></a>
 <a href="../../travel_static/20260305CN_photos/CN_003.avif"><img src="../../travel_static/20260305CN_photos/CN_003.avif" width="32%" style="aspect-ratio:4/3" alt="A carved stone archway over the road"></a>
 
 Xingcheng Confucian Temple
@@ -27,8 +27,11 @@ Guangji Temple Pagoda
 Wanfotang Grottoes
 
 <a href="../../travel_static/20260305CN_photos/CN_010.avif"><img src="../../travel_static/20260305CN_photos/CN_010.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A seated Buddha against the rock"></a>
+<a href="../../travel_static/20260305CN_photos/CN_029.avif"><img src="../../travel_static/20260305CN_photos/CN_029.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Concentric rings carved in stone"></a>
 <a href="../../travel_static/20260305CN_photos/CN_011.avif"><img src="../../travel_static/20260305CN_photos/CN_011.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Rows of small figures on the cave wall"></a>
 <a href="../../travel_static/20260305CN_photos/CN_012.avif"><img src="../../travel_static/20260305CN_photos/CN_012.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Faded pigment on the ceiling"></a>
+<a href="../../travel_static/20260305CN_photos/CN_030.avif"><img src="../../travel_static/20260305CN_photos/CN_030.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Rows of painted arches above a small niche"></a>
+<a href="../../travel_static/20260305CN_photos/CN_031.avif"><img src="../../travel_static/20260305CN_photos/CN_031.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A fan of carved arms around a seated figure"></a>
 
 Guangsheng Temple Pagoda
 
@@ -38,8 +41,11 @@ Guangsheng Temple Pagoda
 
 Fengguo Temple
 
+<a href="../../travel_static/20260305CN_photos/CN_032.avif"><img src="../../travel_static/20260305CN_photos/CN_032.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A red gateway framing the temple beyond"></a>
 <a href="../../travel_static/20260305CN_photos/CN_016.avif"><img src="../../travel_static/20260305CN_photos/CN_016.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The broad facade of the main hall"></a>
 <a href="../../travel_static/20260305CN_photos/CN_017.avif"><img src="../../travel_static/20260305CN_photos/CN_017.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Seated Buddhas beneath the timber roof"></a>
+<a href="../../travel_static/20260305CN_photos/CN_033.avif"><img src="../../travel_static/20260305CN_photos/CN_033.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Standing figures beside a seated Buddha"></a>
+<a href="../../travel_static/20260305CN_photos/CN_034.avif"><img src="../../travel_static/20260305CN_photos/CN_034.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Timber brackets and beams inside the hall"></a>
 <a href="../../travel_static/20260305CN_photos/CN_018.avif"><img src="../../travel_static/20260305CN_photos/CN_018.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A corner of the eaves seen from below"></a>
 
 **07/Mar/2026: Beizhen**
@@ -53,8 +59,11 @@ Chongxing Temple and Guangning Old Town
 Beizhen Temple
 
 <a href="../../travel_static/20260305CN_photos/CN_022.avif"><img src="../../travel_static/20260305CN_photos/CN_022.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Three arches beneath a green roof"></a>
+<a href="../../travel_static/20260305CN_photos/CN_035.avif"><img src="../../travel_static/20260305CN_photos/CN_035.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A broad flight of steps leading to the hall"></a>
+<a href="../../travel_static/20260305CN_photos/CN_036.avif"><img src="../../travel_static/20260305CN_photos/CN_036.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Sunlit red walls beneath a green tiled roof"></a>
 <a href="../../travel_static/20260305CN_photos/CN_023.avif"><img src="../../travel_static/20260305CN_photos/CN_023.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Inside the main hall"></a>
 <a href="../../travel_static/20260305CN_photos/CN_024.avif"><img src="../../travel_static/20260305CN_photos/CN_024.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Painted figures on the wall"></a>
+<a href="../../travel_static/20260305CN_photos/CN_037.avif"><img src="../../travel_static/20260305CN_photos/CN_037.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Small figures along the end of the roof ridge"></a>
 
 Temple Courtyards
 

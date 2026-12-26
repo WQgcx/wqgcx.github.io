@@ -13,8 +13,11 @@ Yanqing Temple Pagoda and the Brothers’ Archway
 Shisi Temple
 
 <a href="../../travel_static/20260731CN_photos/CN_004.avif"><img src="../../travel_static/20260731CN_photos/CN_004.avif" width="32%" style="aspect-ratio:4/3" alt="The temple and its reflection in the pond"></a>
+<a href="../../travel_static/20260731CN_photos/CN_031.avif"><img src="../../travel_static/20260731CN_photos/CN_031.avif" width="32%" style="aspect-ratio:4/3" alt="The timber gallery along the side of the temple"></a>
 <a href="../../travel_static/20260731CN_photos/CN_005.avif"><img src="../../travel_static/20260731CN_photos/CN_005.avif" width="32%" style="aspect-ratio:4/3" alt="A two-storey timber structure against the hillside"></a>
+<a href="../../travel_static/20260731CN_photos/CN_032.avif"><img src="../../travel_static/20260731CN_photos/CN_032.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A small hall backed by tall trees"></a>
 <a href="../../travel_static/20260731CN_photos/CN_006.avif"><img src="../../travel_static/20260731CN_photos/CN_006.avif" width="32%" style="aspect-ratio:4/3" alt="The roof structure viewed from the centre of the hall"></a>
+<a href="../../travel_static/20260731CN_photos/CN_033.avif"><img src="../../travel_static/20260731CN_photos/CN_033.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The tip of a tiled roof against the bamboo"></a>
 
 Around Shisi Temple
 
@@ -25,15 +28,21 @@ Around Shisi Temple
 Covered Bridges of Jingning
 
 <a href="../../travel_static/20260731CN_photos/CN_010.avif"><img src="../../travel_static/20260731CN_photos/CN_010.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A covered span connecting the houses"></a>
+<a href="../../travel_static/20260731CN_photos/CN_034.avif"><img src="../../travel_static/20260731CN_photos/CN_034.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Red lanterns hanging along the covered walkway"></a>
 <a href="../../travel_static/20260731CN_photos/CN_011.avif"><img src="../../travel_static/20260731CN_photos/CN_011.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Diagonal timbers supporting the bridge deck"></a>
 <a href="../../travel_static/20260731CN_photos/CN_012.avif"><img src="../../travel_static/20260731CN_photos/CN_012.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="An arched bridge in a wooded ravine"></a>
+<a href="../../travel_static/20260731CN_photos/CN_035.avif"><img src="../../travel_static/20260731CN_photos/CN_035.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Timber posts lining the path across the ravine"></a>
+<a href="../../travel_static/20260731CN_photos/CN_036.avif"><img src="../../travel_static/20260731CN_photos/CN_036.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The entrance pavilion at the end of the span"></a>
 
 **02/Aug/2026: Longquan and Qingyuan**
 
 Yonghe Bridge
 
+<a href="../../travel_static/20260731CN_photos/CN_037.avif"><img src="../../travel_static/20260731CN_photos/CN_037.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The bridge and mountains reflected in the river"></a>
 <a href="../../travel_static/20260731CN_photos/CN_013.avif"><img src="../../travel_static/20260731CN_photos/CN_013.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The long bridge across the river"></a>
+<a href="../../travel_static/20260731CN_photos/CN_038.avif"><img src="../../travel_static/20260731CN_photos/CN_038.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The tiers of the entrance rising against blue sky"></a>
 <a href="../../travel_static/20260731CN_photos/CN_014.avif"><img src="../../travel_static/20260731CN_photos/CN_014.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The name board at the entrance"></a>
+<a href="../../travel_static/20260731CN_photos/CN_039.avif"><img src="../../travel_static/20260731CN_photos/CN_039.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A corner of the bridge roof overlooking the hills"></a>
 <a href="../../travel_static/20260731CN_photos/CN_015.avif"><img src="../../travel_static/20260731CN_photos/CN_015.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Timbers radiating out from the centre of the ceiling"></a>
 
 Former Longquan Campus of Zhejiang University
@@ -62,8 +71,11 @@ Buchan Bridge and the Village
 
 Three Covered Bridges in Qingyuan
 
+<a href="../../travel_static/20260731CN_photos/CN_040.avif"><img src="../../travel_static/20260731CN_photos/CN_040.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A low covered bridge among the trees"></a>
 <a href="../../travel_static/20260731CN_photos/CN_028.avif"><img src="../../travel_static/20260731CN_photos/CN_028.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Lanterns inside Futian Bridge"></a>
 <a href="../../travel_static/20260731CN_photos/CN_029.avif"><img src="../../travel_static/20260731CN_photos/CN_029.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The red arch of Yonggui Bridge reflected in the water"></a>
+<a href="../../travel_static/20260731CN_photos/CN_041.avif"><img src="../../travel_static/20260731CN_photos/CN_041.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A red timber span seen from the riverbank"></a>
+<a href="../../travel_static/20260731CN_photos/CN_042.avif"><img src="../../travel_static/20260731CN_photos/CN_042.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A painted bird in an octagonal panel"></a>
 <a href="../../travel_static/20260731CN_photos/CN_030.avif"><img src="../../travel_static/20260731CN_photos/CN_030.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A wooden bridge over a stream in the trees"></a>
 
 **Return to Shanghai by train from Qingyuan via Jinhua**
