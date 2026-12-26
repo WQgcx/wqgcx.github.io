@@ -8,7 +8,10 @@ The Tomb of the Marquis of Haihun
 
 <a href="../../travel_static/20260201CN_photos/CN_001.avif"><img src="../../travel_static/20260201CN_photos/CN_001.avif" width="32%" style="aspect-ratio:4/3" alt="A lidded bronze vessel on three legs"></a>
 <a href="../../travel_static/20260201CN_photos/CN_002.avif"><img src="../../travel_static/20260201CN_photos/CN_002.avif" width="32%" style="aspect-ratio:4/3" alt="A green jade disc with a central opening"></a>
-<a href="../../travel_static/20260201CN_photos/CN_003.avif"><img src="../../travel_static/20260201CN_photos/CN_003.avif" width="32%" style="aspect-ratio:4/3" alt="Rows of gold coins on display"></a>
+<a href="../../travel_static/20260201CN_photos/CN_016.avif"><img src="../../travel_static/20260201CN_photos/CN_016.avif" width="32%" style="aspect-ratio:4/3" alt="A close view of the patterns on the coins"></a>
+<a href="../../travel_static/20260201CN_photos/CN_017.avif"><img src="../../travel_static/20260201CN_photos/CN_017.avif" width="32%" style="aspect-ratio:4/3" alt="A pale carved disc with a scalloped edge"></a>
+<a href="../../travel_static/20260201CN_photos/CN_018.avif"><img src="../../travel_static/20260201CN_photos/CN_018.avif" width="32%" style="aspect-ratio:4/3" alt="Amber markings in a polished stone"></a>
+<a href="../../travel_static/20260201CN_photos/CN_019.avif"><img src="../../travel_static/20260201CN_photos/CN_019.avif" width="32%" style="aspect-ratio:4/3" alt="A small ornament illuminated against a black backdrop"></a>
 
 Bronzes from the Western Han Dynasty
 
@@ -26,6 +29,9 @@ Inside the Museum
 
 <a href="../../travel_static/20260201CN_photos/CN_010.avif"><img src="../../travel_static/20260201CN_photos/CN_010.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A carved hook in a glass case"></a>
 <a href="../../travel_static/20260201CN_photos/CN_011.avif"><img src="../../travel_static/20260201CN_photos/CN_011.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A stemmed cup supported by a small figure"></a>
+<a href="../../travel_static/20260201CN_photos/CN_020.avif"><img src="../../travel_static/20260201CN_photos/CN_020.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A small round vessel against red cloth"></a>
+<a href="../../travel_static/20260201CN_photos/CN_021.avif"><img src="../../travel_static/20260201CN_photos/CN_021.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Gold objects arranged under a spotlight"></a>
+<a href="../../travel_static/20260201CN_photos/CN_022.avif"><img src="../../travel_static/20260201CN_photos/CN_022.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The burial chamber seen from above"></a>
 <a href="../../travel_static/20260201CN_photos/CN_012.avif"><img src="../../travel_static/20260201CN_photos/CN_012.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Chariot wheels in the excavation pit"></a>
 
 **02/Feb/2026: Jinxian, Yingtan and Leping**
