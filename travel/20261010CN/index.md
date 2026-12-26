@@ -20,20 +20,26 @@ From the Summit to Jinjiang Grand Canyon
 
 Waterfalls in the Morning
 
-<a href="../../travel_static/20261010CN_photos/CN_007.avif"><img src="../../travel_static/20261010CN_photos/CN_007.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Water cascading over a wide ledge"></a>
-<a href="../../travel_static/20261010CN_photos/CN_008.avif"><img src="../../travel_static/20261010CN_photos/CN_008.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="White water between dark rocks"></a>
+<a href="../../travel_static/20261010CN_photos/South_01.avif"><img src="../../travel_static/20261010CN_photos/South_01_sm.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Morning sun on the trees reflected above the falls"></a>
+<a href="../../travel_static/20261010CN_photos/South_02.avif"><img src="../../travel_static/20261010CN_photos/South_02_sm.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A broad curtain of water seen from downstream"></a>
 <a href="../../travel_static/20261010CN_photos/CN_009.avif"><img src="../../travel_static/20261010CN_photos/CN_009.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Golden trees above the falls"></a>
 
 Heaven Lake from the South
 
-<a href="../../travel_static/20261010CN_photos/CN_010.avif"><img src="../../travel_static/20261010CN_photos/CN_010.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The lakeside marker against the crater rim"></a>
-<a href="../../travel_static/20261010CN_photos/CN_011.avif"><img src="../../travel_static/20261010CN_photos/CN_011.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Blue water framed by a volcanic outcrop"></a>
-<a href="../../travel_static/20261010CN_photos/CN_012.avif"><img src="../../travel_static/20261010CN_photos/CN_012.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A sheer headland on the opposite shore"></a>
+<a href="../../travel_static/20261010CN_photos/South_03.avif"><img src="../../travel_static/20261010CN_photos/South_03_sm.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Streaks of red and gold on the far side of the crater"></a>
+<a href="../../travel_static/20261010CN_photos/South_04.avif"><img src="../../travel_static/20261010CN_photos/South_04_sm.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A full view of Heaven Lake from the South Slope beneath wisps of cloud"></a>
+<a href="../../travel_static/20261010CN_photos/South_05.avif"><img src="../../travel_static/20261010CN_photos/South_05_sm.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A narrow beach curling around a rocky headland"></a>
+<a href="../../travel_static/20261010CN_photos/South_06.avif"><img src="../../travel_static/20261010CN_photos/South_06_sm.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Heaven Lake beyond a sunlit spur on the southern rim"></a>
+<a href="../../travel_static/20261010CN_photos/South_07.avif"><img src="../../travel_static/20261010CN_photos/South_07_sm.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Looking down the other side of the rim across the autumn hills"></a>
+<a href="../../travel_static/20261010CN_photos/South_08.avif"><img src="../../travel_static/20261010CN_photos/South_08_sm.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The pale shoreline tracing the outline of Heaven Lake"></a>
 
 Yalu River Grand Canyon and the Journey Home
 
+<a href="../../travel_static/20261010CN_photos/South_09.avif"><img src="../../travel_static/20261010CN_photos/South_09_sm.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A long wall of rock rising above the autumn forest"></a>
+<a href="../../travel_static/20261010CN_photos/South_10.avif"><img src="../../travel_static/20261010CN_photos/South_10_sm.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Sunlit pinnacles at a bend in the canyon"></a>
 <a href="../../travel_static/20261010CN_photos/CN_013.avif"><img src="../../travel_static/20261010CN_photos/CN_013.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Cliffs rising above the wooded gorge"></a>
 <a href="../../travel_static/20261010CN_photos/CN_014.avif"><img src="../../travel_static/20261010CN_photos/CN_014.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Changbaishanxi Railway Station in the afternoon"></a>
+<a href="../../travel_static/20261010CN_photos/South_11.avif"><img src="../../travel_static/20261010CN_photos/South_11_sm.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The clock tower at Baishanshi Railway Station after dark"></a>
 <a href="../../travel_static/20261010CN_photos/CN_015.avif"><img src="../../travel_static/20261010CN_photos/CN_015.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Lights along the roof of Baishandong Railway Station"></a>
 
 **Take the overnight train from Fushun to Beijing**
