@@ -4,37 +4,46 @@ title: Travel and Transport
 ---
 
 <style>
-.travel-index { margin: .75rem auto 0; color: #173c55; }
+.page-header { padding: clamp(1.7rem,4vw,2.875rem) 1rem; }
+.page-header .project-name { margin: 0; font: 400 clamp(1.625rem,1.1rem + 2.1vw,2.5rem)/1.18 Georgia,"Times New Roman",serif; letter-spacing: -.02em; text-wrap: balance; }
+.page-header .project-tagline:empty { display: none; }
+.travel-index { --book: Georgia,"Times New Roman","Songti SC",serif; margin: 0 auto; color: #173c55; }
 .travel-index details { --accent: #155799; --base: #eaf4fc; --rule: #d3e4ef; border: 1px solid var(--rule); border-radius: .85rem; overflow: hidden; }
 .travel-index #trips { --accent: #0e715d; --base: #e9f6f1; --rule: #cfe7de; margin-top: 1.15rem; }
-.travel-index summary { display: flex; position: relative; align-items: center; justify-content: space-between; padding: 0 clamp(1.25rem,4vw,2.1rem); height: clamp(6.6rem,12vw,8.35rem); background: var(--base); color: var(--accent); list-style: none; cursor: pointer; overflow: hidden; }
+.travel-index summary { display: flex; position: relative; align-items: center; justify-content: space-between; padding: 0 clamp(1.25rem,4vw,2.1rem); height: clamp(5rem,10vw,6.875rem); background: var(--base); color: var(--accent); list-style: none; cursor: pointer; overflow: hidden; }
 .travel-index summary::-webkit-details-marker { display:none; }
-.travel-index summary strong { font-size: clamp(1.6rem,4vw,2rem); line-height: 1.2; letter-spacing: .025em; }
+.travel-index summary strong { font-size: clamp(1.125rem,1rem + .65vw,1.4375rem); line-height: 1.2; letter-spacing: .055em; }
 .travel-index summary svg { position:absolute; width: min(52%,24rem); height:100%; bottom:0; right: 12%; pointer-events:none; }
-.travel-index summary::after { content: ''; width: .68rem; height:.68rem; border: solid currentColor; border-width: 0 .15rem .15rem 0; transform: translateY(-20%) rotate(45deg); }
+.travel-index summary::after { content: ''; width: .58rem; height:.58rem; border: solid currentColor; border-width: 0 .125rem .125rem 0; transform: translateY(-20%) rotate(45deg); }
 .travel-index details[open] summary::after { transform: translateY(20%) rotate(225deg); }
 .travel-index summary:hover { background: color-mix(in srgb,var(--base) 94%,var(--accent)); }
 .travel-index :focus-visible { outline: 3px solid #16689c; outline-offset: -4px; }
 .travel-index .entries { padding: .3rem clamp(1rem,3.8vw,2rem); }
 .travel-index .entries h2 { display:flex; align-items:center; gap:1.2rem; font-size:1.14rem; font-weight:700; color:var(--accent); margin:1.15rem 0 .35rem; }
 .travel-index .entries h2::after { content:''; flex:1; height:1px; background:var(--rule); }
-.travel-index .entries a { display:grid; grid-template-columns: 9.5rem minmax(0,1fr) 1rem; align-items:baseline; gap: .9rem; padding: 1rem 0; line-height:1.55; font-size:1rem; color:#183e54; }
+.travel-index .entries a { display:grid; grid-template-columns: 9rem minmax(0,1fr) 1rem; align-items:baseline; gap: .9rem; padding: 1rem 0; line-height:1.55; font-size:1rem; color:#183e54; }
 .travel-index .entries a+a { border-top: 1px solid #e8efef; }
 .travel-index .entries a::after { content: '→'; color: var(--accent); align-self:center; justify-self:end; }
 .travel-index .entries a:hover { text-decoration:none; }
 .travel-index .entries a:hover b, .travel-index .entries a:focus-visible b { text-decoration:underline; text-underline-offset:.2em; color:var(--accent); }
 .travel-index .dates { color:#536b7b; font-size:.88rem; font-variant-numeric:tabular-nums; white-space:nowrap; }
-.travel-index #annuals .dates { font-size:1.1rem; font-weight:700; color:var(--accent); }
+#annuals .entries a b, #annuals .dates { font: 400 1.25rem/1.26 var(--book); font-variant-numeric: lining-nums; }
+#annuals .dates { color:var(--accent); }
 .travel-index .places { display:block; font-size:.92rem; color:#516b73; text-wrap:pretty; }
 .travel-index .home-link { display:inline-block; margin-top:1.7rem; font-size:.98rem; }
+@media (max-width:42rem) {
+  #annuals .entries a { grid-template-columns:auto minmax(0,1fr) 1rem; gap:.8rem; padding:.88rem 0; }
+  #annuals .entries a b, #annuals .dates { font-size:1.1rem; }
+}
 @media (max-width:38rem) {
-  .travel-index summary { height:5.8rem; }
-  .travel-index summary strong { font-size:clamp(1.25rem,6.1vw,1.6rem); }
+  .travel-index summary { height:clamp(4.5rem,20vw,5.25rem); }
   .travel-index summary svg { width:46%; right:13%; }
-  .travel-index .entries a { grid-template-columns:minmax(0,1fr) 1.25rem; gap:.15rem .5rem; padding:.88rem 0; }
-  .travel-index .entries a::after { grid-area:1/2/3/3; }
-  .travel-index .entries h2 { margin-top:.85rem; }
-  .travel-index .dates { font-size:.84rem; }
+}
+@media (max-width:23rem) {
+  .travel-index summary { padding-inline:1rem; }
+  .travel-index summary strong { letter-spacing:.04em; }
+  #annuals .entries a { gap:.45rem; }
+  #annuals .entries a b, #annuals .dates { font-size:1rem; }
 }
 .travel-index .essay-toggle:not([hidden]){display:flex;align-items:center;gap:1.55rem;padding:.65rem 0 0;margin-bottom:1.65rem;border-bottom:1px solid var(--rule)}
 .essay-toggle button{font-family:inherit;font-size:.95rem;line-height:1.5;background:none;cursor:pointer;border:none;color:#526b76;border-bottom:2px solid transparent;padding:.65rem 0 .65rem}
@@ -47,13 +56,12 @@ title: Travel and Transport
 .travel-index #trips .entries:has(.essay-toggle button:last-child[aria-pressed=true]) .essaytag{display:none}
 @media(max-width:380px){.travel-index .essay-toggle:not([hidden]){gap:1rem}.essay-toggle button{font-size:.86rem}.essaytag{font-size:.58rem}}
 
-#trips .entries{--book:Georgia,"Times New Roman","Songti SC",serif}
-#trips .entries>a{grid-template-columns:9rem minmax(0,1fr) 1rem;gap:.9rem;scroll-margin-block:22vh;padding:1.04rem 0}
+#trips .entries>a{scroll-margin-block:22vh;padding:1.04rem 0}
 #trips .entries>a[hidden]{display:none}
-#trips .entries>a b{font:400 clamp(1.26rem,2.1vw,1.42rem)/1.23 var(--book);color:#293e43;text-wrap:pretty}
+#trips .entries>a b{font:400 1.25rem/1.23 var(--book);color:#293e43;text-wrap:pretty}
 #trips .places{margin-top:.22rem;line-height:1.52;color:#52686e;font-size:.92rem}
 #trips .dates{font-variant-numeric:tabular-nums;letter-spacing:.015em;font-size:.86rem}
-#trips .entries h2{scroll-margin:20px;margin-top:1.4rem;letter-spacing:.01em;font:400 clamp(1.82rem,3vw,2.08rem)/1.15 var(--book)}
+#trips .entries h2{scroll-margin:20px;letter-spacing:.01em;font:400 clamp(1.375rem,2.4vw,1.5625rem)/1.15 var(--book);font-variant-numeric:lining-nums}
 #trips .entries h2:not(:first-of-type){margin-top:2.1rem}
 #trips .entries h2 a{display:inline-flex;font:500 .78rem/1.3 "Open Sans",Arial,sans-serif;color:var(--accent);padding:.5rem 0;white-space:nowrap;gap:.2rem;align-self:center;order:2;align-items:center}
 #trips .entries h2 a:after{content:"↑";margin-left:.1em}
@@ -71,7 +79,6 @@ title: Travel and Transport
 @media (max-width:42rem){
  #trips .entries>a{grid-template-columns:minmax(0,1fr) 1rem;gap:.15rem .5rem;padding:.96rem 0}
  #trips .entries>a:after{grid-area:1/2/3/3}
- #trips .entries>a b{font-size:1.25rem}
  #trips .places{font-size:.87rem}
  #trips .dates{font-size:.8rem}
  #trips .entries h2{margin-top:1rem}
