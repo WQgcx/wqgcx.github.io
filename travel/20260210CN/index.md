@@ -7,8 +7,11 @@
 Root Palace Buddhist Cultural Tourism Zone
 
 <a href="../../travel_static/20260210CN_photos/CN_001.avif"><img src="../../travel_static/20260210CN_photos/CN_001.avif" width="32%" style="aspect-ratio:4/3" alt="A laughing Buddha carved from a broad tree root"></a>
+<a href="../../travel_static/20260210CN_photos/CN_028.avif"><img src="../../travel_static/20260210CN_photos/CN_028.avif" width="32%" style="aspect-ratio:4/3" alt="A seated figure lit against a golden wall"></a>
 <a href="../../travel_static/20260210CN_photos/CN_002.avif"><img src="../../travel_static/20260210CN_photos/CN_002.avif" width="32%" style="aspect-ratio:4/3" alt="A line of standing figures in the gallery"></a>
+<a href="../../travel_static/20260210CN_photos/CN_029.avif"><img src="../../travel_static/20260210CN_photos/CN_029.avif" width="32%" style="aspect-ratio:4/3" alt="Bands of grain rippling through a slab of wood"></a>
 <a href="../../travel_static/20260210CN_photos/CN_003.avif"><img src="../../travel_static/20260210CN_photos/CN_003.avif" width="32%" style="aspect-ratio:4/3" alt="A reclining figure following the grain of the wood"></a>
+<a href="../../travel_static/20260210CN_photos/CN_030.avif"><img src="../../travel_static/20260210CN_photos/CN_030.avif" width="32%" style="aspect-ratio:4/3" alt="Three figures rising from a tangle of roots"></a>
 
 From the Carving Gallery to Quzhou
 
@@ -20,9 +23,12 @@ From the Carving Gallery to Quzhou
 
 Longyou Caves
 
-<a href="../../travel_static/20260210CN_photos/CN_007.avif"><img src="../../travel_static/20260210CN_photos/CN_007.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="An animal carved into the rock face"></a>
 <a href="../../travel_static/20260210CN_photos/CN_008.avif"><img src="../../travel_static/20260210CN_photos/CN_008.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Daylight reaching the floor of a cavern"></a>
+<a href="../../travel_static/20260210CN_photos/CN_007.avif"><img src="../../travel_static/20260210CN_photos/CN_007.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="An animal carved into the rock face"></a>
+<a href="../../travel_static/20260210CN_photos/CN_031.avif"><img src="../../travel_static/20260210CN_photos/CN_031.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Looking down into a chamber cut into the rock"></a>
+<a href="../../travel_static/20260210CN_photos/CN_032.avif"><img src="../../travel_static/20260210CN_photos/CN_032.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A shaft of daylight beside a carved pillar"></a>
 <a href="../../travel_static/20260210CN_photos/CN_009.avif"><img src="../../travel_static/20260210CN_photos/CN_009.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Pillars and parallel tool marks in the sandstone"></a>
+<a href="../../travel_static/20260210CN_photos/CN_033.avif"><img src="../../travel_static/20260210CN_photos/CN_033.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A ridged stone pillar against the blue ceiling"></a>
 
 Lunch in Longyou
 
@@ -60,7 +66,10 @@ Southern Confucius Family Temple
 
 <a href="../../travel_static/20260210CN_photos/CN_025.avif"><img src="../../travel_static/20260210CN_photos/CN_025.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="The temple courtyard"></a>
 <a href="../../travel_static/20260210CN_photos/CN_026.avif"><img src="../../travel_static/20260210CN_photos/CN_026.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A portrait of Confucius in the main hall"></a>
+<a href="../../travel_static/20260210CN_photos/CN_034.avif"><img src="../../travel_static/20260210CN_photos/CN_034.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="An inscribed tablet between yellow curtains"></a>
+<a href="../../travel_static/20260210CN_photos/CN_035.avif"><img src="../../travel_static/20260210CN_photos/CN_035.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A two-storey hall with a carved wooden balcony"></a>
 <a href="../../travel_static/20260210CN_photos/CN_027.avif"><img src="../../travel_static/20260210CN_photos/CN_027.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Red pillars and a carved doorway"></a>
+<a href="../../travel_static/20260210CN_photos/CN_036.avif"><img src="../../travel_static/20260210CN_photos/CN_036.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A stone lion in the sun against a red wall"></a>
 
 **Return to Jingdezhenbei by train**
 
