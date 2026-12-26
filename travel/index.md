@@ -1,21 +1,22 @@
 ---
 layout: default
 title: Travel and Transport
-# Group new essays by publication day, not the date of the trip.
-# Trip IDs match the album field on the corresponding journal pages.
-essay_releases:
-  - published: "2026-12-26"
-    stories:
-      - { trip: "20251219CN", place: "Mount Hua, China", taken: "2025-12-21", alt: "A pavilion on a snow-covered ridge of Mount Hua" }
-      - { trip: "20251127JP", place: "Kyoto, Japan", taken: "2025-11-30", alt: "The veranda of Kiyomizu-dera above red maple leaves at sunset" }
-      - { trip: "20251009JP", place: "Naha, Japan", taken: "2025-10-10", alt: "A plane crossing the setting sun over the water in Naha" }
-      - { trip: "20250928CN", place: "Pingtan, China", taken: "2025-09-30", alt: "The sea through a white frame on the shore of Pingtan" }
-      - { trip: "20250705CN", place: "Wuzhen, China", taken: "2025-07-05", alt: "A covered bridge reflected in the canal after dark" }
-      - { trip: "20240712CN", place: "Shangri-La, China", taken: "2024-07-13", alt: "Cloud shadows over the fields near Shangri-La" }
-      - { trip: "20240511CN", place: "Zhangjiakou, China", taken: "2024-05-11", alt: "Pink light in the night sky above Zhangjiakou" }
-      - { trip: "20240404CN", place: "Qingdao, China", taken: "2024-04-04", alt: "Silhouettes along a beach in the evening" }
-      - { trip: "20240123CN", place: "Fujian, China", taken: "2024-01-27", alt: "Lanterns around the circular courtyard of a tulou" }
-      - { trip: "20240114JP", place: "Mount Fuji, Japan", taken: "2024-01-18", alt: "Mount Fuji seen from the train to Tokyo" }
+# Optional captions for the cover photographs, independent of trip order.
+latest_updated: "2026-12-27"
+essay_photos:
+  "20261126JP":
+    place: "Kirishima, Japan"
+    taken: "2026-12-01"
+    cover: "/travel_static/20261126JP_photos/JP_050.avif"
+    alt: "A volcanic peak framed by red maples in the Kirishima Highlands"
+  "20261114CN":
+    place: "Panzhihua, China"
+    taken: "2026-11-16"
+    alt: "Blue water winding between steep slopes near Panzhihua"
+  "20261018CN":
+    place: "Zepu, China"
+    taken: "2026-10-19"
+    alt: "Golden poplars reflected in a quiet channel in Zepu"
 ---
 
 <style>
@@ -216,6 +217,7 @@ essay_releases:
     </summary>
     <div class="entries">
       <div class="trip-tools" id="trip-filters"><div class="essay-toggle" aria-label="Filter trips" role="group" hidden><button type="button" aria-pressed="true">All trips <small>88</small></button><button type="button" aria-pressed="false">Photo essays <small>32</small></button></div><nav class="year-links" aria-label="Jump to year"><a href="#year-2024">2024</a><a href="#year-2025">2025</a><a href="#year-2026">2026</a></nav></div>
+      {% capture trip_rows %}
       <h2 id="year-2024">2024</h2>
       <a href="./20240114JP/" class="essay" id="trip-20240114JP"><span class="dates"><time datetime="2024-01-14">14 Jan</time> – <time datetime="2024-01-22">22 Jan</time></span><span><b>Japan</b> <span class="essaytag">Photo essay</span> <span class="places">Kyoto, Nara, Shiga, Osaka, Wakayama, Tokyo, Shizuoka, Kanagawa and Hyogo</span></span></a>
       <a href="./20240123CN/" class="essay" id="trip-20240123CN"><span class="dates"><time datetime="2024-01-23">23 Jan</time> – <time datetime="2024-01-29">29 Jan</time></span><span><b>China</b> <span class="essaytag">Photo essay</span> <span class="places">Quanzhou, Zhangzhou, Longyan and Ganzhou</span></span></a>
@@ -307,32 +309,45 @@ essay_releases:
       <a href="./20261114CN/" class="essay" id="trip-20261114CN"><span class="dates"><time datetime="2026-11-14">14 Nov</time> – <time datetime="2026-11-18">18 Nov</time></span><span><b>China</b> <span class="essaytag">Photo essay</span> <span class="places">Kunming, Yuanmou, Panzhihua, Guancunba and Chengdu</span></span></a>
       <a href="./20261126JP/" class="essay" id="trip-20261126JP"><span class="dates"><time datetime="2026-11-26">26 Nov</time> – <time datetime="2026-12-02">02 Dec</time></span><span><b>Japan</b> <span class="essaytag">Photo essay</span> <span class="places">Tokyo, Miyazaki and Kagoshima</span></span></a>
       <a href="./20261219CN/" id="trip-20261219CN"><span class="dates"><time datetime="2026-12-19">19 Dec</time> – <time datetime="2026-12-24">24 Dec</time></span><span><b>China</b> <span class="places">Guangzhou, Shaoguan, Qingyuan and Zhongshan</span></span></a>
+      {% endcapture %}
+      {{ trip_rows }}
     </div>
   </details>
-  {% assign releases = page.essay_releases | sort: "published" | reverse %}
+  {% comment %}
+    Use the same essay links as the filter. Sort by each trip's first ISO date
+    so filling a gap in an earlier year never displaces a newer journey.
+  {% endcomment %}
+  {% assign rows = trip_rows | split: '<a ' %}
+  {% assign dated_essays = '' %}
+  {% for row in rows %}
+    {% unless row contains 'class="essay"' %}{% continue %}{% endunless %}
+    {% assign trip = row | split: 'id="trip-' | last | split: '"' | first %}
+    {% assign dates = row | split: '<time datetime="' %}
+    {% assign departure = dates[1] | slice: 0, 10 %}
+    {% assign dated_essays = dated_essays | append: departure | append: ':' | append: trip | append: ',' %}
+  {% endfor %}
+  {% assign newest = dated_essays | split: ',' | sort | reverse %}
   <section class="latest" aria-labelledby="latest-heading">
     <div class="dateline">
       <h2 id="latest-heading">Latest photo essays</h2>
-      <time datetime="{{ releases.first.published }}"><span>Updated </span>{{ releases.first.published | date: "%d %b %Y" }}</time>
+      <time datetime="{{ page.latest_updated }}"><span>Updated </span>{{ page.latest_updated | date: "%d %b %Y" }}</time>
     </div>
     <div class="story-grid">
-      {% assign shown = 0 %}
-      {% for release in releases %}
-        {% assign stories = release.stories | sort: "trip" | reverse %}
-        {% for story in stories %}
-          {% assign journal = site.pages | where: "album", story.trip | first %}
-          {% unless journal.cover %}{% continue %}{% endunless %}
-          <a href="./{{ story.trip }}/" data-published="{{ release.published }}">
-            <span class="picture"><img src="{{ journal.cover | escape }}" alt="{{ story.alt | escape }}" decoding="async"></span>
-            <span class="caption">
-              <span class="story-title">{{ journal.title | split: " · " | first | escape }}</span>
-              <span class="place">{{ story.place | escape }} · <time datetime="{{ story.taken }}">{{ story.taken | date: "%b %Y" }}</time></span>
-            </span>
-          </a>
-          {% assign shown = shown | plus: 1 %}
-          {% if shown == 3 %}{% break %}{% endif %}
-        {% endfor %}
-        {% if shown == 3 %}{% break %}{% endif %}
+      {% for entry in newest limit:3 %}
+        {% assign trip = entry | split: ':' | last %}
+        {% assign departure = entry | split: ':' | first %}
+        {% assign photo = page.essay_photos[trip] %}
+        {% assign journal = site.pages | where: "album", trip | first %}
+        {% unless journal %}{% assign journal = site.pages | where: "idcode", trip | first %}{% endunless %}
+        {% assign cover = photo.cover | default: journal.cover | default: journal.first | replace: '../../travel_static/', '/travel_static/' %}
+        {% assign taken = photo.taken | default: departure %}
+        <a href="./{{ trip }}/" data-departure="{{ departure }}">
+          <span class="picture"><img src="{{ cover | escape }}" alt="{{ photo.alt | escape }}" decoding="async"></span>
+          <span class="caption">
+            <span class="story-title">{{ journal.title | split: " · " | first | escape }}</span>
+            <span class="place">{% if photo.place %}{{ photo.place | escape }} · {% endif %}<time datetime="{{ taken }}">{{ taken | date: "%b %Y" }}</time></span>
+          </span>
+        </a>
       {% endfor %}
     </div>
   </section>
