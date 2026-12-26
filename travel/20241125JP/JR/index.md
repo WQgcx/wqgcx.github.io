@@ -1,19 +1,17 @@
-## Railways in Japan
+---
+layout: "trip-album"
+title: "Railways in Japan · 2024"
+summary: "Japan · Hiroshima, Okayama and Fukuoka · 25–27 Nov 2024"
+theme: "classic"
+cover: ""
+album: "20241125JP"
+---
 
-Hover over the image to find out the type of the train or which train station it is.
-
-**Trains**
-
-<img src="../../../travel_static/20241125JP_photos/JR/IMG_5134.jpeg" width="32%" title="111 Series(国鉄111系電車)">
-<img src="../../../travel_static/20241125JP_photos/JR/IMG_5043.jpeg" width="32%" title="115 Series(国鉄115系電車)">
-<img src="../../../travel_static/20241125JP_photos/JR/IMG_5080.jpeg" width="32%" title="227 Series(JR西日本227系電車)">
-
-**Stations**
-
-<img src="../../../travel_static/20241125JP_photos/JR/IMG_4990.jpeg" width="32%" title="Fukuyama Station(福山駅)">
-<img src="../../../travel_static/20241125JP_photos/JR/IMG_5078.jpeg" width="32%" title="Kurashiki Station(倉敷駅)">
-<img src="../../../travel_static/20241125JP_photos/JR/IMG_5135.jpeg" width="32%" title="Onomichi Station(尾道駅)">
-<img src="../../../travel_static/20241125JP_photos/JR/IMG_5168.jpeg" width="32%" title="Hiroshima Station(広島駅)">
-<img src="../../../travel_static/20241125JP_photos/JR/IMG_5262.jpeg" width="32%" title="Hakata Station(博多駅)">
-
-**Click [here](..) to go back.**
+<div class="travel-page" id="top">
+<header class="mast"><nav><a class="return" href="../"><svg class="ico " aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-prev"></use></svg> <span>Trip journal</span></a></nav><div class="heading"><p class="kicker">25–27 Nov 2024</p><h1 class="">Railways in Japan</h1></div></header><main id="content"><div class="book" data-set="journal">
+<section class="day" id="day-0" aria-labelledby="h-day-0"><h2 id="h-day-0"><span>Trains</span></h2>
+<div class="set"><div class="frames n3 even" style="grid-template-columns:1.3333fr 1.3333fr 1.3333fr"><a class="frame " data-photo="1" data-label="111 Series, 国鉄111系電車" data-info="Trains" href="../../../travel_static/20241125JP_photos/JR/IMG_5134.jpeg" aria-label="View 111 Series, 国鉄111系電車" draggable="false"><img width="640" height="480" loading="eager" fetchpriority="high" decoding="async" src="../../../travel_static/20241125JP_photos/JR/IMG_5134.jpeg" alt="111 Series, 国鉄111系電車" draggable="false"></a><a class="frame " data-photo="2" data-label="115 Series, 国鉄115系電車" data-info="Trains" href="../../../travel_static/20241125JP_photos/JR/IMG_5043.jpeg" aria-label="View 115 Series, 国鉄115系電車" draggable="false"><img width="640" height="480" loading="eager" fetchpriority="high" decoding="async" src="../../../travel_static/20241125JP_photos/JR/IMG_5043.jpeg" alt="115 Series, 国鉄115系電車" draggable="false"></a><a class="frame " data-photo="3" data-label="227 Series, JR西日本227系電車" data-info="Trains" href="../../../travel_static/20241125JP_photos/JR/IMG_5080.jpeg" aria-label="View 227 Series, JR西日本227系電車" draggable="false"><img width="640" height="480" loading="eager" fetchpriority="high" decoding="async" src="../../../travel_static/20241125JP_photos/JR/IMG_5080.jpeg" alt="227 Series, JR西日本227系電車" draggable="false"></a><div class="legend" style="grid-column:span 1"><span>111 Series<small>国鉄111系電車</small></span></div><div class="legend" style="grid-column:span 1"><span>115 Series<small>国鉄115系電車</small></span></div><div class="legend" style="grid-column:span 1"><span>227 Series<small>JR西日本227系電車</small></span></div></div></div></section>
+<section class="day" id="day-2" aria-labelledby="h-day-2"><h2 id="h-day-2"><span>Stations</span></h2>
+<div class="set"><div class="frames n3 even" style="grid-template-columns:1.3333fr 1.3445fr 1.3333fr"><a class="frame " data-photo="4" data-label="Fukuyama Station, 福山駅" data-info="Stations" href="../../../travel_static/20241125JP_photos/JR/IMG_4990.jpeg" aria-label="View Fukuyama Station, 福山駅" draggable="false"><img width="640" height="480" loading="lazy" decoding="async" src="../../../travel_static/20241125JP_photos/JR/IMG_4990.jpeg" alt="Fukuyama Station, 福山駅" draggable="false"></a><a class="frame " data-photo="5" data-label="Kurashiki Station, 倉敷駅" data-info="Stations" href="../../../travel_static/20241125JP_photos/JR/IMG_5078.jpeg" aria-label="View Kurashiki Station, 倉敷駅" draggable="false"><img width="640" height="476" loading="lazy" decoding="async" src="../../../travel_static/20241125JP_photos/JR/IMG_5078.jpeg" alt="Kurashiki Station, 倉敷駅" draggable="false"></a><a class="frame " data-photo="6" data-label="Onomichi Station, 尾道駅" data-info="Stations" href="../../../travel_static/20241125JP_photos/JR/IMG_5135.jpeg" aria-label="View Onomichi Station, 尾道駅" draggable="false"><img width="640" height="480" loading="lazy" decoding="async" src="../../../travel_static/20241125JP_photos/JR/IMG_5135.jpeg" alt="Onomichi Station, 尾道駅" draggable="false"></a><div class="legend" style="grid-column:span 1"><span>Fukuyama Station<small>福山駅</small></span></div><div class="legend" style="grid-column:span 1"><span>Kurashiki Station<small>倉敷駅</small></span></div><div class="legend" style="grid-column:span 1"><span>Onomichi Station<small>尾道駅</small></span></div></div>
+<div class="frames n2 even" style="grid-template-columns:1.3333fr 1.3333fr"><a class="frame " data-photo="7" data-label="Hiroshima Station, 広島駅" data-info="Stations" href="../../../travel_static/20241125JP_photos/JR/IMG_5168.jpeg" aria-label="View Hiroshima Station, 広島駅" draggable="false"><img width="640" height="480" loading="lazy" decoding="async" src="../../../travel_static/20241125JP_photos/JR/IMG_5168.jpeg" alt="Hiroshima Station, 広島駅" draggable="false"></a><a class="frame " data-photo="8" data-label="Hakata Station, 博多駅" data-info="Stations" href="../../../travel_static/20241125JP_photos/JR/IMG_5262.jpeg" aria-label="View Hakata Station, 博多駅" draggable="false"><img width="640" height="480" loading="lazy" decoding="async" src="../../../travel_static/20241125JP_photos/JR/IMG_5262.jpeg" alt="Hakata Station, 博多駅" draggable="false"></a><div class="legend" style="grid-column:span 1"><span>Hiroshima Station<small>広島駅</small></span></div><div class="legend" style="grid-column:span 1"><span>Hakata Station<small>博多駅</small></span></div></div></div></section></div></main><footer class="endnote"><a class="return" href="../"><svg class="ico " aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-prev"></use></svg> <span>Trip journal</span></a><a href="#top">Back to top<svg class="ico " aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-up"></use></svg></a></footer>
+</div>

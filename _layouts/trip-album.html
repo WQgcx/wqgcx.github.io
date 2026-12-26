@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{{ page.title | escape }} | Chengxin Gong</title>
+<meta name="description" content="{{ page.summary | escape }}">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="{{ page.title | escape }}">
+<meta property="og:description" content="{{ page.summary | escape }}">
+<meta property="og:type" content="article">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+{% if page.cover != "" %}<meta property="og:image" content="{{ page.cover | absolute_url }}">
+<link rel="preload" as="image" href="{{ page.cover }}" fetchpriority="high">{% endif %}
+<link rel="stylesheet" href="/travel/folio/journal.css?v=26e">
+<script defer src="/travel/folio/view.js?v=26e"></script>
+</head>
+<body class="{{ page.theme }}">
+<svg width="0" height="0" class="icons" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<path id="fm-prev" d="M20 12H4m7-7-7 7 7 7"/>
+<path id="fm-next" d="M4 12h16m-7-7 7 7-7 7"/>
+<path id="fm-up" d="M12 20V4m-7 7 7-7 7 7"/>
+<path id="fm-down" d="M12 4v16m-7-7 7 7 7-7"/>
+<path id="fm-close" d="m5 5 14 14m0-14L5 19"/>
+<path id="fm-copy" d="M10 3h9a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2ZM3 8v11a2 2 0 0 0 2 2h11"/>
+<path id="fm-rail" d="M6 17h12a2 2 0 0 0 2-2V6c0-5-16-5-16 0v9a2 2 0 0 0 2 2ZM4 11h16M12 3v8m-4 3h.5m7 0H16M8 17l-4 5m12-5 4 5m-14-2h12"/>
+<path id="fm-plane" d="M2 7.8h2.3L7 10h4L8 2h2.5l5 8h4.4c3 0 3 4 0 4h-4.4l-5 8H8l3-8H7l-2.7 2.2H2L3.4 12Z"/>
+<path id="fm-road" d="M7 3 2 21M17 3l5 18M12 4v3m0 4v3m0 4v3"/>
+<path id="fm-open" d="M12 4H4v16h16v-8M14 3h7v7m0-7L10 14"/>
+<path id="fm-plus" d="M4 12h16M12 4v16"/>
+<path id="fm-list" d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/>
+</defs></svg>
+<a class="skip" href="#content">Skip to photographs</a>
+{{ content }}
+<dialog id="photo-view" aria-label="Photograph viewer">
+<div class="vbar"><span id="v-index"></span><span class="v-actions"><a id="v-open" rel="noopener noreferrer" target="_blank">Full size <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-open"></use></svg></a><button type="button" aria-label="Close viewer" id="v-close" autofocus><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-close"></use></svg></button></span></div>
+<div class="v-stage"><span id="v-state" role="status"></span></div>
+<div class="vbar vfoot"><button aria-label="Previous photograph" type="button" id="v-prev"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-prev"></use></svg></button><div class="v-caption" aria-live="polite"><div id="v-label"></div><small id="v-info"></small></div><button aria-label="Next photograph" type="button" id="v-next"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-next"></use></svg></button></div>
+</dialog>
+</body>
+</html>

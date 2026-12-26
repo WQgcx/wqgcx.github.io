@@ -47,6 +47,46 @@ title: Travel and Transport
 .travel-index #trips .entries:has(.essay-toggle button:last-child[aria-pressed=true]) .essaytag{display:none}
 @media(max-width:380px){.travel-index .essay-toggle:not([hidden]){gap:1rem}.essay-toggle button{font-size:.86rem}.essaytag{font-size:.58rem}}
 
+#trips .entries{--book:Georgia,"Times New Roman","Songti SC",serif}
+#trips .entries>a{grid-template-columns:9rem minmax(0,1fr) 1rem;gap:.9rem;scroll-margin-block:22vh;padding:1.04rem 0}
+#trips .entries>a[hidden]{display:none}
+#trips .entries>a b{font:400 clamp(1.26rem,2.1vw,1.42rem)/1.23 var(--book);color:#293e43;text-wrap:pretty}
+#trips .places{margin-top:.22rem;line-height:1.52;color:#52686e;font-size:.92rem}
+#trips .dates{font-variant-numeric:tabular-nums;letter-spacing:.015em;font-size:.86rem}
+#trips .entries h2{scroll-margin:20px;margin-top:1.4rem;letter-spacing:.01em;font:400 clamp(1.82rem,3vw,2.08rem)/1.15 var(--book)}
+#trips .entries h2:not(:first-of-type){margin-top:2.1rem}
+#trips .entries h2 a{display:inline-flex;font:500 .78rem/1.3 "Open Sans",Arial,sans-serif;color:var(--accent);padding:.5rem 0;white-space:nowrap;gap:.2rem;align-self:center;order:2;align-items:center}
+#trips .entries h2 a:after{content:"↑";margin-left:.1em}
+#trips .entries h2 a:hover{text-decoration:underline}
+#trips .trip-tools{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:0 .9rem;border-bottom:1px solid var(--rule);padding-top:.6rem;scroll-margin-top:.6rem}
+#trips .essay-toggle:not([hidden]){margin:0;padding:0;border-bottom:0;gap:1.25rem}
+#trips .essay-toggle button{padding:.68rem 0}
+#trips .year-links{display:flex;gap:1.25rem}
+#trips .year-links a{font:400 1.05rem/1.2 var(--book);padding:.82rem 0 .76rem;display:block;color:var(--accent);border-top:0;font-variant-numeric:lining-nums}
+#trips .year-links a:hover{text-decoration:underline;text-underline-offset:.2em}
+#trips .year-links a:after{content:none}
+#trips .entries>a:target b,#trips .entries>a:hover b{color:var(--accent)}
+#trips .entries>a:target .dates{color:var(--accent);font-weight:600}
+#trips .essaytag{display:inline-block;font-size:.6rem;vertical-align:.22em;margin-left:.48rem}
+@media (max-width:42rem){
+ #trips .entries>a{grid-template-columns:minmax(0,1fr) 1rem;gap:.15rem .5rem;padding:.96rem 0}
+ #trips .entries>a:after{grid-area:1/2/3/3}
+ #trips .entries>a b{font-size:1.25rem}
+ #trips .places{font-size:.87rem}
+ #trips .dates{font-size:.8rem}
+ #trips .entries h2{margin-top:1rem}
+ #trips .year-links{gap:1.7rem}
+ #trips .year-links a{padding:.57rem 0 .68rem}
+}
+@media(max-width:415px){
+ #trips .essay-toggle:not([hidden]){gap:1rem}
+ #trips .essay-toggle button{font-size:.85rem}
+ #trips .essay-toggle small{margin-left:0}
+ #trips .essaytag{font-size:.56rem;letter-spacing:.065em;margin-left:.18rem}
+}
+@media(max-width:355px){#trips .essay-toggle:not([hidden]){gap:.7rem}#trips .essay-toggle button{font-size:.8rem}}
+
+
 </style>
 
 <div class="travel-index" id="travel-and-transport">
@@ -91,70 +131,98 @@ title: Travel and Transport
       </svg>
     </summary>
     <div class="entries">
-      <div class="essay-toggle" aria-label="Filter trips" role="group" hidden><button type="button" aria-pressed="true">All trips <small>60</small></button><button type="button" aria-pressed="false">Photo essays <small>13</small></button></div>
-      <h2>2024</h2>
-      <a href="./20240426UK"><span class="dates"><time datetime="2024-04-26">26 Apr</time> – <time datetime="2024-05-03">03 May</time></span><span><b>United Kingdom</b> <span class="places">London, Reading, Salisbury, Windsor, Swindon, Gloucester, Birmingham, Manchester, Salford, Nottingham, Sheffield, Leeds, Bradford, Glasgow, Edinburgh, York, Peterborough, Cambridge and Oxford</span></span></a>
-      <a href="./20240519CN"><span class="dates"><time datetime="2024-05-19">19 May</time> – <time datetime="2024-05-22">22 May</time></span><span><b>China</b> <span class="places">Kashgar and Kizilsu Kyrgyz</span></span></a>
-      <a href="./20240621JP"><span class="dates"><time datetime="2024-06-21">21 Jun</time> – <time datetime="2024-06-24">24 Jun</time></span><span><b>Japan</b> <span class="places">Aichi, Mie, Gifu, Ishikawa, Toyama and Nagano</span></span></a>
-      <a href="./20240828KR"><span class="dates"><time datetime="2024-08-28">28 Aug</time> – <time datetime="2024-08-31">31 Aug</time></span><span><b>Republic of Korea</b> <span class="places">Mainland · Suwon, Seoul, Gwangju, Iksan, Gokseong, Jeonju, Gyeongju, Busan, Yangsan and Daegu</span></span></a>
-      <a href="./20240927MYS"><span class="dates"><time datetime="2024-09-27">27 Sep</time> – <time datetime="2024-09-29">29 Sep</time></span><span><b>Malaysia</b> <span class="places">Penang, Ipoh and Kuala Lumpur</span></span></a>
-      <a href="./20240930EU" class="essay" id="trip-20240930EU"><span class="dates"><time datetime="2024-09-30">30 Sep</time> – <time datetime="2024-10-08">08 Oct</time></span><span><b>Schengen Area</b> <span class="essaytag">Photo essay</span> <span class="places">France (Paris, Vincennes and Versailles) · Switzerland (Geneva, Lausanne, Bern, Zurich, Lucerne, Thun, Schaffhausen and Basel) · Belgium (Brussels, Antwerp and Ghent) · Denmark (Copenhagen)</span></span></a>
-      <a href="./20241125JP"><span class="dates"><time datetime="2024-11-25">25 Nov</time> – <time datetime="2024-11-27">27 Nov</time></span><span><b>Japan</b> <span class="places">Hiroshima, Okayama and Fukuoka</span></span></a>
-      <a href="./20241202KR"><span class="dates"><time datetime="2024-12-02">02 Dec</time> – <time datetime="2024-12-05">05 Dec</time></span><span><b>Republic of Korea</b> <span class="places">Jeju Island · Seogwipo and Jeju City</span></span></a>
-      <h2>2025</h2>
-      <a href="./20250101JP" class="essay" id="trip-20250101JP"><span class="dates"><time datetime="2025-01-01">01 Jan</time> – <time datetime="2025-01-08">08 Jan</time></span><span><b>Japan</b> <span class="essaytag">Photo essay</span> <span class="places">Tokyo and Hokkaido</span></span></a>
-      <a href="./20250114ASIA"><span class="dates"><time datetime="2025-01-14">14 Jan</time> – <time datetime="2025-01-26">26 Jan</time></span><span><b>Republic of Korea, China, Laos and Thailand</b> <span class="places">Seoul, Xishuangbanna, Luang Prabang, Vientiane, Bangkok, Chiang Mai and Nanchang</span></span></a>
-      <a href="./20250227CN"><span class="dates"><time datetime="2025-02-27">27 Feb</time> – <time datetime="2025-03-02">02 Mar</time></span><span><b>China</b> <span class="places">Wenzhou and Taizhou</span></span></a>
-      <a href="./20250320JP"><span class="dates"><time datetime="2025-03-20">20 Mar</time> – <time datetime="2025-03-24">24 Mar</time></span><span><b>Japan</b> <span class="places">Tottori, Shimane and Saitama</span></span></a>
-      <a href="./20250405CN"><span class="dates"><time datetime="2025-04-05">05 Apr</time> – <time datetime="2025-04-07">07 Apr</time></span><span><b>China</b> <span class="places">Linfen and Yuncheng</span></span></a>
-      <a href="./20250418CN"><span class="dates"><time datetime="2025-04-18">18 Apr</time> – <time datetime="2025-04-22">22 Apr</time></span><span><b>China</b> <span class="places">Tianjin, Lianyungang and Suqian</span></span></a>
-      <a href="./20250503CN"><span class="dates"><time datetime="2025-05-03">03 May</time> – <time datetime="2025-05-07">07 May</time></span><span><b>China</b> <span class="places">Jiayuguan, Jiuquan and Zhangye</span></span></a>
-      <a href="./20250513CN"><span class="dates"><time datetime="2025-05-13">13 May</time> – <time datetime="2025-05-17">17 May</time></span><span><b>China</b> <span class="places">Urumqi, Ili and Kumul</span></span></a>
-      <a href="./20250809VN"><span class="dates"><time datetime="2025-08-09">09 Aug</time> – <time datetime="2025-08-10">10 Aug</time></span><span><b>Vietnam</b> <span class="places">Hanoi</span></span></a>
-      <a href="./20250825ME" class="essay" id="trip-20250825ME"><span class="dates"><time datetime="2025-08-25">25 Aug</time> – <time datetime="2025-09-07">07 Sep</time></span><span><b>UAE, Egypt and Türkiye</b> <span class="essaytag">Photo essay</span> <span class="places">Dubai, Giza, Cairo, Alexandria, Aswan, Abu Simbel, Luxor, Hurghada and Istanbul</span></span></a>
-      <a href="./20250913CN"><span class="dates"><time datetime="2025-09-13">13 Sep</time> – <time datetime="2025-09-15">15 Sep</time></span><span><b>China</b> <span class="places">Kunming and Honghe</span></span></a>
-      <a href="./20251024CN"><span class="dates"><time datetime="2025-10-24">24 Oct</time> – <time datetime="2025-10-27">27 Oct</time></span><span><b>China</b> <span class="places">Bijie, Guiyang and Qiandongnan</span></span></a>
-      <a href="./20251101CN" class="essay"><span class="dates" id="sichuan-2025"><time datetime="2025-11-01">01 Nov</time> – <time datetime="2025-11-04">04 Nov</time></span><span><b>China</b> <span class="essaytag">Photo essay</span> <span class="places">Chengdu, Jiuzhaigou, Huanglong, Neijiang and Zigong</span></span></a>
-      <a href="./20251114CN"><span class="dates"><time datetime="2025-11-14">14 Nov</time> – <time datetime="2025-11-19">19 Nov</time></span><span><b>China</b> <span class="places">Tiemenguan, Bayingolin, Hotan and Kashgar</span></span></a>
-      <h2>2026</h2>
-      <a href="./20260104CN"><span class="dates"><time datetime="2026-01-04">04 Jan</time> – <time datetime="2026-01-20">20 Jan</time></span><span><b>China</b> <span class="places">Dali, Baoshan, Dehong, Ili, Bole, Korla, Tongchuan, Dazhou, Guang’an and Chongqing</span></span></a>
-      <a href="./20260121KREU" class="essay" id="trip-20260121KREU"><span class="dates"><time datetime="2026-01-21">21 Jan</time> – <time datetime="2026-01-30">30 Jan</time></span><span><b>Republic of Korea, Italy, Czechia and Vatican City</b> <span class="essaytag">Photo essay</span> <span class="places">Seoul, Milan, Venice, Prague, Pisa, Vernazza, Manarola, Florence, Vatican City and Rome</span></span></a>
-      <a href="./20260201CN"><span class="dates"><time datetime="2026-02-01">01 Feb</time> – <time datetime="2026-02-02">02 Feb</time></span><span><b>China</b> <span class="places">Nanchang, Jinxian, Yingtan and Leping</span></span></a>
-      <a href="./20260210CN"><span class="dates"><time datetime="2026-02-10">10 Feb</time> – <time datetime="2026-02-12">12 Feb</time></span><span><b>China</b> <span class="places">Quzhou, Kaihua, Changshan and Longyou</span></span></a>
-      <a href="./20260224CN"><span class="dates"><time datetime="2026-02-24">24 Feb</time> – <time datetime="2026-03-02">02 Mar</time></span><span><b>China</b> <span class="places">Changzhi, She County, Wu’an and Handan</span></span></a>
-      <a href="./20260305CN"><span class="dates"><time datetime="2026-03-05">05 Mar</time> – <time datetime="2026-03-08">08 Mar</time></span><span><b>China</b> <span class="places">Xingcheng, Jinzhou, Yi County and Beizhen</span></span></a>
-      <a href="./20260313CN"><span class="dates"><time datetime="2026-03-13">13 Mar</time> – <time datetime="2026-03-18">18 Mar</time></span><span><b>China</b> <span class="places">Anshun, Xingyi, Tongren and Qujing</span></span></a>
-      <a href="./20260326CN"><span class="dates"><time datetime="2026-03-26">26 Mar</time> – <time datetime="2026-03-30">30 Mar</time></span><span><b>China</b> <span class="places">Beihai, Hepu, Qinzhou, Fangchenggang and Dongxing</span></span></a>
-      <a href="./20260401KH" class="essay" id="trip-20260401KH"><span class="dates"><time datetime="2026-04-01">01 Apr</time> – <time datetime="2026-04-07">07 Apr</time></span><span><b>Cambodia</b> <span class="essaytag">Photo essay</span> <span class="places">Phnom Penh and Siem Reap</span></span></a>
-      <a href="./20260412CN" class="essay" id="trip-20260412CN"><span class="dates"><time datetime="2026-04-12">12 Apr</time> – <time datetime="2026-04-15">15 Apr</time></span><span><b>China</b> <span class="essaytag">Photo essay</span> <span class="places">Yushu, Shiqu and Golog</span></span></a>
-      <a href="./20260501MYSG"><span class="dates"><time datetime="2026-05-01">01 May</time> – <time datetime="2026-05-05">05 May</time></span><span><b>Malaysia and Singapore</b> <span class="places">Melaka, Singapore, Johor Bahru and Kuala Lumpur</span></span></a>
-      <a href="./20260507CN"><span class="dates"><time datetime="2026-05-07">07 May</time> – <time datetime="2026-05-11">11 May</time></span><span><b>China</b> <span class="places">Liaocheng, Guangzhou, Dongguan, Deqing and Wuzhou</span></span></a>
-      <a href="./20260520CN"><span class="dates"><time datetime="2026-05-20">20 May</time></span><span><b>China</b> <span class="places">Beijing</span></span></a>
-      <a href="./20260522VN" class="essay" id="trip-20260522VN"><span class="dates"><time datetime="2026-05-22">22 May</time> – <time datetime="2026-05-26">26 May</time></span><span><b>Vietnam</b> <span class="essaytag">Photo essay</span> <span class="places">Huế, Da Nang, Hội An, Mỹ Sơn and Ho Chi Minh City</span></span></a>
-      <a href="./20260531CN"><span class="dates"><time datetime="2026-05-31">31 May</time> – <time datetime="2026-06-01">01 Jun</time></span><span><b>China</b> <span class="places">Yu County, Laiyuan, Yi County and Laishui</span></span></a>
-      <a href="./20260604JP"><span class="dates"><time datetime="2026-06-04">04 Jun</time> – <time datetime="2026-06-09">09 Jun</time></span><span><b>Japan</b> <span class="places">Fukuoka, Oita, Yamaguchi, Nagasaki, Saga and Kumamoto</span></span></a>
-      <a href="./20260616CN"><span class="dates"><time datetime="2026-06-16">16 Jun</time> – <time datetime="2026-06-20">20 Jun</time></span><span><b>China</b> <span class="places">Hulunbuir, Ergun, Genhe, Manzhouli and Zhalainuoer</span></span></a>
-      <a href="./20260621CN"><span class="dates"><time datetime="2026-06-21">21 Jun</time> – <time datetime="2026-06-22">22 Jun</time></span><span><b>China</b> <span class="places">Chizhou and Mount Jiuhua</span></span></a>
-      <a href="./20260627CN"><span class="dates"><time datetime="2026-06-27">27 Jun</time> – <time datetime="2026-06-28">28 Jun</time></span><span><b>China</b> <span class="places">Yiwu, Dongyang, Jinhua and Yongkang</span></span></a>
-      <a href="./20260703CN"><span class="dates"><time datetime="2026-07-03">03 Jul</time> – <time datetime="2026-07-06">06 Jul</time></span><span><b>China</b> <span class="places">Mount Wudang and Xiangyang</span></span></a>
-      <a href="./20260711CN"><span class="dates"><time datetime="2026-07-11">11 Jul</time> – <time datetime="2026-07-12">12 Jul</time></span><span><b>China</b> <span class="places">Suzhou and Shanghai</span></span></a>
-      <a href="./20260718CN"><span class="dates"><time datetime="2026-07-18">18 Jul</time> – <time datetime="2026-07-19">19 Jul</time></span><span><b>China</b> <span class="places">Huzhou, Ma’anshan, Dangtu and Danyang</span></span></a>
-      <a href="./20260724CN"><span class="dates"><time datetime="2026-07-24">24 Jul</time> – <time datetime="2026-07-27">27 Jul</time></span><span><b>China</b> <span class="places">Jiangmen, Kaiping, Leizhou and Zhanjiang</span></span></a>
-      <a href="./20260731CN"><span class="dates"><time datetime="2026-07-31">31 Jul</time> – <time datetime="2026-08-02">02 Aug</time></span><span><b>China</b> <span class="places">Songyang, Jingning, Longquan and Qingyuan</span></span></a>
-      <a href="./20260808CN"><span class="dates"><time datetime="2026-08-08">08 Aug</time></span><span><b>China</b> <span class="places">Suzhou and Luzhi</span></span></a>
-      <a href="./20260815KR"><span class="dates"><time datetime="2026-08-15">15 Aug</time> – <time datetime="2026-08-16">16 Aug</time></span><span><b>Republic of Korea</b> <span class="places">Cheongju, Hapcheon, Goryeong and Daegu</span></span></a>
-      <a href="./20260821CN"><span class="dates"><time datetime="2026-08-21">21 Aug</time> – <time datetime="2026-08-24">24 Aug</time></span><span><b>China</b> <span class="places">Gongyi, Luoyang, Jiyuan, Qinyang and Wuzhi</span></span></a>
-      <a href="./20260901AU" class="essay" id="trip-20260901AU"><span class="dates"><time datetime="2026-09-01">01 Sep</time> – <time datetime="2026-09-11">11 Sep</time></span><span><b>Australia</b> <span class="essaytag">Photo essay</span> <span class="places">Sydney, Gold Coast, Brisbane, Airlie Beach, the Whitsundays and Katoomba</span></span></a>
-      <a href="./20260918CN" class="essay" id="trip-20260918CN"><span class="dates"><time datetime="2026-09-18">18 Sep</time> – <time datetime="2026-09-22">22 Sep</time></span><span><b>China</b> <span class="essaytag">Photo essay</span> <span class="places">Changji, Urumqi, Altay, Burqin, Habahe, Jimsar and Qitai</span></span></a>
-      <a href="./20260927CN"><span class="dates"><time datetime="2026-09-27">27 Sep</time> – <time datetime="2026-10-02">02 Oct</time></span><span><b>China</b> <span class="places">Fushun, Jilin City, Mount Changbai, Yanji, Longjing, Tumen and Hunchun</span></span></a>
-      <a href="./20261003UZ" class="essay" id="trip-20261003UZ"><span class="dates"><time datetime="2026-10-03">03 Oct</time> – <time datetime="2026-10-09">09 Oct</time></span><span><b>Uzbekistan</b> <span class="essaytag">Photo essay</span> <span class="places">Tashkent, Samarkand, Bukhara, Khiva and the fortresses of Khorezm</span></span></a>
-      <a href="./20261010CN" class="essay" id="trip-20261010CN"><span class="dates"><time datetime="2026-10-10">10 Oct</time> – <time datetime="2026-10-13">13 Oct</time></span><span><b>China</b> <span class="essaytag">Photo essay</span> <span class="places">Baishan and Mount Changbai</span></span></a>
-      <a href="./20261018CN"><span class="dates"><time datetime="2026-10-18">18 Oct</time> – <time datetime="2026-10-22">22 Oct</time></span><span><b>China</b> <span class="places">Hotan, Zepu, Baicheng, Kuqa, Luntai and Urumqi</span></span></a>
-      <a href="./20261024CN"><span class="dates"><time datetime="2026-10-24">24 Oct</time> – <time datetime="2026-10-29">29 Oct</time></span><span><b>China</b> <span class="places">Dazu, Li County, Mount Siguniang, Chishui, Luzhou and Zhengding</span></span></a>
-      <a href="./20261107CN"><span class="dates"><time datetime="2026-11-07">07 Nov</time> – <time datetime="2026-11-12">12 Nov</time></span><span><b>China</b> <span class="places">Tianshui, Longxi, Pingliang, Jingchuan, Guyuan and Zhongwei</span></span></a>
-      <a href="./20261114CN"><span class="dates"><time datetime="2026-11-14">14 Nov</time> – <time datetime="2026-11-18">18 Nov</time></span><span><b>China</b> <span class="places">Kunming, Yuanmou, Panzhihua, Guancunba and Chengdu</span></span></a>
-      <a href="./20261126JP" class="essay" id="trip-20261126JP"><span class="dates"><time datetime="2026-11-26">26 Nov</time> – <time datetime="2026-12-02">02 Dec</time></span><span><b>Japan</b> <span class="essaytag">Photo essay</span> <span class="places">Tokyo, Miyazaki and Kagoshima</span></span></a>
-      <a href="./20261219CN"><span class="dates"><time datetime="2026-12-19">19 Dec</time> – <time datetime="2026-12-24">24 Dec</time></span><span><b>China</b> <span class="places">Guangzhou, Shaoguan, Qingyuan and Zhongshan</span></span></a>
+      <div class="trip-tools" id="trip-filters"><div class="essay-toggle" aria-label="Filter trips" role="group" hidden><button type="button" aria-pressed="true">All trips <small>88</small></button><button type="button" aria-pressed="false">Photo essays <small>32</small></button></div><nav class="year-links" aria-label="Jump to year"><a href="#year-2024">2024</a><a href="#year-2025">2025</a><a href="#year-2026">2026</a></nav></div>
+      <h2 id="year-2024">2024</h2>
+      <a href="./20240114JP/" class="essay" id="trip-20240114JP"><span class="dates"><time datetime="2024-01-14">14 Jan</time> – <time datetime="2024-01-22">22 Jan</time></span><span><b>Japan</b> <span class="essaytag">Photo essay</span> <span class="places">Kyoto, Nara, Shiga, Osaka, Wakayama, Tokyo, Shizuoka, Kanagawa and Hyogo</span></span></a>
+      <a href="./20240123CN/" class="essay" id="trip-20240123CN"><span class="dates"><time datetime="2024-01-23">23 Jan</time> – <time datetime="2024-01-29">29 Jan</time></span><span><b>China</b> <span class="essaytag">Photo essay</span> <span class="places">Quanzhou, Zhangzhou, Longyan and Ganzhou</span></span></a>
+      <a href="./20240212CN/" id="trip-20240212CN"><span class="dates"><time datetime="2024-02-12">12 Feb</time></span><span><b>China</b> <span class="places">Hukou · Shizhong Mountain</span></span></a>
+      <a href="./20240217CN/" id="trip-20240217CN"><span class="dates"><time datetime="2024-02-17">17 Feb</time> – <time datetime="2024-02-21">21 Feb</time></span><span><b>China</b> <span class="places">Shanghai</span></span></a>
+      <a href="./20240303CN/" id="trip-20240303CN"><span class="dates"><time datetime="2024-03-03">03 Mar</time> – <time datetime="2024-03-04">04 Mar</time></span><span><b>China</b> <span class="places">Xinzhou, Shuozhou, Ying County and Hunyuan</span></span></a>
+      <a href="./20240308CN/" id="trip-20240308CN"><span class="dates"><time datetime="2024-03-08">08 Mar</time> – <time datetime="2024-03-10">10 Mar</time></span><span><b>China</b> <span class="places">Foshan</span></span></a>
+      <a href="./20240315CN/" id="trip-20240315CN"><span class="dates"><time datetime="2024-03-15">15 Mar</time></span><span><b>China</b> <span class="places">Beijing · Lugou Bridge and Wanping</span></span></a>
+      <a href="./20240404CN/" class="essay" id="trip-20240404CN"><span class="dates"><time datetime="2024-04-04">04 Apr</time> – <time datetime="2024-04-08">08 Apr</time></span><span><b>China</b> <span class="essaytag">Photo essay</span> <span class="places">Qingdao, Yantai and Weihai</span></span></a>
+      <a href="./20240426UK/" class="essay" id="trip-20240426UK"><span class="dates"><time datetime="2024-04-26">26 Apr</time> – <time datetime="2024-05-03">03 May</time></span><span><b>United Kingdom</b> <span class="essaytag">Photo essay</span> <span class="places">London, Reading, Salisbury, Windsor, Swindon, Gloucester, Birmingham, Manchester, Salford, Nottingham, Sheffield, Leeds, Bradford, Glasgow, Edinburgh, York, Peterborough, Cambridge and Oxford</span></span></a>
+      <a href="./20240511CN/" class="essay" id="trip-20240511CN"><span class="dates"><time datetime="2024-05-11">11 May</time></span><span><b>China</b> <span class="essaytag">Photo essay</span> <span class="places">Zhangjiakou · Aurora</span></span></a>
+      <a href="./20240519CN/" class="essay" id="trip-20240519CN"><span class="dates"><time datetime="2024-05-19">19 May</time> – <time datetime="2024-05-22">22 May</time></span><span><b>China</b> <span class="essaytag">Photo essay</span> <span class="places">Kashgar, Kizilsu and Aksu</span></span></a>
+      <a href="./20240621JP/" id="trip-20240621JP"><span class="dates"><time datetime="2024-06-21">21 Jun</time> – <time datetime="2024-06-24">24 Jun</time></span><span><b>Japan</b> <span class="places">Aichi, Mie, Gifu, Ishikawa, Toyama and Nagano</span></span></a>
+      <a href="./20240712CN/" class="essay" id="trip-20240712CN"><span class="dates"><time datetime="2024-07-12">12 Jul</time> – <time datetime="2024-07-14">14 Jul</time></span><span><b>China</b> <span class="essaytag">Photo essay</span> <span class="places">Dali, Tiger Leaping Gorge, Shangri-La and Deqin</span></span></a>
+      <a href="./20240804CN/" id="trip-20240804CN"><span class="dates"><time datetime="2024-08-04">04 Aug</time></span><span><b>China</b> <span class="places">Yi County · Xidi and Hongcun</span></span></a>
+      <a href="./20240828KR/" id="trip-20240828KR"><span class="dates"><time datetime="2024-08-28">28 Aug</time> – <time datetime="2024-08-31">31 Aug</time></span><span><b>Republic of Korea</b> <span class="places">Mainland · Suwon, Seoul, Gwangju, Iksan, Gokseong, Jeonju, Gyeongju, Busan, Yangsan and Daegu</span></span></a>
+      <a href="./20240916CN/" id="trip-20240916CN"><span class="dates"><time datetime="2024-09-16">16 Sep</time></span><span><b>China</b> <span class="places">Yi County · Qifengta</span></span></a>
+      <a href="./20240927MYS/" id="trip-20240927MYS"><span class="dates"><time datetime="2024-09-27">27 Sep</time> – <time datetime="2024-09-29">29 Sep</time></span><span><b>Malaysia</b> <span class="places">Penang, Ipoh and Kuala Lumpur</span></span></a>
+      <a href="./20240930EU/" class="essay" id="trip-20240930EU"><span class="dates"><time datetime="2024-09-30">30 Sep</time> – <time datetime="2024-10-08">08 Oct</time></span><span><b>Schengen Area</b> <span class="essaytag">Photo essay</span> <span class="places">France (Paris, Vincennes and Versailles) · Switzerland (Geneva, Lausanne, Bern, Zurich, Lucerne, Thun, Schaffhausen and Basel) · Belgium (Brussels, Antwerp and Ghent) · Denmark (Copenhagen)</span></span></a>
+      <a href="./20241121CN/" id="trip-20241121CN"><span class="dates"><time datetime="2024-11-21">21 Nov</time> – <time datetime="2024-11-22">22 Nov</time></span><span><b>China</b> <span class="places">Hong Kong and Shenzhen</span></span></a>
+      <a href="./20241125JP/" id="trip-20241125JP"><span class="dates"><time datetime="2024-11-25">25 Nov</time> – <time datetime="2024-11-27">27 Nov</time></span><span><b>Japan</b> <span class="places">Hiroshima, Okayama and Fukuoka</span></span></a>
+      <a href="./20241202KR/" id="trip-20241202KR"><span class="dates"><time datetime="2024-12-02">02 Dec</time> – <time datetime="2024-12-05">05 Dec</time></span><span><b>Republic of Korea</b> <span class="places">Jeju Island · Seogwipo and Jeju City</span></span></a>
+      <a href="./20241208KR/" id="trip-20241208KR"><span class="dates"><time datetime="2024-12-08">08 Dec</time> – <time datetime="2024-12-11">11 Dec</time></span><span><b>Republic of Korea</b> <span class="places">Seoul</span></span></a>
+      <h2 id="year-2025">2025<a href="#trip-filters" aria-label="Back to trip filters">Filters</a></h2>
+      <a href="./20250101JP/" class="essay" id="trip-20250101JP"><span class="dates"><time datetime="2025-01-01">01 Jan</time> – <time datetime="2025-01-08">08 Jan</time></span><span><b>Japan</b> <span class="essaytag">Photo essay</span> <span class="places">Tokyo and Hokkaido</span></span></a>
+      <a href="./20250114ASIA/" class="essay" id="trip-20250114ASIA"><span class="dates"><time datetime="2025-01-14">14 Jan</time> – <time datetime="2025-01-26">26 Jan</time></span><span><b>Republic of Korea, China, Laos and Thailand</b> <span class="essaytag">Photo essay</span> <span class="places">Seoul, Xishuangbanna, Luang Prabang, Vientiane, Bangkok, Chiang Mai and Nanchang</span></span></a>
+      <a href="./20250227CN/" id="trip-20250227CN"><span class="dates"><time datetime="2025-02-27">27 Feb</time> – <time datetime="2025-03-02">02 Mar</time></span><span><b>China</b> <span class="places">Wenzhou and Taizhou</span></span></a>
+      <a href="./20250308CN/" id="trip-20250308CN"><span class="dates"><time datetime="2025-03-08">08 Mar</time> – <time datetime="2025-03-10">10 Mar</time></span><span><b>China</b> <span class="places">Dalian, Lüshun and Dandong</span></span></a>
+      <a href="./20250320JP/" id="trip-20250320JP"><span class="dates"><time datetime="2025-03-20">20 Mar</time> – <time datetime="2025-03-24">24 Mar</time></span><span><b>Japan</b> <span class="places">Tottori, Shimane and Saitama</span></span></a>
+      <a href="./20250405CN/" id="trip-20250405CN"><span class="dates"><time datetime="2025-04-05">05 Apr</time> – <time datetime="2025-04-07">07 Apr</time></span><span><b>China</b> <span class="places">Linfen and Yuncheng</span></span></a>
+      <a href="./20250418CN/" id="trip-20250418CN"><span class="dates"><time datetime="2025-04-18">18 Apr</time> – <time datetime="2025-04-22">22 Apr</time></span><span><b>China</b> <span class="places">Tianjin, Lianyungang and Suqian</span></span></a>
+      <a href="./20250503CN/" class="essay" id="trip-20250503CN"><span class="dates"><time datetime="2025-05-03">03 May</time> – <time datetime="2025-05-07">07 May</time></span><span><b>China</b> <span class="essaytag">Photo essay</span> <span class="places">Jiayuguan, Jiuquan, Zhangye and Dunhuang</span></span></a>
+      <a href="./20250513CN/" id="trip-20250513CN"><span class="dates"><time datetime="2025-05-13">13 May</time> – <time datetime="2025-05-17">17 May</time></span><span><b>China</b> <span class="places">Urumqi, Ili and Kumul</span></span></a>
+      <a href="./20250614CN/" id="trip-20250614CN"><span class="dates"><time datetime="2025-06-14">14 Jun</time> – <time datetime="2025-07-13">13 Jul</time></span><span><b>China</b> <span class="places">Shanghai · Summer walks</span></span></a>
+      <a href="./20250629CN/" id="trip-20250629CN"><span class="dates"><time datetime="2025-06-29">29 Jun</time></span><span><b>China</b> <span class="places">Jiaxing</span></span></a>
+      <a href="./20250705CN/" class="essay" id="trip-20250705CN"><span class="dates"><time datetime="2025-07-05">05 Jul</time></span><span><b>China</b> <span class="essaytag">Photo essay</span> <span class="places">Wuzhen</span></span></a>
+      <a href="./20250719CN/" id="trip-20250719CN"><span class="dates"><time datetime="2025-07-19">19 Jul</time> – <time datetime="2025-07-20">20 Jul</time></span><span><b>China</b> <span class="places">Hefei, Tongcheng and Xuancheng</span></span></a>
+      <a href="./20250726CN/" id="trip-20250726CN"><span class="dates"><time datetime="2025-07-26">26 Jul</time> – <time datetime="2025-07-27">27 Jul</time></span><span><b>China</b> <span class="places">Tiantai and Ningbo</span></span></a>
+      <a href="./20250802CN/" id="trip-20250802CN"><span class="dates"><time datetime="2025-08-02">02 Aug</time> – <time datetime="2025-08-03">03 Aug</time></span><span><b>China</b> <span class="places">Yichang and Jingzhou</span></span></a>
+      <a href="./20250809VN/" id="trip-20250809VN"><span class="dates"><time datetime="2025-08-09">09 Aug</time> – <time datetime="2025-08-11">11 Aug</time></span><span><b>Vietnam</b> <span class="places">Ha Long and Hanoi</span></span></a>
+      <a href="./20250816CN/" id="trip-20250816CN"><span class="dates"><time datetime="2025-08-16">16 Aug</time> – <time datetime="2025-08-17">17 Aug</time></span><span><b>China</b> <span class="places">Handan and Xingtai</span></span></a>
+      <a href="./20250825ME/" class="essay" id="trip-20250825ME"><span class="dates"><time datetime="2025-08-25">25 Aug</time> – <time datetime="2025-09-07">07 Sep</time></span><span><b>UAE, Egypt and Türkiye</b> <span class="essaytag">Photo essay</span> <span class="places">Dubai, Giza, Cairo, Alexandria, Aswan, Abu Simbel, Luxor, Hurghada and Istanbul</span></span></a>
+      <a href="./20250913CN/" id="trip-20250913CN"><span class="dates"><time datetime="2025-09-13">13 Sep</time> – <time datetime="2025-09-15">15 Sep</time></span><span><b>China</b> <span class="places">Kunming and Honghe</span></span></a>
+      <a href="./20250921CN/" id="trip-20250921CN"><span class="dates"><time datetime="2025-09-21">21 Sep</time> – <time datetime="2025-09-23">23 Sep</time></span><span><b>China</b> <span class="places">Hengdaohezi, Suifenhe, Ning’an and Mishan</span></span></a>
+      <a href="./20250928CN/" class="essay" id="trip-20250928CN"><span class="dates"><time datetime="2025-09-28">28 Sep</time> – <time datetime="2025-10-01">01 Oct</time></span><span><b>China</b> <span class="essaytag">Photo essay</span> <span class="places">Fuzhou, Fuqing, Putian and Pingtan</span></span></a>
+      <a href="./20251009JP/" class="essay" id="trip-20251009JP"><span class="dates"><time datetime="2025-10-09">09 Oct</time> – <time datetime="2025-10-13">13 Oct</time></span><span><b>Japan</b> <span class="essaytag">Photo essay</span> <span class="places">Okinawa</span></span></a>
+      <a href="./20251024CN/" id="trip-20251024CN"><span class="dates"><time datetime="2025-10-24">24 Oct</time> – <time datetime="2025-10-27">27 Oct</time></span><span><b>China</b> <span class="places">Bijie, Guiyang and Qiandongnan</span></span></a>
+      <a href="./20251101CN/" class="essay" id="trip-20251101CN"><span class="dates" id="sichuan-2025"><time datetime="2025-11-01">01 Nov</time> – <time datetime="2025-11-04">04 Nov</time></span><span><b>China</b> <span class="essaytag">Photo essay</span> <span class="places">Chengdu, Jiuzhaigou, Huanglong, Neijiang and Zigong</span></span></a>
+      <a href="./20251114CN/" id="trip-20251114CN"><span class="dates"><time datetime="2025-11-14">14 Nov</time> – <time datetime="2025-11-19">19 Nov</time></span><span><b>China</b> <span class="places">Tiemenguan, Bayingolin, Hotan and Kashgar</span></span></a>
+      <a href="./20251127JP/" class="essay" id="trip-20251127JP"><span class="dates"><time datetime="2025-11-27">27 Nov</time> – <time datetime="2025-12-02">02 Dec</time></span><span><b>Japan</b> <span class="essaytag">Photo essay</span> <span class="places">Tochigi, Kyoto and Fukui</span></span></a>
+      <a href="./20251219CN/" class="essay" id="trip-20251219CN"><span class="dates"><time datetime="2025-12-19">19 Dec</time> – <time datetime="2025-12-22">22 Dec</time></span><span><b>China</b> <span class="essaytag">Photo essay</span> <span class="places">Hohhot and Mount Hua</span></span></a>
+      <a href="./20251229CN/" id="trip-20251229CN"><span class="dates"><time datetime="2025-12-29">29 Dec</time></span><span><b>China</b> <span class="places">Xinzhou · Mount Wutai</span></span></a>
+      <h2 id="year-2026">2026<a href="#trip-filters" aria-label="Back to trip filters">Filters</a></h2>
+      <a href="./20260104CN/" id="trip-20260104CN"><span class="dates"><time datetime="2026-01-04">04 Jan</time> – <time datetime="2026-01-20">20 Jan</time></span><span><b>China</b> <span class="places">Dali, Baoshan, Dehong, Ili, Bole, Korla, Tongchuan, Dazhou, Guang’an and Chongqing</span></span></a>
+      <a href="./20260121KREU/" class="essay" id="trip-20260121KREU"><span class="dates"><time datetime="2026-01-21">21 Jan</time> – <time datetime="2026-01-30">30 Jan</time></span><span><b>Republic of Korea, Italy, Czechia and Vatican City</b> <span class="essaytag">Photo essay</span> <span class="places">Seoul, Milan, Venice, Prague, Pisa, Vernazza, Manarola, Florence, Vatican City and Rome</span></span></a>
+      <a href="./20260201CN/" id="trip-20260201CN"><span class="dates"><time datetime="2026-02-01">01 Feb</time> – <time datetime="2026-02-02">02 Feb</time></span><span><b>China</b> <span class="places">Nanchang, Jinxian, Yingtan and Leping</span></span></a>
+      <a href="./20260210CN/" id="trip-20260210CN"><span class="dates"><time datetime="2026-02-10">10 Feb</time> – <time datetime="2026-02-12">12 Feb</time></span><span><b>China</b> <span class="places">Quzhou, Kaihua, Changshan and Longyou</span></span></a>
+      <a href="./20260224CN/" id="trip-20260224CN"><span class="dates"><time datetime="2026-02-24">24 Feb</time> – <time datetime="2026-03-02">02 Mar</time></span><span><b>China</b> <span class="places">Changzhi, She County, Wu’an and Handan</span></span></a>
+      <a href="./20260305CN/" id="trip-20260305CN"><span class="dates"><time datetime="2026-03-05">05 Mar</time> – <time datetime="2026-03-08">08 Mar</time></span><span><b>China</b> <span class="places">Xingcheng, Jinzhou, Yi County and Beizhen</span></span></a>
+      <a href="./20260313CN/" id="trip-20260313CN"><span class="dates"><time datetime="2026-03-13">13 Mar</time> – <time datetime="2026-03-18">18 Mar</time></span><span><b>China</b> <span class="places">Anshun, Xingyi, Tongren and Qujing</span></span></a>
+      <a href="./20260326CN/" id="trip-20260326CN"><span class="dates"><time datetime="2026-03-26">26 Mar</time> – <time datetime="2026-03-30">30 Mar</time></span><span><b>China</b> <span class="places">Beihai, Hepu, Qinzhou, Fangchenggang and Dongxing</span></span></a>
+      <a href="./20260401KH/" class="essay" id="trip-20260401KH"><span class="dates"><time datetime="2026-04-01">01 Apr</time> – <time datetime="2026-04-07">07 Apr</time></span><span><b>Cambodia</b> <span class="essaytag">Photo essay</span> <span class="places">Phnom Penh and Siem Reap</span></span></a>
+      <a href="./20260412CN/" class="essay" id="trip-20260412CN"><span class="dates"><time datetime="2026-04-12">12 Apr</time> – <time datetime="2026-04-15">15 Apr</time></span><span><b>China</b> <span class="essaytag">Photo essay</span> <span class="places">Yushu, Shiqu and Golog</span></span></a>
+      <a href="./20260501MYSG/" id="trip-20260501MYSG"><span class="dates"><time datetime="2026-05-01">01 May</time> – <time datetime="2026-05-05">05 May</time></span><span><b>Malaysia and Singapore</b> <span class="places">Melaka, Singapore, Johor Bahru and Kuala Lumpur</span></span></a>
+      <a href="./20260507CN/" id="trip-20260507CN"><span class="dates"><time datetime="2026-05-07">07 May</time> – <time datetime="2026-05-11">11 May</time></span><span><b>China</b> <span class="places">Liaocheng, Guangzhou, Dongguan, Deqing and Wuzhou</span></span></a>
+      <a href="./20260520CN/" id="trip-20260520CN"><span class="dates"><time datetime="2026-05-20">20 May</time></span><span><b>China</b> <span class="places">Beijing</span></span></a>
+      <a href="./20260522VN/" class="essay" id="trip-20260522VN"><span class="dates"><time datetime="2026-05-22">22 May</time> – <time datetime="2026-05-26">26 May</time></span><span><b>Vietnam</b> <span class="essaytag">Photo essay</span> <span class="places">Huế, Da Nang, Hội An, Mỹ Sơn and Ho Chi Minh City</span></span></a>
+      <a href="./20260531CN/" id="trip-20260531CN"><span class="dates"><time datetime="2026-05-31">31 May</time> – <time datetime="2026-06-01">01 Jun</time></span><span><b>China</b> <span class="places">Yu County, Laiyuan, Yi County and Laishui</span></span></a>
+      <a href="./20260604JP/" class="essay" id="trip-20260604JP"><span class="dates"><time datetime="2026-06-04">04 Jun</time> – <time datetime="2026-06-09">09 Jun</time></span><span><b>Japan</b> <span class="essaytag">Photo essay</span> <span class="places">Fukuoka, Oita, Yamaguchi, Nagasaki, Saga and Kumamoto</span></span></a>
+      <a href="./20260616CN/" class="essay" id="trip-20260616CN"><span class="dates"><time datetime="2026-06-16">16 Jun</time> – <time datetime="2026-06-20">20 Jun</time></span><span><b>China</b> <span class="essaytag">Photo essay</span> <span class="places">Hulunbuir, Ergun, Genhe, Manzhouli and Zhalainuoer</span></span></a>
+      <a href="./20260621CN/" id="trip-20260621CN"><span class="dates"><time datetime="2026-06-21">21 Jun</time> – <time datetime="2026-06-22">22 Jun</time></span><span><b>China</b> <span class="places">Chizhou and Mount Jiuhua</span></span></a>
+      <a href="./20260627CN/" id="trip-20260627CN"><span class="dates"><time datetime="2026-06-27">27 Jun</time> – <time datetime="2026-06-28">28 Jun</time></span><span><b>China</b> <span class="places">Yiwu, Dongyang, Jinhua and Yongkang</span></span></a>
+      <a href="./20260703CN/" id="trip-20260703CN"><span class="dates"><time datetime="2026-07-03">03 Jul</time> – <time datetime="2026-07-06">06 Jul</time></span><span><b>China</b> <span class="places">Mount Wudang and Xiangyang</span></span></a>
+      <a href="./20260711CN/" id="trip-20260711CN"><span class="dates"><time datetime="2026-07-11">11 Jul</time> – <time datetime="2026-07-12">12 Jul</time></span><span><b>China</b> <span class="places">Suzhou and Shanghai</span></span></a>
+      <a href="./20260718CN/" id="trip-20260718CN"><span class="dates"><time datetime="2026-07-18">18 Jul</time> – <time datetime="2026-07-19">19 Jul</time></span><span><b>China</b> <span class="places">Huzhou, Ma’anshan, Dangtu and Danyang</span></span></a>
+      <a href="./20260724CN/" id="trip-20260724CN"><span class="dates"><time datetime="2026-07-24">24 Jul</time> – <time datetime="2026-07-27">27 Jul</time></span><span><b>China</b> <span class="places">Jiangmen, Kaiping, Leizhou and Zhanjiang</span></span></a>
+      <a href="./20260731CN/" class="essay" id="trip-20260731CN"><span class="dates"><time datetime="2026-07-31">31 Jul</time> – <time datetime="2026-08-02">02 Aug</time></span><span><b>China</b> <span class="essaytag">Photo essay</span> <span class="places">Songyang, Jingning, Longquan and Qingyuan</span></span></a>
+      <a href="./20260808CN/" id="trip-20260808CN"><span class="dates"><time datetime="2026-08-08">08 Aug</time></span><span><b>China</b> <span class="places">Suzhou and Luzhi</span></span></a>
+      <a href="./20260815KR/" id="trip-20260815KR"><span class="dates"><time datetime="2026-08-15">15 Aug</time> – <time datetime="2026-08-16">16 Aug</time></span><span><b>Republic of Korea</b> <span class="places">Cheongju, Hapcheon, Goryeong and Daegu</span></span></a>
+      <a href="./20260821CN/" id="trip-20260821CN"><span class="dates"><time datetime="2026-08-21">21 Aug</time> – <time datetime="2026-08-24">24 Aug</time></span><span><b>China</b> <span class="places">Gongyi, Luoyang, Jiyuan, Qinyang and Wuzhi</span></span></a>
+      <a href="./20260901AU/" class="essay" id="trip-20260901AU"><span class="dates"><time datetime="2026-09-01">01 Sep</time> – <time datetime="2026-09-11">11 Sep</time></span><span><b>Australia</b> <span class="essaytag">Photo essay</span> <span class="places">Sydney, Gold Coast, Brisbane, Airlie Beach, the Whitsundays and Katoomba</span></span></a>
+      <a href="./20260918CN/" class="essay" id="trip-20260918CN"><span class="dates"><time datetime="2026-09-18">18 Sep</time> – <time datetime="2026-09-22">22 Sep</time></span><span><b>China</b> <span class="essaytag">Photo essay</span> <span class="places">Changji, Urumqi, Altay, Burqin, Habahe, Jimsar and Qitai</span></span></a>
+      <a href="./20260927CN/" id="trip-20260927CN"><span class="dates"><time datetime="2026-09-27">27 Sep</time> – <time datetime="2026-10-02">02 Oct</time></span><span><b>China</b> <span class="places">Fushun, Jilin City, Mount Changbai, Yanji, Longjing, Tumen and Hunchun</span></span></a>
+      <a href="./20261003UZ/" class="essay" id="trip-20261003UZ"><span class="dates"><time datetime="2026-10-03">03 Oct</time> – <time datetime="2026-10-09">09 Oct</time></span><span><b>Uzbekistan</b> <span class="essaytag">Photo essay</span> <span class="places">Tashkent, Samarkand, Bukhara, Khiva and the fortresses of Khorezm</span></span></a>
+      <a href="./20261010CN/" class="essay" id="trip-20261010CN"><span class="dates"><time datetime="2026-10-10">10 Oct</time> – <time datetime="2026-10-13">13 Oct</time></span><span><b>China</b> <span class="essaytag">Photo essay</span> <span class="places">Baishan and Mount Changbai</span></span></a>
+      <a href="./20261018CN/" class="essay" id="trip-20261018CN"><span class="dates"><time datetime="2026-10-18">18 Oct</time> – <time datetime="2026-10-22">22 Oct</time></span><span><b>China</b> <span class="essaytag">Photo essay</span> <span class="places">Hotan, Zepu, Baicheng, Kuqa, Luntai and Urumqi</span></span></a>
+      <a href="./20261024CN/" id="trip-20261024CN"><span class="dates"><time datetime="2026-10-24">24 Oct</time> – <time datetime="2026-10-29">29 Oct</time></span><span><b>China</b> <span class="places">Dazu, Li County, Mount Siguniang, Chishui, Luzhou and Zhengding</span></span></a>
+      <a href="./20261107CN/" id="trip-20261107CN"><span class="dates"><time datetime="2026-11-07">07 Nov</time> – <time datetime="2026-11-12">12 Nov</time></span><span><b>China</b> <span class="places">Tianshui, Longxi, Pingliang, Jingchuan, Guyuan and Zhongwei</span></span></a>
+      <a href="./20261114CN/" class="essay" id="trip-20261114CN"><span class="dates"><time datetime="2026-11-14">14 Nov</time> – <time datetime="2026-11-18">18 Nov</time></span><span><b>China</b> <span class="essaytag">Photo essay</span> <span class="places">Kunming, Yuanmou, Panzhihua, Guancunba and Chengdu</span></span></a>
+      <a href="./20261126JP/" class="essay" id="trip-20261126JP"><span class="dates"><time datetime="2026-11-26">26 Nov</time> – <time datetime="2026-12-02">02 Dec</time></span><span><b>Japan</b> <span class="essaytag">Photo essay</span> <span class="places">Tokyo, Miyazaki and Kagoshima</span></span></a>
+      <a href="./20261219CN/" id="trip-20261219CN"><span class="dates"><time datetime="2026-12-19">19 Dec</time> – <time datetime="2026-12-24">24 Dec</time></span><span><b>China</b> <span class="places">Guangzhou, Shaoguan, Qingyuan and Zhongshan</span></span></a>
     </div>
   </details>
   <a class="home-link" href="..">← Back to homepage</a>
@@ -163,7 +231,7 @@ title: Travel and Transport
 <script>
 (()=>{
  const trips=document.querySelector('#trips'),tabs=trips.querySelector('.essay-toggle'),buttons=[...tabs.querySelectorAll('button')];
- const links=[...trips.querySelectorAll('.entries a')];
+ const links=[...trips.querySelectorAll('.entries > a')];
  tabs.hidden=false;
  buttons.forEach((b,i)=>b.onclick=()=>{
    buttons.forEach((el,j)=>el.setAttribute('aria-pressed',String(j===i)));
@@ -173,10 +241,11 @@ title: Travel and Transport
  if(history.state?.essaysOnly)buttons[1].click();
  function reveal(){
   const dest=document.getElementById(location.hash.slice(1));
+  if(dest===document.getElementById('annuals')){dest.open=true;return}
   if(dest&&trips.contains(dest)){
    trips.open=true;
    if(dest.closest('a[hidden]'))buttons[0].click();
-   requestAnimationFrame(()=>dest.scrollIntoView({block:'center'}));
+   requestAnimationFrame(()=>dest.scrollIntoView({block:dest.closest('.entries > a')?'center':'start'}));
   }
  }
  window.addEventListener('hashchange',reveal);reveal();

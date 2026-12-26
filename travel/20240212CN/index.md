@@ -1,0 +1,14 @@
+---
+layout: "trip-album"
+title: "Hukou · Shizhong Mountain · 2024"
+summary: "China · Hukou · Shizhong Mountain · 12 Feb 2024"
+theme: "classic"
+cover: ""
+album: "20240212CN"
+---
+
+<div class="travel-page" id="top">
+<header class="mast"><nav><a class="return" href="../#trip-20240212CN"><svg class="ico " aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-prev"></use></svg> <span>Trips</span></a></nav><div class="heading"><p class="kicker">China<i></i>12 Feb 2024</p><h1 class="">Hukou · Shizhong Mountain</h1></div></header><main id="content"><div class="book" data-set="journal">
+<section class="day" id="day-0" aria-labelledby="h-day-0"><h2 id="h-day-0"><time datetime="2024-02-12">12 Feb 2024</time><span>Shizhong Mountain</span></h2>
+<div class="set"><div class="frames n3 even" style="grid-template-columns:1.3333fr 1.3333fr 1.3333fr"><a class="frame " data-photo="3" data-label="A white gateway under the trees" data-info="12 Feb 2024 · Shizhong Mountain" href="https://raw.githubusercontent.com/WQgcx/wqgcx.github.io/travel-hd/travel_hd/albums/20240212CN-001.avif" aria-label="View A white gateway under the trees" draggable="false"><img width="4008" height="3006" loading="eager" fetchpriority="high" decoding="async" src="../../travel_static/20240212CN_photos/20240212CN-001.avif" alt="A white gateway under the trees" draggable="false"></a><a class="frame " data-photo="8" data-label="Carved stonework around an arched doorway" data-info="12 Feb 2024 · Shizhong Mountain" href="https://raw.githubusercontent.com/WQgcx/wqgcx.github.io/travel-hd/travel_hd/albums/20240212CN-002.avif" aria-label="View Carved stonework around an arched doorway" draggable="false"><img width="4008" height="3006" loading="eager" fetchpriority="high" decoding="async" src="../../travel_static/20240212CN_photos/20240212CN-002.avif" alt="Carved stonework around an arched doorway" draggable="false"></a><a class="frame " data-photo="10" data-label="A pavilion in the shade on Shizhong Mountain" data-info="12 Feb 2024 · Shizhong Mountain" href="https://raw.githubusercontent.com/WQgcx/wqgcx.github.io/travel-hd/travel_hd/albums/20240212CN-003.avif" aria-label="View A pavilion in the shade on Shizhong Mountain" draggable="false"><img width="4032" height="3024" loading="eager" fetchpriority="high" decoding="async" src="../../travel_static/20240212CN_photos/20240212CN-003.avif" alt="A pavilion in the shade on Shizhong Mountain" draggable="false"></a><div class="legend span wide" style="grid-column:span 3"><span>White walls and a pavilion in the trees</span></div></div></div></section></div></main><footer class="endnote"><a class="return" href="../#trip-20240212CN"><svg class="ico " aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-prev"></use></svg> <span>Trips</span></a><a href="#top">Back to top<svg class="ico " aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-up"></use></svg></a></footer>
+</div>

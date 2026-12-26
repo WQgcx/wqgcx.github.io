@@ -1,0 +1,14 @@
+---
+layout: "trip-album"
+title: "Beijing · Lugou Bridge and Wanping · 2024"
+summary: "China · Beijing · Lugou Bridge and Wanping · 15 Mar 2024"
+theme: "classic"
+cover: ""
+album: "20240315CN"
+---
+
+<div class="travel-page" id="top">
+<header class="mast"><nav><a class="return" href="../#trip-20240315CN"><svg class="ico " aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-prev"></use></svg> <span>Trips</span></a></nav><div class="heading"><p class="kicker">China<i></i>15 Mar 2024</p><h1 class="">Beijing · Lugou Bridge and Wanping</h1></div></header><main id="content"><div class="book" data-set="journal">
+<section class="day" id="day-0" aria-labelledby="h-day-0"><h2 id="h-day-0"><time datetime="2024-03-15">15 Mar 2024</time><span>Beijing</span></h2>
+<div class="set"><div class="frames n3 even" style="grid-template-columns:1.3333fr 1.3333fr 1.3333fr"><a class="frame " data-photo="3" data-label="A stone lion and its cubs on Lugou Bridge" data-info="15 Mar 2024 · Beijing" href="https://raw.githubusercontent.com/WQgcx/wqgcx.github.io/travel-hd/travel_hd/albums/20240315CN-001.avif" aria-label="View A stone lion and its cubs on Lugou Bridge" draggable="false"><img width="4032" height="3024" loading="eager" fetchpriority="high" decoding="async" src="../../travel_static/20240315CN_photos/20240315CN-001.avif" alt="A stone lion and its cubs on Lugou Bridge" draggable="false"></a><a class="frame " data-photo="6" data-label="A lion above the water" data-info="15 Mar 2024 · Beijing" href="https://raw.githubusercontent.com/WQgcx/wqgcx.github.io/travel-hd/travel_hd/albums/20240315CN-002.avif" aria-label="View A lion above the water" draggable="false"><img width="4032" height="3024" loading="eager" fetchpriority="high" decoding="async" src="../../travel_static/20240315CN_photos/20240315CN-002.avif" alt="A lion above the water" draggable="false"></a><a class="frame " data-photo="8" data-label="The gate tower of Wanping" data-info="15 Mar 2024 · Beijing" href="https://raw.githubusercontent.com/WQgcx/wqgcx.github.io/travel-hd/travel_hd/albums/20240315CN-003.avif" aria-label="View The gate tower of Wanping" draggable="false"><img width="4008" height="3006" loading="eager" fetchpriority="high" decoding="async" src="../../travel_static/20240315CN_photos/20240315CN-003.avif" alt="The gate tower of Wanping" draggable="false"></a><div class="legend span" style="grid-column:span 2"><span>The stone lions of Lugou Bridge</span></div><div class="legend" style="grid-column:span 1"><span>Wanping</span></div></div></div></section></div></main><footer class="endnote"><a class="return" href="../#trip-20240315CN"><svg class="ico " aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-prev"></use></svg> <span>Trips</span></a><a href="#top">Back to top<svg class="ico " aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-up"></use></svg></a></footer>
+</div>

@@ -1,16 +1,16 @@
-## Railways in Egypt
+---
+layout: "trip-album"
+title: "Railways in Egypt · 2025"
+summary: "UAE, Egypt and Türkiye · Dubai, Giza, Cairo, Alexandria, Aswan, Abu Simbel, Luxor, Hurghada and Istanbul · 25 Aug – 7 Sep 2025"
+theme: "classic"
+cover: ""
+album: "20250825ME"
+---
 
-Hover over the image to find out the type of the train or which train station it is.
-
-**Trains**
-
-<img src="../../../travel_static/20250825ME_photos/ER/IMG_2486.jpeg" width="32%" title="Egyptian Railway Diesel Locomotive">
-<img src="../../../travel_static/20250825ME_photos/ER/IMG_2487.jpeg" width="32%" title="Egyptian Railway Diesel Locomotive">
-
-**Stations**
-
-<img src="../../../travel_static/20250825ME_photos/ER/IMG_2483.jpeg" width="32%" title="Aswan Railway Station">
-<img src="../../../travel_static/20250825ME_photos/ER/IMG_2488.jpeg" width="32%" title="Aswan Railway Station">
-<img src="../../../travel_static/20250825ME_photos/ER/IMG_2501.jpeg" width="32%" title="Luxor Railway Station">
-  
-**Click [here](..) to go back.**
+<div class="travel-page" id="top">
+<header class="mast"><nav><a class="return" href="../"><svg class="ico " aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-prev"></use></svg> <span>Trip journal</span></a></nav><div class="heading"><p class="kicker">25 Aug – 7 Sep 2025</p><h1 class="">Railways in Egypt</h1></div></header><main id="content"><div class="book" data-set="journal">
+<section class="day" id="day-0" aria-labelledby="h-day-0"><h2 id="h-day-0"><span>Trains</span></h2>
+<div class="set"><div class="frames n2 even" style="grid-template-columns:1.3333fr 1.3333fr"><a class="frame " data-photo="1" data-label="Egyptian Railway Diesel Locomotive" data-info="Trains" href="../../../travel_static/20250825ME_photos/ER/IMG_2486.jpeg" aria-label="View Egyptian Railway Diesel Locomotive" draggable="false"><img width="640" height="480" loading="eager" fetchpriority="high" decoding="async" src="../../../travel_static/20250825ME_photos/ER/IMG_2486.jpeg" alt="Egyptian Railway Diesel Locomotive" draggable="false"></a><a class="frame " data-photo="2" data-label="Egyptian Railway Diesel Locomotive" data-info="Trains" href="../../../travel_static/20250825ME_photos/ER/IMG_2487.jpeg" aria-label="View Egyptian Railway Diesel Locomotive" draggable="false"><img width="640" height="480" loading="eager" fetchpriority="high" decoding="async" src="../../../travel_static/20250825ME_photos/ER/IMG_2487.jpeg" alt="Egyptian Railway Diesel Locomotive" draggable="false"></a><div class="legend span" style="grid-column:span 2"><span>Egyptian Railway Diesel Locomotive</span></div></div></div></section>
+<section class="day" id="day-2" aria-labelledby="h-day-2"><h2 id="h-day-2"><span>Stations</span></h2>
+<div class="set"><div class="frames n3 even" style="grid-template-columns:1.3333fr 1.3333fr 1.3333fr"><a class="frame " data-photo="3" data-label="Aswan Railway Station" data-info="Stations" href="../../../travel_static/20250825ME_photos/ER/IMG_2483.jpeg" aria-label="View Aswan Railway Station" draggable="false"><img width="640" height="480" loading="lazy" decoding="async" src="../../../travel_static/20250825ME_photos/ER/IMG_2483.jpeg" alt="Aswan Railway Station" draggable="false"></a><a class="frame " data-photo="4" data-label="Aswan Railway Station" data-info="Stations" href="../../../travel_static/20250825ME_photos/ER/IMG_2488.jpeg" aria-label="View Aswan Railway Station" draggable="false"><img width="640" height="480" loading="lazy" decoding="async" src="../../../travel_static/20250825ME_photos/ER/IMG_2488.jpeg" alt="Aswan Railway Station" draggable="false"></a><a class="frame " data-photo="5" data-label="Luxor Railway Station" data-info="Stations" href="../../../travel_static/20250825ME_photos/ER/IMG_2501.jpeg" aria-label="View Luxor Railway Station" draggable="false"><img width="640" height="480" loading="lazy" decoding="async" src="../../../travel_static/20250825ME_photos/ER/IMG_2501.jpeg" alt="Luxor Railway Station" draggable="false"></a><div class="legend span" style="grid-column:span 2"><span>Aswan Railway Station</span></div><div class="legend" style="grid-column:span 1"><span>Luxor Railway Station</span></div></div></div></section></div></main><footer class="endnote"><a class="return" href="../"><svg class="ico " aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-prev"></use></svg> <span>Trip journal</span></a><a href="#top">Back to top<svg class="ico " aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-up"></use></svg></a></footer>
+</div>

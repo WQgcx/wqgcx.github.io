@@ -1,18 +1,17 @@
-## Railways in Malaysia
+---
+layout: "trip-album"
+title: "Railways in Malaysia · 2024"
+summary: "Malaysia · Penang, Ipoh and Kuala Lumpur · 27–29 Sep 2024"
+theme: "classic"
+cover: ""
+album: "20240927MYS"
+---
 
-Hover over the image to find out the type of the train or which train station it is.
-
-**Trains**
-
-<img src="../../../travel_static/20240927MYS_photos/KTMB/IMG_3210.jpeg" width="32%" title="KTM Class 83">
-<img src="../../../travel_static/20240927MYS_photos/KTMB/IMG_3256.jpeg" width="32%" title="KTM Class 91">
-<img src="../../../travel_static/20240927MYS_photos/KTMB/IMG_3253.jpeg" width="32%" title="KTM Class 19">
-<img src="../../../travel_static/20240927MYS_photos/KTMB/IMG_3291.jpeg" width="32%" title="KL Monorail Train">
-<img src="../../../travel_static/20240927MYS_photos/KTMB/IMG_3372.jpeg" width="32%" title="KTM Class 92">
-
-**Stations**
-
-<img src="../../../travel_static/20240927MYS_photos/KTMB/IMG_3212.jpeg" width="32%" title="Ipoh Station">
-<img src="../../../travel_static/20240927MYS_photos/KTMB/IMG_3251.jpeg" width="32%" title="Batu Gajah Station">
-
-**Click [here](..) to go back.**
+<div class="travel-page" id="top">
+<header class="mast"><nav><a class="return" href="../"><svg class="ico " aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-prev"></use></svg> <span>Trip journal</span></a></nav><div class="heading"><p class="kicker">27–29 Sep 2024</p><h1 class="">Railways in Malaysia</h1></div></header><main id="content"><div class="book" data-set="journal">
+<section class="day" id="day-0" aria-labelledby="h-day-0"><h2 id="h-day-0"><span>Trains</span></h2>
+<div class="set"><div class="frames n3 even" style="grid-template-columns:1.3333fr 1.3333fr 1.3333fr"><a class="frame " data-photo="1" data-label="KTM Class 83" data-info="Trains" href="../../../travel_static/20240927MYS_photos/KTMB/IMG_3210.jpeg" aria-label="View KTM Class 83" draggable="false"><img width="640" height="480" loading="eager" fetchpriority="high" decoding="async" src="../../../travel_static/20240927MYS_photos/KTMB/IMG_3210.jpeg" alt="KTM Class 83" draggable="false"></a><a class="frame " data-photo="2" data-label="KTM Class 91" data-info="Trains" href="../../../travel_static/20240927MYS_photos/KTMB/IMG_3256.jpeg" aria-label="View KTM Class 91" draggable="false"><img width="640" height="480" loading="eager" fetchpriority="high" decoding="async" src="../../../travel_static/20240927MYS_photos/KTMB/IMG_3256.jpeg" alt="KTM Class 91" draggable="false"></a><a class="frame " data-photo="3" data-label="KTM Class 19" data-info="Trains" href="../../../travel_static/20240927MYS_photos/KTMB/IMG_3253.jpeg" aria-label="View KTM Class 19" draggable="false"><img width="640" height="480" loading="eager" fetchpriority="high" decoding="async" src="../../../travel_static/20240927MYS_photos/KTMB/IMG_3253.jpeg" alt="KTM Class 19" draggable="false"></a><div class="legend" style="grid-column:span 1"><span>KTM Class 83</span></div><div class="legend" style="grid-column:span 1"><span>KTM Class 91</span></div><div class="legend" style="grid-column:span 1"><span>KTM Class 19</span></div></div>
+<div class="frames n2 even" style="grid-template-columns:1.3333fr 1.3333fr"><a class="frame " data-photo="4" data-label="KL Monorail Train" data-info="Trains" href="../../../travel_static/20240927MYS_photos/KTMB/IMG_3291.jpeg" aria-label="View KL Monorail Train" draggable="false"><img width="640" height="480" loading="lazy" decoding="async" src="../../../travel_static/20240927MYS_photos/KTMB/IMG_3291.jpeg" alt="KL Monorail Train" draggable="false"></a><a class="frame " data-photo="5" data-label="KTM Class 92" data-info="Trains" href="../../../travel_static/20240927MYS_photos/KTMB/IMG_3372.jpeg" aria-label="View KTM Class 92" draggable="false"><img width="640" height="480" loading="lazy" decoding="async" src="../../../travel_static/20240927MYS_photos/KTMB/IMG_3372.jpeg" alt="KTM Class 92" draggable="false"></a><div class="legend" style="grid-column:span 1"><span>KL Monorail Train</span></div><div class="legend" style="grid-column:span 1"><span>KTM Class 92</span></div></div></div></section>
+<section class="day" id="day-2" aria-labelledby="h-day-2"><h2 id="h-day-2"><span>Stations</span></h2>
+<div class="set"><div class="frames n2 even" style="grid-template-columns:1.3333fr 1.3333fr"><a class="frame " data-photo="6" data-label="Ipoh Station" data-info="Stations" href="../../../travel_static/20240927MYS_photos/KTMB/IMG_3212.jpeg" aria-label="View Ipoh Station" draggable="false"><img width="640" height="480" loading="lazy" decoding="async" src="../../../travel_static/20240927MYS_photos/KTMB/IMG_3212.jpeg" alt="Ipoh Station" draggable="false"></a><a class="frame " data-photo="7" data-label="Batu Gajah Station" data-info="Stations" href="../../../travel_static/20240927MYS_photos/KTMB/IMG_3251.jpeg" aria-label="View Batu Gajah Station" draggable="false"><img width="640" height="480" loading="lazy" decoding="async" src="../../../travel_static/20240927MYS_photos/KTMB/IMG_3251.jpeg" alt="Batu Gajah Station" draggable="false"></a><div class="legend" style="grid-column:span 1"><span>Ipoh Station</span></div><div class="legend" style="grid-column:span 1"><span>Batu Gajah Station</span></div></div></div></section></div></main><footer class="endnote"><a class="return" href="../"><svg class="ico " aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-prev"></use></svg> <span>Trip journal</span></a><a href="#top">Back to top<svg class="ico " aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-up"></use></svg></a></footer>
+</div>

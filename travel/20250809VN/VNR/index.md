@@ -1,19 +1,17 @@
-## Railways in Vietnam
+---
+layout: "trip-album"
+title: "Railways in Vietnam · 2025"
+summary: "Vietnam · Hanoi · 9–10 Aug 2025"
+theme: "classic"
+cover: ""
+album: "20250809VN"
+---
 
-Hover over the image to find out the type of the train or which train station it is.
-
-**Trains**
-
-<img src="../../../travel_static/20250809VN_photos/VNR/IMG_1346.jpeg" width="32%" title="Vietnam Railway Passenger Car">
-<img src="../../../travel_static/20250809VN_photos/VNR/IMG_1350.jpeg" width="32%" title="Vietnam Railway Passenger Car">
-<img src="../../../travel_static/20250809VN_photos/VNR/IMG_1352.jpeg" width="32%" title="Vietnam Railway Disel Locomotive D19E">
-
-**Stations**
-
-<img src="../../../travel_static/20250809VN_photos/VNR/IMG_1342.jpeg" width="32%" title="Hanoi Railway Station">
-<img src="../../../travel_static/20250809VN_photos/VNR/IMG_1343.jpeg" width="32%" title="Hanoi Railway Station">
-<img src="../../../travel_static/20250809VN_photos/VNR/IMG_1344.jpeg" width="32%" title="Hanoi Railway Station">
-<img src="../../../travel_static/20250809VN_photos/VNR/IMG_1345.jpeg" width="32%" title="Hanoi Railway Station">
-<img src="../../../travel_static/20250809VN_photos/VNR/IMG_1354.jpeg" width="32%" title="Long Biên Railway Station">
-
-**Click [here](..) to go back.**
+<div class="travel-page" id="top">
+<header class="mast"><nav><a class="return" href="../"><svg class="ico " aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-prev"></use></svg> <span>Trip journal</span></a></nav><div class="heading"><p class="kicker">9–10 Aug 2025</p><h1 class="">Railways in Vietnam</h1></div></header><main id="content"><div class="book" data-set="journal">
+<section class="day" id="day-0" aria-labelledby="h-day-0"><h2 id="h-day-0"><span>Trains</span></h2>
+<div class="set"><div class="frames n3 even" style="grid-template-columns:1.3333fr 1.3333fr 1.3333fr"><a class="frame " data-photo="1" data-label="Vietnam Railway Passenger Car" data-info="Trains" href="../../../travel_static/20250809VN_photos/VNR/IMG_1346.jpeg" aria-label="View Vietnam Railway Passenger Car" draggable="false"><img width="640" height="480" loading="eager" fetchpriority="high" decoding="async" src="../../../travel_static/20250809VN_photos/VNR/IMG_1346.jpeg" alt="Vietnam Railway Passenger Car" draggable="false"></a><a class="frame " data-photo="2" data-label="Vietnam Railway Passenger Car" data-info="Trains" href="../../../travel_static/20250809VN_photos/VNR/IMG_1350.jpeg" aria-label="View Vietnam Railway Passenger Car" draggable="false"><img width="640" height="480" loading="eager" fetchpriority="high" decoding="async" src="../../../travel_static/20250809VN_photos/VNR/IMG_1350.jpeg" alt="Vietnam Railway Passenger Car" draggable="false"></a><a class="frame " data-photo="3" data-label="Vietnam Railway Diesel Locomotive D19E" data-info="Trains" href="../../../travel_static/20250809VN_photos/VNR/IMG_1352.jpeg" aria-label="View Vietnam Railway Diesel Locomotive D19E" draggable="false"><img width="640" height="480" loading="eager" fetchpriority="high" decoding="async" src="../../../travel_static/20250809VN_photos/VNR/IMG_1352.jpeg" alt="Vietnam Railway Diesel Locomotive D19E" draggable="false"></a><div class="legend span" style="grid-column:span 2"><span>Vietnam Railway Passenger Car</span></div><div class="legend" style="grid-column:span 1"><span>Vietnam Railway Diesel Locomotive D19E</span></div></div></div></section>
+<section class="day" id="day-2" aria-labelledby="h-day-2"><h2 id="h-day-2"><span>Stations</span></h2>
+<div class="set"><div class="frames n3 even" style="grid-template-columns:1.3333fr 1.3333fr 1.3333fr"><a class="frame " data-photo="4" data-label="Hanoi Railway Station" data-info="Stations" href="../../../travel_static/20250809VN_photos/VNR/IMG_1342.jpeg" aria-label="View Hanoi Railway Station" draggable="false"><img width="640" height="480" loading="lazy" decoding="async" src="../../../travel_static/20250809VN_photos/VNR/IMG_1342.jpeg" alt="Hanoi Railway Station" draggable="false"></a><a class="frame " data-photo="5" data-label="Hanoi Railway Station" data-info="Stations" href="../../../travel_static/20250809VN_photos/VNR/IMG_1343.jpeg" aria-label="View Hanoi Railway Station" draggable="false"><img width="640" height="480" loading="lazy" decoding="async" src="../../../travel_static/20250809VN_photos/VNR/IMG_1343.jpeg" alt="Hanoi Railway Station" draggable="false"></a><a class="frame " data-photo="6" data-label="Hanoi Railway Station" data-info="Stations" href="../../../travel_static/20250809VN_photos/VNR/IMG_1344.jpeg" aria-label="View Hanoi Railway Station" draggable="false"><img width="640" height="480" loading="lazy" decoding="async" src="../../../travel_static/20250809VN_photos/VNR/IMG_1344.jpeg" alt="Hanoi Railway Station" draggable="false"></a><div class="legend span" style="grid-column:span 3"><span>Hanoi Railway Station</span></div></div>
+<div class="frames n2 even" style="grid-template-columns:1.3333fr 1.3333fr"><a class="frame " data-photo="7" data-label="Hanoi Railway Station" data-info="Stations" href="../../../travel_static/20250809VN_photos/VNR/IMG_1345.jpeg" aria-label="View Hanoi Railway Station" draggable="false"><img width="640" height="480" loading="lazy" decoding="async" src="../../../travel_static/20250809VN_photos/VNR/IMG_1345.jpeg" alt="Hanoi Railway Station" draggable="false"></a><a class="frame " data-photo="8" data-label="Long Biên Railway Station" data-info="Stations" href="../../../travel_static/20250809VN_photos/VNR/IMG_1354.jpeg" aria-label="View Long Biên Railway Station" draggable="false"><img width="640" height="480" loading="lazy" decoding="async" src="../../../travel_static/20250809VN_photos/VNR/IMG_1354.jpeg" alt="Long Biên Railway Station" draggable="false"></a><div class="legend" style="grid-column:span 1"><span>Hanoi Railway Station</span></div><div class="legend" style="grid-column:span 1"><span>Long Biên Railway Station</span></div></div></div></section></div></main><footer class="endnote"><a class="return" href="../"><svg class="ico " aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-prev"></use></svg> <span>Trip journal</span></a><a href="#top">Back to top<svg class="ico " aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-up"></use></svg></a></footer>
+</div>

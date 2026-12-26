@@ -1,0 +1,14 @@
+---
+layout: "trip-album"
+title: "Yi County · Qifengta · 2024"
+summary: "China · Yi County · Qifengta · 16 Sep 2024"
+theme: "classic"
+cover: ""
+album: "20240916CN"
+---
+
+<div class="travel-page" id="top">
+<header class="mast"><nav><a class="return" href="../#trip-20240916CN"><svg class="ico " aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-prev"></use></svg> <span>Trips</span></a></nav><div class="heading"><p class="kicker">China<i></i>16 Sep 2024</p><h1 class="">Yi County · Qifengta</h1></div></header><main id="content"><div class="book" data-set="journal">
+<section class="day" id="day-0" aria-labelledby="h-day-0"><h2 id="h-day-0"><time datetime="2024-09-16">16 Sep 2024</time><span>Qifengta</span></h2>
+<div class="set"><div class="frames n3 even" style="grid-template-columns:1.3333fr 1.3333fr 1.3333fr"><a class="frame " data-photo="2" data-label="A tree shading a lane near the river" data-info="16 Sep 2024 · Qifengta" href="https://raw.githubusercontent.com/WQgcx/wqgcx.github.io/travel-hd/travel_hd/albums/20240916CN-001.avif" aria-label="View A tree shading a lane near the river" draggable="false"><img width="4032" height="3024" loading="eager" fetchpriority="high" decoding="async" src="../../travel_static/20240916CN_photos/20240916CN-001.avif" alt="A tree shading a lane near the river" draggable="false"></a><a class="frame " data-photo="5" data-label="Fields and hills across the valley" data-info="16 Sep 2024 · Qifengta" href="https://raw.githubusercontent.com/WQgcx/wqgcx.github.io/travel-hd/travel_hd/albums/20240916CN-002.avif" aria-label="View Fields and hills across the valley" draggable="false"><img width="4032" height="3024" loading="eager" fetchpriority="high" decoding="async" src="../../travel_static/20240916CN_photos/20240916CN-002.avif" alt="Fields and hills across the valley" draggable="false"></a><a class="frame " data-photo="8" data-label="A shallow stream winding through pale stones" data-info="16 Sep 2024 · Qifengta" href="https://raw.githubusercontent.com/WQgcx/wqgcx.github.io/travel-hd/travel_hd/albums/20240916CN-003.avif" aria-label="View A shallow stream winding through pale stones" draggable="false"><img width="4032" height="3024" loading="eager" fetchpriority="high" decoding="async" src="../../travel_static/20240916CN_photos/20240916CN-003.avif" alt="A shallow stream winding through pale stones" draggable="false"></a><div class="legend span wide" style="grid-column:span 3"><span>Along the river</span></div></div></div></section></div></main><footer class="endnote"><a class="return" href="../#trip-20240916CN"><svg class="ico " aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-prev"></use></svg> <span>Trips</span></a><a href="#top">Back to top<svg class="ico " aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-up"></use></svg></a></footer>
+</div>

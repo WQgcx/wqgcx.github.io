@@ -1,15 +1,16 @@
-## Railways in Yunnan, China
+---
+layout: "trip-album"
+title: "Railways in Yunnan, China · 2025"
+summary: "China · Kunming and Honghe · 13–15 Sep 2025"
+theme: "classic"
+cover: ""
+album: "20250913CN"
+---
 
-Hover over the image to find out which train station it is.
-
-**Stations**
-
-<img src="../../../travel_static/20250913CN_photos/CR/IMG_3364.jpeg" width="32%" title="玉溪站">
-<img src="../../../travel_static/20250913CN_photos/CR/IMG_3367.jpeg" width="32%" title="通海站">
-<img src="../../../travel_static/20250913CN_photos/CR/IMG_3371.jpeg" width="32%" title="建水站">
-<img src="../../../travel_static/20250913CN_photos/CR/IMG_3556.jpeg" width="32%" title="个旧站">
-<img src="../../../travel_static/20250913CN_photos/CR/IMG_3580.jpeg" width="32%" title="蒙自站">
-<img src="../../../travel_static/20250913CN_photos/CR/IMG_3639.jpeg" width="32%" title="红河站">
-<img src="../../../travel_static/20250913CN_photos/CR/IMG_3641.jpeg" width="32%" title="弥勒站">
-
-**Click [here](..) to go back.**
+<div class="travel-page" id="top">
+<header class="mast"><nav><a class="return" href="../"><svg class="ico " aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-prev"></use></svg> <span>Trip journal</span></a></nav><div class="heading"><p class="kicker">13–15 Sep 2025</p><h1 class="">Railways in Yunnan, China</h1></div></header><main id="content"><div class="book" data-set="journal">
+<section class="day" id="day-0" aria-labelledby="h-day-0"><h2 id="h-day-0"><span>Stations</span></h2>
+<div class="set"><div class="frames n3 even" style="grid-template-columns:1.3333fr 1.3333fr 1.3333fr"><a class="frame " data-photo="1" data-label="Yuxi, 玉溪站" data-info="Stations" href="../../../travel_static/20250913CN_photos/CR/IMG_3364.jpeg" aria-label="View Yuxi, 玉溪站" draggable="false"><img width="640" height="480" loading="eager" fetchpriority="high" decoding="async" src="../../../travel_static/20250913CN_photos/CR/IMG_3364.jpeg" alt="Yuxi, 玉溪站" draggable="false"></a><a class="frame " data-photo="2" data-label="Tonghai, 通海站" data-info="Stations" href="../../../travel_static/20250913CN_photos/CR/IMG_3367.jpeg" aria-label="View Tonghai, 通海站" draggable="false"><img width="640" height="480" loading="eager" fetchpriority="high" decoding="async" src="../../../travel_static/20250913CN_photos/CR/IMG_3367.jpeg" alt="Tonghai, 通海站" draggable="false"></a><a class="frame " data-photo="3" data-label="Jianshui, 建水站" data-info="Stations" href="../../../travel_static/20250913CN_photos/CR/IMG_3371.jpeg" aria-label="View Jianshui, 建水站" draggable="false"><img width="640" height="480" loading="eager" fetchpriority="high" decoding="async" src="../../../travel_static/20250913CN_photos/CR/IMG_3371.jpeg" alt="Jianshui, 建水站" draggable="false"></a><div class="legend" style="grid-column:span 1"><span>Yuxi<small>玉溪站</small></span></div><div class="legend" style="grid-column:span 1"><span>Tonghai<small>通海站</small></span></div><div class="legend" style="grid-column:span 1"><span>Jianshui<small>建水站</small></span></div></div>
+<div class="frames n3 even" style="grid-template-columns:1.3333fr 1.3333fr 1.3333fr"><a class="frame " data-photo="4" data-label="Gejiu, 个旧站" data-info="Stations" href="../../../travel_static/20250913CN_photos/CR/IMG_3556.jpeg" aria-label="View Gejiu, 个旧站" draggable="false"><img width="640" height="480" loading="lazy" decoding="async" src="../../../travel_static/20250913CN_photos/CR/IMG_3556.jpeg" alt="Gejiu, 个旧站" draggable="false"></a><a class="frame " data-photo="5" data-label="Mengzi, 蒙自站" data-info="Stations" href="../../../travel_static/20250913CN_photos/CR/IMG_3580.jpeg" aria-label="View Mengzi, 蒙自站" draggable="false"><img width="640" height="480" loading="lazy" decoding="async" src="../../../travel_static/20250913CN_photos/CR/IMG_3580.jpeg" alt="Mengzi, 蒙自站" draggable="false"></a><a class="frame " data-photo="6" data-label="Honghe, 红河站" data-info="Stations" href="../../../travel_static/20250913CN_photos/CR/IMG_3639.jpeg" aria-label="View Honghe, 红河站" draggable="false"><img width="640" height="480" loading="lazy" decoding="async" src="../../../travel_static/20250913CN_photos/CR/IMG_3639.jpeg" alt="Honghe, 红河站" draggable="false"></a><div class="legend" style="grid-column:span 1"><span>Gejiu<small>个旧站</small></span></div><div class="legend" style="grid-column:span 1"><span>Mengzi<small>蒙自站</small></span></div><div class="legend" style="grid-column:span 1"><span>Honghe<small>红河站</small></span></div></div>
+<div class="frames n1 even" style="grid-template-columns:1.3333fr"><a class="frame " data-photo="7" data-label="Mile, 弥勒站" data-info="Stations" href="../../../travel_static/20250913CN_photos/CR/IMG_3641.jpeg" aria-label="View Mile, 弥勒站" draggable="false"><img width="640" height="480" loading="lazy" decoding="async" src="../../../travel_static/20250913CN_photos/CR/IMG_3641.jpeg" alt="Mile, 弥勒站" draggable="false"></a><div class="legend" style="grid-column:span 1"><span>Mile<small>弥勒站</small></span></div></div></div></section></div></main><footer class="endnote"><a class="return" href="../"><svg class="ico " aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-prev"></use></svg> <span>Trip journal</span></a><a href="#top">Back to top<svg class="ico " aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-up"></use></svg></a></footer>
+</div>

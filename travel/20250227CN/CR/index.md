@@ -1,15 +1,16 @@
-## Railways in Zhejiang, China
+---
+layout: "trip-album"
+title: "Railways in Zhejiang, China · 2025"
+summary: "China · Wenzhou and Taizhou · 27 Feb – 2 Mar 2025"
+theme: "classic"
+cover: ""
+album: "20250227CN"
+---
 
-Hover over the image to find out which train station it is.
-
-**Stations**
-
-<img src="../../../travel_static/20250227CN_photos/CR/IMG_7438.jpeg" width="32%" title="雁荡山站">
-<img src="../../../travel_static/20250227CN_photos/CR/IMG_7442.jpeg" width="32%" title="乐清站">
-<img src="../../../travel_static/20250227CN_photos/CR/IMG_7443.jpeg" width="32%" title="温州南站">
-<img src="../../../travel_static/20250227CN_photos/CR/IMG_7538.jpeg" width="32%" title="临海站">
-<img src="../../../travel_static/20250227CN_photos/CR/IMG_7599.jpeg" width="32%" title="临海南站">
-<img src="../../../travel_static/20250227CN_photos/CR/IMG_7603.jpeg" width="32%" title="台州西站">
-<img src="../../../travel_static/20250227CN_photos/CR/IMG_7604.jpeg" width="32%" title="台州站">
-
-**Click [here](..) to go back.**
+<div class="travel-page" id="top">
+<header class="mast"><nav><a class="return" href="../"><svg class="ico " aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-prev"></use></svg> <span>Trip journal</span></a></nav><div class="heading"><p class="kicker">27 Feb – 2 Mar 2025</p><h1 class="">Railways in Zhejiang, China</h1></div></header><main id="content"><div class="book" data-set="journal">
+<section class="day" id="day-0" aria-labelledby="h-day-0"><h2 id="h-day-0"><span>Stations</span></h2>
+<div class="set"><div class="frames n3 even" style="grid-template-columns:1.3333fr 1.3333fr 1.3333fr"><a class="frame " data-photo="1" data-label="Yandangshan, 雁荡山站" data-info="Stations" href="../../../travel_static/20250227CN_photos/CR/IMG_7438.jpeg" aria-label="View Yandangshan, 雁荡山站" draggable="false"><img width="640" height="480" loading="eager" fetchpriority="high" decoding="async" src="../../../travel_static/20250227CN_photos/CR/IMG_7438.jpeg" alt="Yandangshan, 雁荡山站" draggable="false"></a><a class="frame " data-photo="2" data-label="Yueqing, 乐清站" data-info="Stations" href="../../../travel_static/20250227CN_photos/CR/IMG_7442.jpeg" aria-label="View Yueqing, 乐清站" draggable="false"><img width="640" height="480" loading="eager" fetchpriority="high" decoding="async" src="../../../travel_static/20250227CN_photos/CR/IMG_7442.jpeg" alt="Yueqing, 乐清站" draggable="false"></a><a class="frame " data-photo="3" data-label="Wenzhounan, 温州南站" data-info="Stations" href="../../../travel_static/20250227CN_photos/CR/IMG_7443.jpeg" aria-label="View Wenzhounan, 温州南站" draggable="false"><img width="640" height="480" loading="eager" fetchpriority="high" decoding="async" src="../../../travel_static/20250227CN_photos/CR/IMG_7443.jpeg" alt="Wenzhounan, 温州南站" draggable="false"></a><div class="legend" style="grid-column:span 1"><span>Yandangshan<small>雁荡山站</small></span></div><div class="legend" style="grid-column:span 1"><span>Yueqing<small>乐清站</small></span></div><div class="legend" style="grid-column:span 1"><span>Wenzhounan<small>温州南站</small></span></div></div>
+<div class="frames n3 even" style="grid-template-columns:1.3333fr 1.3333fr 1.3333fr"><a class="frame " data-photo="4" data-label="Linhai, 临海站" data-info="Stations" href="../../../travel_static/20250227CN_photos/CR/IMG_7538.jpeg" aria-label="View Linhai, 临海站" draggable="false"><img width="640" height="480" loading="lazy" decoding="async" src="../../../travel_static/20250227CN_photos/CR/IMG_7538.jpeg" alt="Linhai, 临海站" draggable="false"></a><a class="frame " data-photo="5" data-label="Linhainan, 临海南站" data-info="Stations" href="../../../travel_static/20250227CN_photos/CR/IMG_7599.jpeg" aria-label="View Linhainan, 临海南站" draggable="false"><img width="640" height="480" loading="lazy" decoding="async" src="../../../travel_static/20250227CN_photos/CR/IMG_7599.jpeg" alt="Linhainan, 临海南站" draggable="false"></a><a class="frame " data-photo="6" data-label="Taizhouxi, 台州西站" data-info="Stations" href="../../../travel_static/20250227CN_photos/CR/IMG_7603.jpeg" aria-label="View Taizhouxi, 台州西站" draggable="false"><img width="640" height="480" loading="lazy" decoding="async" src="../../../travel_static/20250227CN_photos/CR/IMG_7603.jpeg" alt="Taizhouxi, 台州西站" draggable="false"></a><div class="legend" style="grid-column:span 1"><span>Linhai<small>临海站</small></span></div><div class="legend" style="grid-column:span 1"><span>Linhainan<small>临海南站</small></span></div><div class="legend" style="grid-column:span 1"><span>Taizhouxi<small>台州西站</small></span></div></div>
+<div class="frames n1 even" style="grid-template-columns:1.3333fr"><a class="frame " data-photo="7" data-label="Taizhou, 台州站" data-info="Stations" href="../../../travel_static/20250227CN_photos/CR/IMG_7604.jpeg" aria-label="View Taizhou, 台州站" draggable="false"><img width="640" height="480" loading="lazy" decoding="async" src="../../../travel_static/20250227CN_photos/CR/IMG_7604.jpeg" alt="Taizhou, 台州站" draggable="false"></a><div class="legend" style="grid-column:span 1"><span>Taizhou<small>台州站</small></span></div></div></div></section></div></main><footer class="endnote"><a class="return" href="../"><svg class="ico " aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-prev"></use></svg> <span>Trip journal</span></a><a href="#top">Back to top<svg class="ico " aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-up"></use></svg></a></footer>
+</div>

@@ -1,15 +1,16 @@
-## Railways in Gansu, China
+---
+layout: "trip-album"
+title: "Railways in Gansu, China · 2025"
+summary: "China · Jiayuguan, Jiuquan and Zhangye · 3–7 May 2025"
+theme: "classic"
+cover: ""
+album: "20250503CN"
+---
 
-Hover over the image to find out which train station it is.
-
-**Stations**
-
-<img src="../../../travel_static/20250503CN_photos/CR/IMG_9049.jpeg" width="32%" title="绿化站">
-<img src="../../../travel_static/20250503CN_photos/CR/IMG_9052.jpeg" width="32%" title="嘉峪关站">
-<img src="../../../travel_static/20250503CN_photos/CR/IMG_9079.jpeg" width="32%" title="酒泉南站">
-<img src="../../../travel_static/20250503CN_photos/CR/IMG_9081.jpeg" width="32%" title="高台南站">
-<img src="../../../travel_static/20250503CN_photos/CR/IMG_9086.jpeg" width="32%" title="张掖西站">
-<img src="../../../travel_static/20250503CN_photos/CR/IMG_9277.jpeg" width="32%" title="张掖站">
-<img src="../../../travel_static/20250503CN_photos/CR/IMG_9283.jpeg" width="32%" title="敦煌站">
-
-**Click [here](..) to go back.**
+<div class="travel-page" id="top">
+<header class="mast"><nav><a class="return" href="../"><svg class="ico " aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-prev"></use></svg> <span>Trip journal</span></a></nav><div class="heading"><p class="kicker">3–7 May 2025</p><h1 class="">Railways in Gansu, China</h1></div></header><main id="content"><div class="book" data-set="journal">
+<section class="day" id="day-0" aria-labelledby="h-day-0"><h2 id="h-day-0"><span>Stations</span></h2>
+<div class="set"><div class="frames n3 even" style="grid-template-columns:1.3333fr 1.3333fr 1.3333fr"><a class="frame " data-photo="1" data-label="Lühua, 绿化站" data-info="Stations" href="../../../travel_static/20250503CN_photos/CR/IMG_9049.jpeg" aria-label="View Lühua, 绿化站" draggable="false"><img width="640" height="480" loading="eager" fetchpriority="high" decoding="async" src="../../../travel_static/20250503CN_photos/CR/IMG_9049.jpeg" alt="Lühua, 绿化站" draggable="false"></a><a class="frame " data-photo="2" data-label="Jiayuguan, 嘉峪关站" data-info="Stations" href="../../../travel_static/20250503CN_photos/CR/IMG_9052.jpeg" aria-label="View Jiayuguan, 嘉峪关站" draggable="false"><img width="640" height="480" loading="eager" fetchpriority="high" decoding="async" src="../../../travel_static/20250503CN_photos/CR/IMG_9052.jpeg" alt="Jiayuguan, 嘉峪关站" draggable="false"></a><a class="frame " data-photo="3" data-label="Jiuquannan, 酒泉南站" data-info="Stations" href="../../../travel_static/20250503CN_photos/CR/IMG_9079.jpeg" aria-label="View Jiuquannan, 酒泉南站" draggable="false"><img width="640" height="480" loading="eager" fetchpriority="high" decoding="async" src="../../../travel_static/20250503CN_photos/CR/IMG_9079.jpeg" alt="Jiuquannan, 酒泉南站" draggable="false"></a><div class="legend" style="grid-column:span 1"><span>Lühua<small>绿化站</small></span></div><div class="legend" style="grid-column:span 1"><span>Jiayuguan<small>嘉峪关站</small></span></div><div class="legend" style="grid-column:span 1"><span>Jiuquannan<small>酒泉南站</small></span></div></div>
+<div class="frames n3 even" style="grid-template-columns:1.3333fr 1.3333fr 1.3333fr"><a class="frame " data-photo="4" data-label="Gaotainan, 高台南站" data-info="Stations" href="../../../travel_static/20250503CN_photos/CR/IMG_9081.jpeg" aria-label="View Gaotainan, 高台南站" draggable="false"><img width="640" height="480" loading="lazy" decoding="async" src="../../../travel_static/20250503CN_photos/CR/IMG_9081.jpeg" alt="Gaotainan, 高台南站" draggable="false"></a><a class="frame " data-photo="5" data-label="Zhangyexi, 张掖西站" data-info="Stations" href="../../../travel_static/20250503CN_photos/CR/IMG_9086.jpeg" aria-label="View Zhangyexi, 张掖西站" draggable="false"><img width="640" height="480" loading="lazy" decoding="async" src="../../../travel_static/20250503CN_photos/CR/IMG_9086.jpeg" alt="Zhangyexi, 张掖西站" draggable="false"></a><a class="frame " data-photo="6" data-label="Zhangye, 张掖站" data-info="Stations" href="../../../travel_static/20250503CN_photos/CR/IMG_9277.jpeg" aria-label="View Zhangye, 张掖站" draggable="false"><img width="640" height="480" loading="lazy" decoding="async" src="../../../travel_static/20250503CN_photos/CR/IMG_9277.jpeg" alt="Zhangye, 张掖站" draggable="false"></a><div class="legend" style="grid-column:span 1"><span>Gaotainan<small>高台南站</small></span></div><div class="legend" style="grid-column:span 1"><span>Zhangyexi<small>张掖西站</small></span></div><div class="legend" style="grid-column:span 1"><span>Zhangye<small>张掖站</small></span></div></div>
+<div class="frames n1 even" style="grid-template-columns:1.3333fr"><a class="frame " data-photo="7" data-label="Dunhuang, 敦煌站" data-info="Stations" href="../../../travel_static/20250503CN_photos/CR/IMG_9283.jpeg" aria-label="View Dunhuang, 敦煌站" draggable="false"><img width="640" height="480" loading="lazy" decoding="async" src="../../../travel_static/20250503CN_photos/CR/IMG_9283.jpeg" alt="Dunhuang, 敦煌站" draggable="false"></a><div class="legend" style="grid-column:span 1"><span>Dunhuang<small>敦煌站</small></span></div></div></div></section></div></main><footer class="endnote"><a class="return" href="../"><svg class="ico " aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-prev"></use></svg> <span>Trip journal</span></a><a href="#top">Back to top<svg class="ico " aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-up"></use></svg></a></footer>
+</div>

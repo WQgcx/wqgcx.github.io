@@ -1,17 +1,16 @@
-## Railways in Guizhou, China
+---
+layout: "trip-album"
+title: "Railways in Guizhou, China · 2025"
+summary: "China · Bijie, Guiyang and Qiandongnan · 24–27 Oct 2025"
+theme: "classic"
+cover: ""
+album: "20251024CN"
+---
 
-Hover over the image to find out which train station it is.
-
-**Stations**
-
-<img src="../../../travel_static/20251024CN_photos/CR/IMG_4911.jpeg" width="32%" title="黔西站">
-<img src="../../../travel_static/20251024CN_photos/CR/IMG_4990.jpeg" width="32%" title="织金站">
-<img src="../../../travel_static/20251024CN_photos/CR/IMG_4994.jpeg" width="32%" title="安顺站">
-<img src="../../../travel_static/20251024CN_photos/CR/IMG_5030.jpeg" width="32%" title="息烽站">
-<img src="../../../travel_static/20251024CN_photos/CR/IMG_5120.jpeg" width="32%" title="贵定站">
-<img src="../../../travel_static/20251024CN_photos/CR/IMG_5141.jpeg" width="32%" title="福泉站">
-<img src="../../../travel_static/20251024CN_photos/CR/IMG_5144.jpeg" width="32%" title="凯里站">
-<img src="../../../travel_static/20251024CN_photos/CR/IMG_5169.jpeg" width="32%" title="镇远站">
-<img src="../../../travel_static/20251024CN_photos/CR/IMG_5224.jpeg" width="32%" title="凯里南站">
-
-**Click [here](..) to go back.**
+<div class="travel-page" id="top">
+<header class="mast"><nav><a class="return" href="../"><svg class="ico " aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-prev"></use></svg> <span>Trip journal</span></a></nav><div class="heading"><p class="kicker">24–27 Oct 2025</p><h1 class="">Railways in Guizhou, China</h1></div></header><main id="content"><div class="book" data-set="journal">
+<section class="day" id="day-0" aria-labelledby="h-day-0"><h2 id="h-day-0"><span>Stations</span></h2>
+<div class="set"><div class="frames n3 even" style="grid-template-columns:1.3333fr 1.3333fr 1.3333fr"><a class="frame " data-photo="1" data-label="Qianxi, 黔西站" data-info="Stations" href="../../../travel_static/20251024CN_photos/CR/IMG_4911.jpeg" aria-label="View Qianxi, 黔西站" draggable="false"><img width="640" height="480" loading="eager" fetchpriority="high" decoding="async" src="../../../travel_static/20251024CN_photos/CR/IMG_4911.jpeg" alt="Qianxi, 黔西站" draggable="false"></a><a class="frame " data-photo="2" data-label="Zhijin, 织金站" data-info="Stations" href="../../../travel_static/20251024CN_photos/CR/IMG_4990.jpeg" aria-label="View Zhijin, 织金站" draggable="false"><img width="640" height="480" loading="eager" fetchpriority="high" decoding="async" src="../../../travel_static/20251024CN_photos/CR/IMG_4990.jpeg" alt="Zhijin, 织金站" draggable="false"></a><a class="frame " data-photo="3" data-label="Anshun, 安顺站" data-info="Stations" href="../../../travel_static/20251024CN_photos/CR/IMG_4994.jpeg" aria-label="View Anshun, 安顺站" draggable="false"><img width="640" height="480" loading="eager" fetchpriority="high" decoding="async" src="../../../travel_static/20251024CN_photos/CR/IMG_4994.jpeg" alt="Anshun, 安顺站" draggable="false"></a><div class="legend" style="grid-column:span 1"><span>Qianxi<small>黔西站</small></span></div><div class="legend" style="grid-column:span 1"><span>Zhijin<small>织金站</small></span></div><div class="legend" style="grid-column:span 1"><span>Anshun<small>安顺站</small></span></div></div>
+<div class="frames n3 even" style="grid-template-columns:1.3333fr 1.3333fr 1.3333fr"><a class="frame " data-photo="4" data-label="Xifeng, 息烽站" data-info="Stations" href="../../../travel_static/20251024CN_photos/CR/IMG_5030.jpeg" aria-label="View Xifeng, 息烽站" draggable="false"><img width="640" height="480" loading="lazy" decoding="async" src="../../../travel_static/20251024CN_photos/CR/IMG_5030.jpeg" alt="Xifeng, 息烽站" draggable="false"></a><a class="frame " data-photo="5" data-label="Guiding, 贵定站" data-info="Stations" href="../../../travel_static/20251024CN_photos/CR/IMG_5120.jpeg" aria-label="View Guiding, 贵定站" draggable="false"><img width="640" height="480" loading="lazy" decoding="async" src="../../../travel_static/20251024CN_photos/CR/IMG_5120.jpeg" alt="Guiding, 贵定站" draggable="false"></a><a class="frame " data-photo="6" data-label="Fuquan, 福泉站" data-info="Stations" href="../../../travel_static/20251024CN_photos/CR/IMG_5141.jpeg" aria-label="View Fuquan, 福泉站" draggable="false"><img width="640" height="480" loading="lazy" decoding="async" src="../../../travel_static/20251024CN_photos/CR/IMG_5141.jpeg" alt="Fuquan, 福泉站" draggable="false"></a><div class="legend" style="grid-column:span 1"><span>Xifeng<small>息烽站</small></span></div><div class="legend" style="grid-column:span 1"><span>Guiding<small>贵定站</small></span></div><div class="legend" style="grid-column:span 1"><span>Fuquan<small>福泉站</small></span></div></div>
+<div class="frames n3 even" style="grid-template-columns:1.3333fr 1.3333fr 1.3333fr"><a class="frame " data-photo="7" data-label="Kaili, 凯里站" data-info="Stations" href="../../../travel_static/20251024CN_photos/CR/IMG_5144.jpeg" aria-label="View Kaili, 凯里站" draggable="false"><img width="640" height="480" loading="lazy" decoding="async" src="../../../travel_static/20251024CN_photos/CR/IMG_5144.jpeg" alt="Kaili, 凯里站" draggable="false"></a><a class="frame " data-photo="8" data-label="Zhenyuan, 镇远站" data-info="Stations" href="../../../travel_static/20251024CN_photos/CR/IMG_5169.jpeg" aria-label="View Zhenyuan, 镇远站" draggable="false"><img width="640" height="480" loading="lazy" decoding="async" src="../../../travel_static/20251024CN_photos/CR/IMG_5169.jpeg" alt="Zhenyuan, 镇远站" draggable="false"></a><a class="frame " data-photo="9" data-label="Kailinan, 凯里南站" data-info="Stations" href="../../../travel_static/20251024CN_photos/CR/IMG_5224.jpeg" aria-label="View Kailinan, 凯里南站" draggable="false"><img width="640" height="480" loading="lazy" decoding="async" src="../../../travel_static/20251024CN_photos/CR/IMG_5224.jpeg" alt="Kailinan, 凯里南站" draggable="false"></a><div class="legend" style="grid-column:span 1"><span>Kaili<small>凯里站</small></span></div><div class="legend" style="grid-column:span 1"><span>Zhenyuan<small>镇远站</small></span></div><div class="legend" style="grid-column:span 1"><span>Kailinan<small>凯里南站</small></span></div></div></div></section></div></main><footer class="endnote"><a class="return" href="../"><svg class="ico " aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-prev"></use></svg> <span>Trip journal</span></a><a href="#top">Back to top<svg class="ico " aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-up"></use></svg></a></footer>
+</div>

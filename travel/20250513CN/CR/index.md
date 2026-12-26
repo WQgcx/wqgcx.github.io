@@ -1,12 +1,15 @@
-## Railways in Xinjiang, China
+---
+layout: "trip-album"
+title: "Railways in Xinjiang, China · 2025"
+summary: "China · Urumqi, Ili and Kumul · 13–17 May 2025"
+theme: "classic"
+cover: ""
+album: "20250513CN"
+---
 
-Hover over the image to find out which train station it is.
-
-**Stations**
-
-<img src="../../../travel_static/20250513CN_photos/IMG_9520.jpeg" width="32%" title="石河子站">
-<img src="../../../travel_static/20250513CN_photos/IMG_9522.jpeg" width="32%" title="伊宁站">
-<img src="../../../travel_static/20250513CN_photos/IMG_9702.jpeg" width="32%" title="哈密站">
-<img src="../../../travel_static/20250513CN_photos/IMG_9706.jpeg" width="32%" title="鄯善北站">
-
-**Click [here](..) to go back.**
+<div class="travel-page" id="top">
+<header class="mast"><nav><a class="return" href="../"><svg class="ico " aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-prev"></use></svg> <span>Trip journal</span></a></nav><div class="heading"><p class="kicker">13–17 May 2025</p><h1 class="">Railways in Xinjiang, China</h1></div></header><main id="content"><div class="book" data-set="journal">
+<section class="day" id="day-0" aria-labelledby="h-day-0"><h2 id="h-day-0"><span>Stations</span></h2>
+<div class="set"><div class="frames n3 even" style="grid-template-columns:1.3333fr 1.3333fr 1.3333fr"><a class="frame " data-photo="1" data-label="Shihezi, 石河子站" data-info="Stations" href="../../../travel_static/20250513CN_photos/IMG_9520.jpeg" aria-label="View Shihezi, 石河子站" draggable="false"><img width="640" height="480" loading="eager" fetchpriority="high" decoding="async" src="../../../travel_static/20250513CN_photos/IMG_9520.jpeg" alt="Shihezi, 石河子站" draggable="false"></a><a class="frame " data-photo="2" data-label="Yining, 伊宁站" data-info="Stations" href="../../../travel_static/20250513CN_photos/IMG_9522.jpeg" aria-label="View Yining, 伊宁站" draggable="false"><img width="640" height="480" loading="eager" fetchpriority="high" decoding="async" src="../../../travel_static/20250513CN_photos/IMG_9522.jpeg" alt="Yining, 伊宁站" draggable="false"></a><a class="frame " data-photo="3" data-label="Hami, 哈密站" data-info="Stations" href="../../../travel_static/20250513CN_photos/IMG_9702.jpeg" aria-label="View Hami, 哈密站" draggable="false"><img width="640" height="480" loading="eager" fetchpriority="high" decoding="async" src="../../../travel_static/20250513CN_photos/IMG_9702.jpeg" alt="Hami, 哈密站" draggable="false"></a><div class="legend" style="grid-column:span 1"><span>Shihezi<small>石河子站</small></span></div><div class="legend" style="grid-column:span 1"><span>Yining<small>伊宁站</small></span></div><div class="legend" style="grid-column:span 1"><span>Hami<small>哈密站</small></span></div></div>
+<div class="frames n1 even" style="grid-template-columns:1.3333fr"><a class="frame " data-photo="4" data-label="Shanshanbei, 鄯善北站" data-info="Stations" href="../../../travel_static/20250513CN_photos/IMG_9706.jpeg" aria-label="View Shanshanbei, 鄯善北站" draggable="false"><img width="640" height="480" loading="lazy" decoding="async" src="../../../travel_static/20250513CN_photos/IMG_9706.jpeg" alt="Shanshanbei, 鄯善北站" draggable="false"></a><div class="legend" style="grid-column:span 1"><span>Shanshanbei<small>鄯善北站</small></span></div></div></div></section></div></main><footer class="endnote"><a class="return" href="../"><svg class="ico " aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-prev"></use></svg> <span>Trip journal</span></a><a href="#top">Back to top<svg class="ico " aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-up"></use></svg></a></footer>
+</div>
