@@ -337,11 +337,17 @@ html.in-viewer{overflow:hidden;overscroll-behavior:none}
 .classic .frames.n3.even:has(>.legend:nth-of-type(3))>.legend:not(.span){align-self:end}
 @supports (grid-template-rows:subgrid){
  .classic .frames.n3.even:has(>.legend:nth-of-type(3)):has(small)>.legend:not(.span){align-self:stretch;align-items:end}
+ .classic .frames.n3.even:has(>.legend:nth-of-type(3)):has(small)>.legend:not(.span):not(:has(small))>span{display:block;grid-row:1/-1}
 }
-.classic .book .aside-row{align-items:start;row-gap:clamp(9px,1.2vw,13px);margin-inline:auto;margin-block:clamp(26px,3.65vw,38px)}
-.classic .book .aside-row.count-1{grid-template-columns:1fr;width:min(72%,400px)}
-.classic .book .aside-row.count-2{grid-template-columns:repeat(2,minmax(0,1fr));width:calc((200% - var(--gap)) / 3)}
-.classic .book .aside-row :is(.legend,.journey){grid-column:1/-1;margin:0;padding:0;justify-content:center}
+/* Keep short illustrated notes beside their photographs on wider pages. */
+.classic .book .aside-row{align-items:center;margin:clamp(26px,3.65vw,38px) auto}
+.classic .book .aside-row.count-1{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(24px,4vw,48px)}
+.classic .book .aside-row.count-2{grid-template-columns:repeat(3,minmax(0,1fr))}
+.classic .book .aside-row :is(.legend,.journey){grid-column:auto;min-width:0;margin:0;padding:0;justify-content:center;text-wrap:balance}
+.classic .book .aside-row.count-2 :is(.legend,.journey){padding-right:clamp(6px,1vw,12px)}
+.classic .book .aside-row.count-2 .journey{justify-content:flex-start}
+.classic .book .aside-row.count-1 .journey span{max-width:13em}
+.classic .book .aside-row .journey span{overflow-wrap:normal;word-break:normal;text-wrap:balance}
 .classic .book .aside-row.inset .legend:before{content:none}
 .classic .book .aside-row:first-child{margin-top:0}
 .classic .book .aside-row:last-child{margin-bottom:0}
@@ -349,7 +355,11 @@ html.in-viewer{overflow:hidden;overscroll-behavior:none}
 .chapter-label:has(.local-name){flex-wrap:wrap;row-gap:5px}
 .chapter-label .local-name{font:400 13px/1.45 var(--sans);letter-spacing:.045em}
 @media(max-width:650px){
- .classic .book .aside-row.count-2{width:100%}
+ .classic .book .aside-row{row-gap:clamp(9px,1.2vw,13px)}
+ .classic .book .aside-row.count-1{grid-template-columns:1fr;width:min(72%,400px)}
+ .classic .book .aside-row.count-2{grid-template-columns:repeat(2,minmax(0,1fr));width:100%}
+ .classic .book .aside-row :is(.legend,.journey),.classic .book .aside-row.count-2 :is(.legend,.journey){grid-column:1/-1;padding-right:0;justify-content:center}
+ .classic .book .aside-row.count-1 .journey span{max-width:none}
  .classic .book .aside-row .legend{font-size:clamp(16px,4.2vw,18px)}
  .classic .book .aside-row .legend small,.classic .frames .legend .local-name{font-size:12px}
  .chapter-label .local-name{font-size:12px}
