@@ -558,10 +558,21 @@ html:not(.reader) .gates footer{display:none}
 .order [aria-pressed=true]{color:var(--rust);background:#ad522316}
 .order [aria-pressed=true]:before{position:absolute;content:"";inset:0 auto 0 -4px;width:4px;background:var(--rust)}
 .order [aria-pressed=true] span{font-style:italic}
-.plates-of-food{grid-area:1/2/3/3;width:100%}
+.plates-of-food{grid-area:1/2/3/3;width:100%;container-type:inline-size}
 .reader .dish:not(.served){display:none}
 .dish p{margin-top:1.3cqh;color:#674d3d;min-height:4.4em}
 .dish figcaption{padding-top:1.9cqh;color:#552411}
+.dish figcaption small{letter-spacing:0}
+.info .dish-meta{margin-left:1em;color:#d4dfdd}
+@media(max-width:760px){
+ .info .dish-meta{display:block;margin:3px 0 0}
+ .info span:has(.dish-meta){text-wrap:pretty}
+}
+.dish .journal span{font-size:.92em;margin-left:.23em}
+@container (max-width:510px){
+ .dish figcaption{display:grid;justify-content:start;gap:3px}
+ .dish-name{font-size:clamp(14px,6.35cqi,1em)}
+}
 .waterline{background:#102f35;color:#f9f5e8}
 .water-book{display:grid;width:min(100%,178cqh,1970px);grid-template-columns:50% 46%;grid-template-rows:auto auto;gap:4.5cqh 4%;align-items:center}
 .water-book>figure{grid-area:1/1/3/2}
@@ -593,7 +604,7 @@ html:not(.reader) .gates footer{display:none}
 }
 @media(max-aspect-ratio:9/10),(orientation:portrait) and (max-width:700px){
  .table-book,.water-book,.history-book{width:min(100%,63cqh);display:flex;flex-direction:column;align-items:stretch;gap:1.85cqh}
- .table-book{width:min(100%,57cqh)}
+ .table-book{width:min(100%,57cqh);gap:1.55cqh}
  .plates-of-food{order:1}
  .order{order:2;grid-template-columns:repeat(3,minmax(0,1fr));gap:1cqh 2.4vw;border:0}
  .order button{flex-direction:column;gap:.7cqh;border:0;padding:0 0 .65cqh;border-bottom:2px solid transparent}
@@ -653,7 +664,7 @@ html:not(.reader) .gates footer{display:none}
 @media(max-height:385px) and (orientation:landscape){
  .table-book{width:min(100%,168cqh)}
  .plates-of-food .pic{width:min(100%,70cqh);margin:auto}
- .supper .dish p{min-height:0}
+ .supper .dish p{min-height:3.85em}
  .order button{padding-block:.4cqh}
  .supper .eyebrow{display:none}
  .history-book,.water-book{width:min(100%,198cqh)}
@@ -815,12 +826,24 @@ html:not(.reader) .plates-of-food{display:grid;gap:2em}
 <button type="button" aria-pressed="false" aria-controls="plate-5"><img src="2026-travel/s/kunming-noodles.avif" alt="" loading="lazy"><span>Kunming</span><small>14 Nov</small></button>
 </div>
 <div class="plates-of-food" aria-live="polite">
-<figure id="plate-0" class="dish"><button type="button" class="pic rome-pasta" data-full="2026-travel/rome-pasta.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Rome, Italy" data-place="Rome, Italy" data-date="28 Jan" data-trip="../20260121KREU/#rome-dinner"><img src="2026-travel/s/rome-pasta.avif" srcset="2026-travel/s/rome-pasta.avif 1120w, 2026-travel/rome-pasta.avif 3896w" sizes="(orientation: portrait) 87vw, 52vw" loading="lazy" decoding="async" alt="Pasta served in a small metal pan with two handles"></button><figcaption><a class="journal" href="../20260121KREU/#rome-dinner">Rome, Italy<span aria-hidden="true">↗</span></a><small>28 Jan</small></figcaption><p>The next picture after this pan of pasta is the Colosseum, lit up for the evening. About 46 minutes separate the two.</p></figure>
-<figure id="plate-1" class="dish"><button type="button" class="pic guangzhou-noodles" data-full="2026-travel/guangzhou-noodles.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Guangzhou, China" data-place="Guangzhou, China" data-date="9 May" data-trip="../20260507CN/#guangzhou-lunch"><img src="2026-travel/s/guangzhou-noodles.avif" srcset="2026-travel/s/guangzhou-noodles.avif 1120w, 2026-travel/guangzhou-noodles.avif 4032w" sizes="(orientation: portrait) 87vw, 52vw" loading="lazy" decoding="async" alt="Wide stir-fried rice noodles with bean sprouts"></button><figcaption><a class="journal" href="../20260507CN/#guangzhou-lunch">Guangzhou, China<span aria-hidden="true">↗</span></a><small>9 May</small></figcaption><p>The bean sprouts were almost as long as the ribbons of rice noodles curled around them.</p></figure>
-<figure id="plate-2" class="dish served"><button type="button" class="pic beijing-noodles" data-full="2026-travel/beijing-noodles.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Beijing, China" data-place="Beijing, China" data-date="21 May"><img src="2026-travel/s/beijing-noodles.avif" srcset="2026-travel/s/beijing-noodles.avif 1120w, 2026-travel/beijing-noodles.avif 5712w" sizes="(orientation: portrait) 87vw, 52vw" loading="lazy" decoding="async" alt="A bowl of broad noodles with sauce and neatly separated toppings on a tray"></button><figcaption><span>Beijing, China</span><small>21 May</small></figcaption><p>Dinner in Beijing on the day between the two gates. The noodles came with a little grid of toppings.</p></figure>
-<figure id="plate-3" class="dish"><button type="button" class="pic danang-noodles" data-full="2026-travel/danang-noodles.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Da Nang, Vietnam" data-place="Da Nang, Vietnam" data-date="23 May" data-trip="../20260522VN/#da-nang"><img src="2026-travel/s/danang-noodles.avif" srcset="2026-travel/s/danang-noodles.avif 1120w, 2026-travel/danang-noodles.avif 4032w" sizes="(orientation: portrait) 87vw, 52vw" loading="lazy" decoding="async" alt="Sliced beef, chopped spring onions and rice noodles in broth"></button><figcaption><a class="journal" href="../20260522VN/#da-nang">Da Nang, Vietnam<span aria-hidden="true">↗</span></a><small>23 May</small></figcaption><p>The pink cathedral, a plate of fresh spring rolls, then a bowl of noodles. Three photographs in 22 minutes.</p></figure>
-<figure id="plate-4" class="dish"><button type="button" class="pic yanji-noodles" data-full="2026-travel/yanji-noodles.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Yanji, China" data-place="Yanji, China" data-date="29 Sep" data-trip="../20260927CN/#yanji-dinner"><img src="2026-travel/s/yanji-noodles.avif" srcset="2026-travel/s/yanji-noodles.avif 1120w, 2026-travel/yanji-noodles.avif 5712w" sizes="(orientation: portrait) 87vw, 52vw" loading="lazy" decoding="async" alt="Cold noodles in a metal bowl with strips of cucumber and an egg"></button><figcaption><a class="journal" href="../20260927CN/#yanji-dinner">Yanji, China<span aria-hidden="true">↗</span></a><small>29 Sep</small></figcaption><p>At 19:22 I was photographing the shop signs lighting up the street. At 19:29 I was looking down into a bowl of cold noodles.</p></figure>
-<figure id="plate-5" class="dish"><button type="button" class="pic kunming-noodles" data-full="2026-travel/kunming-noodles.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Kunming, China" data-place="Kunming, China" data-date="14 Nov" data-trip="../20261114CN/#rice-noodles"><img src="2026-travel/s/kunming-noodles.avif" srcset="2026-travel/s/kunming-noodles.avif 1120w, 2026-travel/kunming-noodles.avif 4032w" sizes="(orientation: portrait) 87vw, 52vw" loading="lazy" decoding="async" alt="Crossing-the-bridge rice noodles in a dark bowl with a wooden spoon"></button><figcaption><a class="journal" href="../20261114CN/#rice-noodles">Kunming, China<span aria-hidden="true">↗</span></a><small>14 Nov</small></figcaption><p>At first, the ingredients for my crossing-the-bridge rice noodles filled a whole tray. Thirteen minutes later they all fitted in one bowl.</p></figure>
+<figure id="plate-0" class="dish"><button type="button" class="pic rome-pasta" data-full="2026-travel/rome-pasta.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Carbonara in Rome, Italy" data-place="Rome, Italy" data-date="28 Jan" data-trip="../20260121KREU/#rome-dinner"><img src="2026-travel/s/rome-pasta.avif" srcset="2026-travel/s/rome-pasta.avif 1120w, 2026-travel/rome-pasta.avif 3896w" sizes="(orientation: portrait) 87vw, 52vw" loading="lazy" decoding="async" alt="Pasta served in a small metal pan with two handles"></button>
+<figcaption><span class="dish-name">Carbonara</span><small><a class="journal" href="../20260121KREU/#rome-dinner">Rome, Italy<span aria-hidden="true">↗</span></a> · 28 Jan</small></figcaption>
+<p>My next photo, about 46 minutes later, was of the Colosseum lit up for the evening.</p></figure>
+<figure id="plate-1" class="dish"><button type="button" class="pic guangzhou-noodles" data-full="2026-travel/guangzhou-noodles.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Beef chow fun in Guangzhou, China" data-place="Guangzhou, China" data-date="9 May" data-trip="../20260507CN/#guangzhou-lunch"><img src="2026-travel/s/guangzhou-noodles.avif" srcset="2026-travel/s/guangzhou-noodles.avif 1120w, 2026-travel/guangzhou-noodles.avif 4032w" sizes="(orientation: portrait) 87vw, 52vw" loading="lazy" decoding="async" alt="Wide stir-fried rice noodles with bean sprouts"></button>
+<figcaption><span class="dish-name">Beef chow fun</span><small><a class="journal" href="../20260507CN/#guangzhou-lunch">Guangzhou, China<span aria-hidden="true">↗</span></a> · 9 May</small></figcaption>
+<p>The bean sprouts were almost as long as the ribbons of rice noodles curled around them.</p></figure>
+<figure id="plate-2" class="dish served"><button type="button" class="pic beijing-noodles" data-full="2026-travel/beijing-noodles.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Zhajiangmian in Beijing, China" data-place="Beijing, China" data-date="21 May"><img src="2026-travel/s/beijing-noodles.avif" srcset="2026-travel/s/beijing-noodles.avif 1120w, 2026-travel/beijing-noodles.avif 5712w" sizes="(orientation: portrait) 87vw, 52vw" loading="lazy" decoding="async" alt="A bowl of broad noodles with sauce and neatly separated toppings on a tray"></button>
+<figcaption><span class="dish-name">Zhajiangmian</span><small>Beijing, China · 21 May</small></figcaption>
+<p>On the day between the two gates, my noodles came with dark bean sauce and a neat grid of toppings.</p></figure>
+<figure id="plate-3" class="dish"><button type="button" class="pic danang-noodles" data-full="2026-travel/danang-noodles.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Phở bò in Da Nang, Vietnam" data-place="Da Nang, Vietnam" data-date="23 May" data-trip="../20260522VN/#da-nang"><img src="2026-travel/s/danang-noodles.avif" srcset="2026-travel/s/danang-noodles.avif 1120w, 2026-travel/danang-noodles.avif 4032w" sizes="(orientation: portrait) 87vw, 52vw" loading="lazy" decoding="async" alt="Sliced beef, chopped spring onions and rice noodles in broth"></button>
+<figcaption><span class="dish-name">Phở bò</span><small><a class="journal" href="../20260522VN/#da-nang">Da Nang, Vietnam<span aria-hidden="true">↗</span></a> · 23 May</small></figcaption>
+<p>The pink cathedral, fresh spring rolls and a bowl of beef noodle soup. Three photos in 22 minutes.</p></figure>
+<figure id="plate-4" class="dish"><button type="button" class="pic yanji-noodles" data-full="2026-travel/yanji-noodles.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Yanji cold noodles in Yanji, China" data-place="Yanji, China" data-date="29 Sep" data-trip="../20260927CN/#yanji-dinner"><img src="2026-travel/s/yanji-noodles.avif" srcset="2026-travel/s/yanji-noodles.avif 1120w, 2026-travel/yanji-noodles.avif 5712w" sizes="(orientation: portrait) 87vw, 52vw" loading="lazy" decoding="async" alt="Cold noodles in a metal bowl with strips of cucumber and an egg"></button>
+<figcaption><span class="dish-name">Yanji cold noodles</span><small><a class="journal" href="../20260927CN/#yanji-dinner">Yanji, China<span aria-hidden="true">↗</span></a> · 29 Sep</small></figcaption>
+<p>At 19:22 I photographed the glowing shop signs. At 19:29 I took this photo of my dinner.</p></figure>
+<figure id="plate-5" class="dish"><button type="button" class="pic kunming-noodles" data-full="2026-travel/kunming-noodles.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Crossing-the-bridge rice noodles in Kunming, China" data-place="Kunming, China" data-date="14 Nov" data-trip="../20261114CN/#rice-noodles"><img src="2026-travel/s/kunming-noodles.avif" srcset="2026-travel/s/kunming-noodles.avif 1120w, 2026-travel/kunming-noodles.avif 4032w" sizes="(orientation: portrait) 87vw, 52vw" loading="lazy" decoding="async" alt="Crossing-the-bridge rice noodles in a dark bowl with a wooden spoon"></button>
+<figcaption><span class="dish-name">Crossing-the-bridge rice noodles</span><small><a class="journal" href="../20261114CN/#rice-noodles">Kunming, China<span aria-hidden="true">↗</span></a> · 14 Nov</small></figcaption>
+<p>At first, the ingredients filled a whole tray. Thirteen minutes later, they all fit in one bowl.</p></figure>
 </div></div></section>
 <section class="page spread mosaic" id="7" aria-label="7 of 14. Ten Saturdays in a row" data-name="Ten Saturdays in a row">
 
@@ -1133,6 +1156,13 @@ html:not(.reader) .plates-of-food{display:grid;gap:2em}
       if (id === loadId && viewer.open) view.replaceChildren(full);
     }).catch(() => {});
     label.textContent = link.dataset.place + ' · ' + link.dataset.date;
+    const dish = link.closest('.dish')?.querySelector('.dish-name');
+    if (dish) {
+      const meta = document.createElement('small');
+      meta.className = 'dish-meta';
+      meta.textContent = label.textContent;
+      label.replaceChildren(dish.textContent + ' ', meta);
+    }
     toJournal.textContent = 'Open travel journal ↗';
     toJournal.hidden = !link.dataset.trip;
     if (link.dataset.trip) toJournal.href = link.dataset.trip;
