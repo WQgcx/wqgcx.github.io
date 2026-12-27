@@ -699,9 +699,17 @@ window.addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(update)}
 window.addEventListener('resize',()=>{active=-2;update()});update();
 // The published dimensions of a thumbnail do not determine the size in the viewer.
 const albumID=document.body.dataset.trip||'20251101CN';
-const keepLandscape=new Set(['20240930EU-218','20240930EU-275','20240930EU-309','20250101JP-19','20250825ME-258']);
-const originals=photos.map((p,i)=>keepLandscape.has(albumID+'-'+(i+1))?'':
- 'https://raw.githubusercontent.com/WQgcx/wqgcx.github.io/travel-hd/travel_hd/'+albumID+'-'+String(i+1).padStart(3,'0')+'.avif');
+const restoredPortraits = {
+  "20240930EU-218": "archive/20240930EU_photos/IMG_4304.avif",
+  "20240930EU-275": "archive/20240930EU_photos/IMG_4527.avif",
+  "20240930EU-309": "archive/20240930EU_photos/IMG_4605.avif",
+  "20250101JP-19": "archive/20250101JP_photos/IMG_5868.avif",
+  "20250825ME-258": "archive/20250825ME_photos/IMG_2604.avif"
+};
+const originals=photos.map((p,i)=>{
+ const path=restoredPortraits[albumID+'-'+(i+1)] || albumID+'-'+String(i+1).padStart(3,'0')+'.avif';
+ return 'https://raw.githubusercontent.com/WQgcx/wqgcx.github.io/travel-hd/travel_hd/'+path;
+});
 const originalByName=new Map(photos.map((p,i)=>[p.src.split('/').pop(),originals[i]]));
 const fullLink=document.createElement('a');
 fullLink.className='full-size';fullLink.hidden=true;fullLink.target='_blank';fullLink.rel='noopener noreferrer';
