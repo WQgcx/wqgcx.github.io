@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#10323c">
+<meta name="theme-color" content="#f8f7f2">
 <title>2026 · A year in photographs — Travel and Transport</title>
 <meta name="description" content="A travel year in 40 photographs, from a snowy afternoon in Prague to the ridges of Mount Danxia. 38 trips across 12 countries in 2026.">
-<meta property="og:image" content="https://wqgcx.github.io/travel/annual/2026-travel/inlet.avif?v=2">
+<meta property="og:image" content="https://wqgcx.github.io/travel/annual/2026-travel/inlet.avif?v=3">
 <style>
 *{box-sizing:border-box}
 :root{--ink:#163a3d;--paper:#f8f7f2;--book:Georgia,"Times New Roman",serif;--side:clamp(24px,5.2vw,126px);--edge:clamp(21px,3.8vw,95px);--top:clamp(64px,9vh,100px);--foot:clamp(70px,10vh,105px);--gap:clamp(15px,2.4vw,48px);--space:clamp(18px,3.6vh,52px);--serif:clamp(38px,min(5vw,7.8vh),88px);--body:clamp(16px,min(1.43vw,2.4vh),23px);--caption:clamp(17px,1.66vw,28px)}
@@ -64,33 +64,17 @@ figcaption small{color:#496260}
   .night .controls button:enabled:hover{background:var(--paper);color:var(--ink)}
   figure .pic:hover img{transform:scale(1.035)}
 }
-.hero,.ocean,.end{display:flex;flex-direction:column;justify-content:center;padding-inline:clamp(38px,8.75vw,215px)}
-:is(.hero,.ocean,.end)>.pic{position:absolute;inset:0;z-index:-1;background:#153d4a}
-:is(.hero,.ocean,.end)>.pic:after{content:"";position:absolute;inset:0}
-.hero>.pic:after{
-  background:
-    radial-gradient(ellipse 52% 62% at 15% 50%,rgba(0,40,52,.4) 0%,rgba(0,38,53,.32) 40%,transparent 84%),
-    linear-gradient(180deg,rgba(0,26,38,.44),transparent 14%,transparent 81%,rgba(0,32,48,.5));
-}
-.hero .opening,.hero .credit{text-shadow:0 1px 5px #00263765,0 2px 18px #00273335}
-.hero .eyebrow{color:#ffe8b9}
-.hero>.pic img{object-position:center 73%}
-@media (max-aspect-ratio:4/5){
-  .hero>.pic img{object-position:67% 50%}
-  .hero>.pic:after{
-    background:
-      radial-gradient(ellipse 95% 35% at 20% 50%,rgba(0,37,48,.4),rgba(0,37,48,.31) 46%,transparent 93%),
-      linear-gradient(180deg,#001c3070,transparent 13%,transparent 79%,#00203088);
-  }
-}
-.opening,.ocean header,.end header{width:fit-content;max-width:100%}
-.opening h1{font-size:clamp(125px,min(17vw,29vh),330px);line-height:.96;letter-spacing:-.062em;margin-left:-.035em}
-.opening p{font:italic 400 clamp(30px,min(4.1vw,7vh),82px)/1.1 var(--book);letter-spacing:-.032em;margin-top:.18em}
-.opening .eyebrow{margin-bottom:.8em;font-size:clamp(12px,1.05vw,19px);letter-spacing:.22em}
-.begin{margin-top:clamp(24px,6vh,80px);gap:22px;border-bottom:1px solid #ffffff99}
-.begin span{font-size:1.55em;font-weight:400}
-.credit{position:absolute;bottom:calc(var(--foot) + 2.2vh);right:var(--edge);text-align:right;font:normal clamp(17px,1.42vw,26px)/1.4 var(--book)}
-.credit small{display:block;color:#fffe}
+.ocean,.end{display:flex;flex-direction:column;justify-content:center;padding-inline:clamp(38px,8.75vw,215px)}
+:is(.ocean,.end)>.pic{position:absolute;inset:0;z-index:-1;background:#153d4a}
+:is(.ocean,.end)>.pic:after{content:"";position:absolute;inset:0}
+.ocean header,.end header{width:fit-content;max-width:100%}
+
+
+
+
+
+.end .credit{position:absolute;bottom:calc(var(--foot) + 2.2vh);right:var(--edge);text-align:right;font:normal clamp(17px,1.42vw,26px)/1.4 var(--book)}
+.end .credit small{display:block;color:#fffe}
 .numbers{display:grid;grid-template-columns:1fr .96fr;align-items:center;gap:6.4vw}
 .numbers h2{font-size:clamp(36px,min(4.5vw,7vh),88px)}
 .stats{display:flex;gap:3.1vw;margin:clamp(16px,3.5vh,48px) 0;color:#446360;font-size:clamp(13px,1.13vw,20px)}
@@ -224,7 +208,7 @@ html:not(.reader) .bottom{display:none}
 }
 @media (max-width:700px) and (orientation:portrait){
   :root{--top:calc(54px + env(safe-area-inset-top));--foot:calc(60px + env(safe-area-inset-bottom));--body:clamp(14px,3.68vw,18px);--serif:clamp(30px,min(8.6vw,5.2vh),48px);--space:2.5vh;--gap:3vw}
-  .hero,.end,.ocean{padding-inline:7vw}
+  .end,.ocean{padding-inline:7vw}
   .controls{gap:6px}
   .controls button{width:38px}
   .steps{width:34vw}
@@ -233,10 +217,10 @@ html:not(.reader) .bottom{display:none}
   .folio span{margin:0 2px}
   .top,.eyebrow{font-size:10px}
   .top a{gap:7px}
-  .opening h1{font-size:29vw}
-  .opening p{font-size:7.85vw}
-  .opening .eyebrow{font-size:11px}
-  .credit{font-size:17px}
+
+
+
+  .end .credit{font-size:17px}
   .numbers{padding-inline:var(--side);gap:2vh}
   .stats{justify-content:space-between}
   .calendar{font-size:11px;gap:.48vh}
@@ -306,9 +290,9 @@ html:not(.reader) .bottom{display:none}
   :root{--top:40px;--foot:42px;--serif:clamp(24px,6.25vh,34px);--body:13px;--side:5vw;--edge:4vw}
   .top{font-size:10px}
   .controls button{width:33px}
-  .opening h1{font-size:26vh}
-  .opening p{font-size:7vh}
-  .begin{margin-top:2vh;min-height:32px}
+
+
+
   .spread header{text-align:left;display:grid;grid-template-columns:.94fr 1fr;gap:0 3vw;align-items:center;width:100%;margin-bottom:2.6vh}
   .spread header p{grid-column:2;grid-row:1/3;line-height:1.3;margin:0;text-wrap:pretty}
   .spread header h2,.swans h2,.numbers h2{font-size:var(--serif)}
@@ -339,7 +323,7 @@ html:not(.reader) .bottom{display:none}
   .months .pic{height:10.8vh}
   .months .tiles{row-gap:1.1vh}
   .outlinks{margin-top:1vh}
-  .credit{font-size:14px;bottom:var(--foot)}
+  .end .credit{font-size:14px;bottom:var(--foot)}
 }
 @media(max-height:610px) and (orientation:portrait){
   .aside .pic{height:13vh}
@@ -363,21 +347,80 @@ html:not(.reader) .bottom{display:none}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
 
+.hero{
+  --photo:min(61vw,calc((100dvh - var(--top) - var(--foot)) * 4 / 3));
+  --title:min(29vw,53dvh);
+  display:grid;
+  grid-template-columns:var(--title) var(--photo);
+  column-gap:min(4vw,9dvh);
+  align-items:center;
+  justify-content:center;
+  align-content:center;
+  padding-inline:0;
+}
+.hero .opening{grid-area:1/1;align-self:center;justify-self:start}
+.hero .eyebrow{font-size:clamp(10px,min(1vw,1.96dvh),21px);line-height:1.55;letter-spacing:.18em;margin-bottom:1.3em}
+.hero h1{font-size:min(12.3vw,22.6dvh);line-height:1;letter-spacing:-.061em;margin-left:-.035em}
+.hero .opening p{font:italic 400 min(3.0vw,5.48dvh)/1.2 var(--book);letter-spacing:-.033em;margin-top:.35em}
+.hero .pic{grid-area:1/2;width:100%;aspect-ratio:4/3;background:transparent}
+.hero .pic img{object-fit:contain;transform:none}
+.hero .credit{grid-area:1/1;align-self:end;text-align:left;display:flex;flex-direction:column;gap:3px;font:400 clamp(17px,1.55vw,32px)/1.25 var(--book)}
+.hero .credit small{opacity:.82}
+.hero .begin{margin-top:clamp(20px,5.4dvh,70px);gap:22px;border-bottom:1px solid currentColor}
+.hero .begin span{font-size:1.55em;font-weight:400}
+@media(min-aspect-ratio:6/5) and (max-height:560px){
+  .hero .opening{padding-bottom:6dvh}
+  .hero .eyebrow{font-size:clamp(8px,1.25vw,12px);margin-bottom:1em}
+  .hero .credit{font-size:clamp(13px,1.8vw,18px)}
+  .hero .credit small{font-size:11px}
+  .hero .begin{font-size:10px;min-height:32px;margin-top:3dvh}
+}
+@media(max-aspect-ratio:6/5){
+  .hero{
+    --frame:min(94vw,calc((100dvh - var(--top) - var(--foot)) * .935));
+    grid-template-columns:var(--frame);
+    grid-template-rows:auto auto auto;
+    row-gap:min(2.4vw,1.65dvh);
+  }
+  .hero .opening{display:contents}
+  .hero .eyebrow{grid-area:1/1;margin:0;font-size:clamp(10px,1.25dvh,17px);text-align:center;align-self:start}
+  .hero h1{grid-area:1/1;text-align:center;align-self:end;font-size:min(25vw,12dvh);padding-top:max(22px,3.2dvh)}
+  .hero .opening p{grid-area:2/1;text-align:center;margin:0 0 1.5dvh;font-size:min(7vw,3.55dvh)}
+  .hero .pic{grid-area:3/1}
+  .hero .credit{grid-area:4/1;justify-self:start;align-self:center;font-size:clamp(16px,3vw,25px)}
+  .hero .begin{grid-area:4/1;justify-self:end;align-self:center;margin:0}
+}
+@media(max-aspect-ratio:6/5) and (min-aspect-ratio:3/4){
+  .hero{
+    --frame:min(93vw,calc((100dvh - var(--top) - var(--foot)) * 1.04));
+    grid-template-columns:var(--frame);
+    grid-template-rows:auto auto auto;
+    gap:1.35dvh;
+  }
+  .hero .eyebrow{align-self:start;justify-self:end;font-size:min(1.48vw,1.38dvh);margin-top:.65em}
+  .hero h1{justify-self:start;padding:0;font-size:min(9.8vw,9dvh)}
+  .hero .opening p{grid-area:1/1;justify-self:end;align-self:end;font-size:min(3.9vw,3.5dvh);margin-bottom:.14em}
+  .hero .pic{grid-area:2/1}
+  .hero .credit,.hero .begin{grid-area:3/1;align-self:center}
+  .hero .credit{display:flex;flex-direction:row;align-items:baseline;gap:1em;font-size:min(2.95vw,2.4dvh)}
+  .hero .begin{min-height:3.75dvh}
+}
+
 </style>
 <script>document.documentElement.classList.add('reader')</script>
 </head>
-<body class="night">
+<body>
 <nav class="top" aria-label="Travel">
 <a href="../#annuals"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3m7-7-7 7 7 7"/></svg> Annuals</a>
 <a class="index" href="#10"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>Photo index</a>
 </nav>
 <main>
-<section class="page hero dark" id="1" aria-label="1 of 11. A year in photographs" data-name="A year in photographs">
+<section class="page hero" id="1" aria-label="1 of 11. A year in photographs" data-name="A year in photographs">
 
-<a class="pic inlet" href="2026-travel/inlet.avif?v=2" aria-label="Enlarge photograph of Hill Inlet, Australia" data-place="Hill Inlet, Australia" data-date="6 Sep" data-trip="../20260901AU/"><img src="2026-travel/s/inlet.avif?v=2" srcset="2026-travel/s/inlet.avif?v=2 1440w, 2026-travel/inlet.avif?v=2 3678w" sizes="(max-aspect-ratio: 4/3) 133.4vh, 100vw" fetchpriority="high" alt="A turquoise channel curves around the white sandbars of Hill Inlet"></a>
 <div class="opening"><div class="eyebrow">Travel year in review</div>
 <h1>2026</h1><p>A year in photographs</p>
 <a class="begin" href="#2">Begin <span aria-hidden="true">↓</span></a></div>
+<a class="pic inlet" href="2026-travel/inlet.avif?v=3" aria-label="Enlarge photograph of Hill Inlet, Australia" data-place="Hill Inlet, Australia" data-date="6 Sep" data-trip="../20260901AU/"><img src="2026-travel/s/inlet.avif?v=3" srcset="2026-travel/s/inlet.avif?v=3 1280w, 2026-travel/inlet.avif?v=3 3200w" sizes="(max-aspect-ratio: 6/5) 94vw, 61vw" fetchpriority="high" alt="Hill Inlet from above, from the wooded headland and white sandbars to the winding channel upstream"></a>
 <div class="credit"><a class="journal" href="../20260901AU/">Hill Inlet, Australia<span aria-hidden="true">↗</span></a><small>6 September</small></div>
 </section>
 <section class="page numbers" id="2" aria-label="2 of 11. The year in days" data-name="The year in days">
@@ -444,7 +487,7 @@ html:not(.reader) .bottom{display:none}
 <a class="pic reef" href="2026-travel/reef.avif" aria-label="Enlarge photograph of Heart Reef, Australia" data-place="Heart Reef, Australia" data-date="6 Sep" data-trip="../20260901AU/"><img src="2026-travel/s/reef.avif" srcset="2026-travel/s/reef.avif 1280w, 2026-travel/reef.avif 2800w" sizes="(max-width: 700px) 100vw, 110vw" loading="lazy" decoding="async" alt="A heart-shaped patch of coral surrounded by bright blue water"></a>
 <header><div class="eyebrow">Queensland, Australia &nbsp; / &nbsp; 6 September</div>
 <h2>A heart <br>in the reef</h2>
-<p>I took the cover photograph of Hill Inlet at 08:37. Eighteen minutes later, a tiny heart of coral came into view.</p>
+<p>I took the cover photograph of Hill Inlet at 08:41. Fourteen minutes later, a tiny heart of coral came into view.</p>
 <a class="journal" href="../20260901AU/">The Whitsundays<span aria-hidden="true">↗</span></a></header>
 </section>
 <section class="page spread lake" id="8" aria-label="8 of 11. One lake, three sides" data-name="One lake, three sides">
