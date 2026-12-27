@@ -35,9 +35,9 @@ body.night nav{color:white;text-shadow:0 1px 5px #0005}
 .folio{font-weight:400;letter-spacing:.07em;font-size:clamp(13px,1vw,17px);font-variant-numeric:tabular-nums}
 .folio b{font-weight:600}.folio span{opacity:.55;margin:0 6px}
 .steps{position:absolute;left:50%;transform:translateX(-50%);display:flex;align-items:center;width:min(34vw,540px)}
-.steps a{flex:auto;display:grid;align-items:center;height:44px;padding:0 3px}
-.steps a:after{content:"";height:2px;background:currentColor;opacity:.28;transition:opacity .2s}
-.steps [aria-current]:after,.steps a:hover:after{opacity:1;height:3px}
+.steps button{flex:auto;display:grid;align-items:center;height:44px;padding:0 3px}
+.steps button:after{content:"";height:2px;background:currentColor;opacity:.28;transition:opacity .2s}
+.steps [aria-current]:after,.steps button:hover:after{opacity:1;height:3px}
 .controls{display:flex;gap:10px}
 .controls button{width:clamp(42px,3.6vw,58px);aspect-ratio:1;border:1px solid color-mix(in srgb,currentColor 40%,transparent);border-radius:50%;display:grid;place-items:center}
 .controls button:disabled{opacity:.35;cursor:default}
@@ -125,7 +125,10 @@ header p{margin-top:clamp(9px,1.75vh,24px)}
 .doors .frames figure{display:flex;flex-direction:column}
 .doors .frames .pic{flex:1;height:auto;min-height:min(11vw,22vh)}
 .doors figcaption{display:grid;gap:.2em;font-size:clamp(14px,min(1.32vw,2.5vh),25px)}
-.doors .reflection{align-self:center;aspect-ratio:3977/2982;width:100%}
+.doors .pool{align-self:center}
+.doors .pool figcaption{display:flex;gap:.45em;justify-content:space-between}
+.doors .pool small{white-space:nowrap}
+.doors .reflection{aspect-ratio:3977/2982;width:100%}
 .doors .reflection img{object-fit:contain}
 @media(max-width:1060px),(max-height:600px){
  .doors figcaption .journal span{display:none}
@@ -158,6 +161,21 @@ header p{margin-top:clamp(9px,1.75vh,24px)}
 @media(orientation:landscape) and (max-width:685px){
  .doors{grid-template-columns:46vw 42vw;gap:3vw}
  .doors .frames{gap:6px}
+}
+.doors .pool .journal span{display:inline-block}
+@media(orientation:portrait) and (min-width:701px){
+ .doors{gap:1.55vh}
+ .doors .frames .pic{height:13.6vh}
+}
+@media(orientation:portrait) and (max-height:556px){
+ .doors{grid-template-columns:min(90vw,60vh);gap:1.25vh}
+ .doors p{line-height:1.32}
+ .doors .pool{justify-self:center;width:min(100%,43vh)}
+ .doors .frames .pic{height:12.5vh}
+}
+@media(orientation:landscape) and (max-width:560px),(orientation:portrait) and (max-height:556px){
+ .doors .pool small span{display:none}
+ .doors figcaption{font-size:11px}
 }
 .autumn{--paper:#f6f2e8;--ink:#47322b}
 .autumn .eyebrow{color:#944d2d}
@@ -270,7 +288,7 @@ html:not(.reader) .bottom{display:none}
   .controls{gap:6px}
   .controls button{width:38px}
   .steps{width:34vw}
-  .steps a{padding:0 1.5px}
+  .steps button{padding:0 1.5px}
   .folio{font-size:12px}
   .folio span{margin:0 2px}
   .top,.eyebrow{font-size:10px}
@@ -750,9 +768,12 @@ html:not(.reader) .plates-of-food{display:grid;gap:2em}
 <div class="sequence">
 <header><div class="eyebrow">Angkor, Cambodia &nbsp; / &nbsp; 3–5 April</div><h2>Doorways within doorways</h2>
 <p>I stopped by the pool for a view of Angkor Wat and its reflection. Exactly 39&nbsp;minutes later, I photographed one doorway framing the next.</p></header>
-<div class="frames"><figure><button type="button" class="pic samre" data-full="2026-travel/samre.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Banteay Samré, Cambodia at 08:36:08" data-place="Banteay Samré, Cambodia" data-date="3 Apr · 08:36:08" data-trip="../20260401KH/#banteay-samre"><img src="2026-travel/s/samre.avif" srcset="2026-travel/s/samre.avif 920w, 2026-travel/samre.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="Stone doorways frame a patch of daylight in the distance"></button><figcaption><a class="journal" href="../20260401KH/#banteay-samre">Banteay Samré<span aria-hidden="true">↗</span></a><small>3 Apr</small></figcaption></figure><figure><button type="button" class="pic preah" data-full="2026-travel/preah.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Preah Khan, Cambodia at 11:16:03" data-place="Preah Khan, Cambodia" data-date="4 Apr · 11:16:03" data-trip="../20260401KH/#preah-khan"><img src="2026-travel/s/preah.avif" srcset="2026-travel/s/preah.avif 920w, 2026-travel/preah.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="Carved lintels recede along a sunlit passage"></button><figcaption><a class="journal" href="../20260401KH/#preah-khan">Preah Khan<span aria-hidden="true">↗</span></a><small>4 Apr</small></figcaption></figure><figure><button type="button" class="pic angkor" data-full="2026-travel/angkor.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Angkor Wat, Cambodia at 11:06:39" data-place="Angkor Wat, Cambodia" data-date="5 Apr · 11:06:39" data-trip="../20260401KH/#angkor-wat"><img src="2026-travel/s/angkor.avif" srcset="2026-travel/s/angkor.avif 920w, 2026-travel/angkor.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="A wooden walkway leads through a succession of stone doors"></button><figcaption><a class="journal" href="../20260401KH/#angkor-wat">Angkor Wat<span aria-hidden="true">↗</span></a><small>5 Apr</small></figcaption></figure></div>
+<div class="frames"><figure><button type="button" class="pic samre" data-full="2026-travel/samre.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Banteay Samré, Cambodia at 08:36:08" data-place="Banteay Samré, Cambodia" data-date="3 Apr · 08:36:08" data-trip="../20260401KH/#banteay-samre"><img src="2026-travel/s/samre.avif" srcset="2026-travel/s/samre.avif 920w, 2026-travel/samre.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="Stone doorways frame a patch of daylight in the distance"></button><figcaption><a class="journal" href="../20260401KH/#banteay-samre">Banteay Samré<span aria-hidden="true">↗</span></a><small>3 Apr</small></figcaption></figure><figure><button type="button" class="pic preah" data-full="2026-travel/preah.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Preah Khan, Cambodia at 11:16:03" data-place="Preah Khan, Cambodia" data-date="4 Apr · 11:16:03" data-trip="../20260401KH/#preah-khan"><img src="2026-travel/s/preah.avif" srcset="2026-travel/s/preah.avif 920w, 2026-travel/preah.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="Carved lintels recede along a sunlit passage"></button><figcaption><a class="journal" href="../20260401KH/#preah-khan">Preah Khan<span aria-hidden="true">↗</span></a><small>4 Apr</small></figcaption></figure><figure><button type="button" class="pic angkor" data-full="2026-travel/angkor.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Angkor Wat, Cambodia at 11:06:39" data-place="Angkor Wat, Cambodia" data-date="5 Apr · 11:06:39" data-trip="../20260401KH/#angkor-wat-doorway"><img src="2026-travel/s/angkor.avif" srcset="2026-travel/s/angkor.avif 920w, 2026-travel/angkor.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="A wooden walkway leads through a succession of stone doors"></button><figcaption><a class="journal" href="../20260401KH/#angkor-wat-doorway">Angkor Wat<span aria-hidden="true">↗</span></a><small>5 Apr</small></figcaption></figure></div>
 </div>
-<button type="button" class="pic reflection" data-full="2026-travel/reflection.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Angkor Wat, Cambodia at 10:27:39" data-place="Angkor Wat, Cambodia" data-date="5 Apr · 10:27:39" data-trip="../20260401KH/#angkor-wat"><img src="2026-travel/s/reflection.avif" srcset="2026-travel/s/reflection.avif 1280w, 2026-travel/reflection.avif 3977w" sizes="(orientation: portrait) min(90vw, 51vh), min(48vw, 93vh, 1100px)" loading="lazy" decoding="async" alt="The towers of Angkor Wat and the sugar palms reflected in the pool"></button>
+<figure class="pool">
+<button type="button" class="pic reflection" data-full="2026-travel/reflection.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Angkor Wat, Cambodia at 10:27:39" data-place="Angkor Wat, Cambodia" data-date="5 Apr · 10:27:39" data-trip="../20260401KH/#angkor-wat-reflection"><img src="2026-travel/s/reflection.avif" srcset="2026-travel/s/reflection.avif 1280w, 2026-travel/reflection.avif 3977w" sizes="(orientation: portrait) min(90vw, 51vh), min(48vw, 93vh, 1100px)" loading="lazy" decoding="async" alt="The towers of Angkor Wat and the sugar palms reflected in the pool"></button>
+<figcaption><a class="journal" href="../20260401KH/#angkor-wat-reflection">Angkor Wat and its reflection<span aria-hidden="true">↗</span></a><small><span>5 Apr · </span>10:27</small></figcaption>
+</figure>
 </section>
 <section class="page gates" id="5" aria-label="5 of 14. Down the middle" data-name="Down the middle">
 <div class="gate-book">
@@ -997,12 +1018,12 @@ html:not(.reader) .plates-of-food{display:grid;gap:2em}
   let active = -1, photo = 0, group = [], scrollSum = 0, trailing = 0, blockUntil = 0;
   let openFrom, loadId = 0;
   const steps = pages.map((page, n) => {
-    const a = document.createElement('a');
-    a.href = '#' + (n + 1);
-    a.title = (n + 1) + '. ' + page.dataset.name;
-    a.setAttribute('aria-label', a.title);
-    one('.steps').append(a);
-    return a;
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.setAttribute('aria-label', (n + 1) + '. ' + page.dataset.name);
+    button.onclick = () => show(n);
+    one('.steps').append(button);
+    return button;
   });
   const fromHash = () => {
     const n = Number(location.hash.slice(1)) - 1;
