@@ -577,6 +577,21 @@ body{--muted:color-mix(in srgb,var(--ink) 77%,var(--paper));--rule:color-mix(in 
 @media(max-height:520px)and (orientation:landscape){.fullcaption #description{font-size:14px}}
 
 
+
+.local-name{display:block;margin-top:5px;font:400 clamp(13px,1.1vw,15px)/1.5 var(--sans);letter-spacing:.035em;text-transform:none;text-wrap:balance;overflow-wrap:anywhere;line-break:strict}
+.local-name:lang(ko){word-break:keep-all}
+.caption .local-name,.thumbs .local-name{color:var(--muted)}
+.caption:has(.local-name){align-items:baseline}
+.caption>span:has(.local-name){min-width:0}
+.thumbs h4>span:has(.local-name){min-width:0}
+.chaphead .over .local-name{display:inline-block;margin:0 0 0 .85em;font-size:12px}
+.chaphead .over:has(.local-name){flex-wrap:wrap;row-gap:5px}
+:is(h2,h3)>.local-name{margin-top:9px;font-size:clamp(15px,1.3vw,19px);letter-spacing:.06em}
+.bleedtext .local-name{color:inherit}
+@media(max-width:680px){
+ .chaphead .over .local-name{font-size:11px}
+ .thumbs h4 .local-name,.caption .local-name{font-size:12px}
+}
 </style></head>
 <body class="{{ page.variant }}" data-trip="{{ page.idcode }}" style="{{ page.paint }}">
 {{ content }}
