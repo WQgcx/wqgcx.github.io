@@ -85,8 +85,7 @@ essay_photos:
 #trips .entries>a[hidden]{display:none}
 #trips .entries>a b{font:400 1.25rem/1.23 var(--book);color:#293e43;text-wrap:pretty}
 #trips .places{margin-top:.22rem;line-height:1.52;color:#52686e;font-size:.92rem}
-#trips .dates{font-size:1rem;line-height:1.4;color:#678780}
-#trips .dates time{font-weight:400;color:#185e56}
+#trips .dates{font-size:1rem;line-height:1.4;font-weight:400}
 #trips .dates time:first-child:not(:only-child){margin-right:.08em}
 #trips .dates time+time{margin-left:.08em}
 #trips .entries h2{scroll-margin:20px;letter-spacing:.01em;font:400 clamp(1.375rem,2.4vw,1.5625rem)/1.15 var(--book);font-variant-numeric:lining-nums}
@@ -102,7 +101,6 @@ essay_photos:
 #trips .year-links a:hover{text-decoration:underline;text-underline-offset:.2em}
 #trips .year-links a:after{content:none}
 #trips .entries>a:target b,#trips .entries>a:hover b{color:var(--accent)}
-#trips .entries>a:is(:target,:hover,:focus-visible) .dates time{color:var(--accent)}
 #trips .essaytag{display:inline-block;font-size:.6rem;vertical-align:.22em;margin-left:.48rem}
 @media (max-width:42rem){
  #trips .entries>a{grid-template-columns:minmax(0,1fr) 1rem;gap:.15rem .5rem;padding:.96rem 0}
