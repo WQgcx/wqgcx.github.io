@@ -86,7 +86,7 @@ essay_photos:
 #trips .entries>a b{font:400 1.25rem/1.23 var(--book);color:#293e43;text-wrap:pretty}
 #trips .places{margin-top:.22rem;line-height:1.52;color:#52686e;font-size:.92rem}
 #trips .dates{font-size:1rem;line-height:1.4;color:#678780}
-#trips .dates time{font-weight:700;color:#185e56}
+#trips .dates time{font-weight:400;color:#185e56}
 #trips .dates time:first-child:not(:only-child){margin-right:.08em}
 #trips .dates time+time{margin-left:.08em}
 #trips .entries h2{scroll-margin:20px;letter-spacing:.01em;font:400 clamp(1.375rem,2.4vw,1.5625rem)/1.15 var(--book);font-variant-numeric:lining-nums}
@@ -198,7 +198,7 @@ essay_photos:
     </summary>
     <div class="entries">
       <a href="/travel/annual/2026-travel.html"><span class="dates">2026</span><span><b>Travel Year in Review</b></span></a>
-      <a href="/travel/annual/2026.html"><span class="dates">2026</span><span><b>Air &amp; Rail Year in Review</b></span></a>
+      <a href="/travel/annual/2026-air-rail.html"><span class="dates">2026</span><span><b>Air &amp; Rail Year in Review</b></span></a>
     </div>
   </details>
   <details id="trips">
