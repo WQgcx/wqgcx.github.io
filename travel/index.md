@@ -177,7 +177,7 @@ essay_photos:
 <div class="travel-index" id="travel-and-transport">
   <details id="annuals">
     <summary>
-      <span class="section-name"><strong>ANNUALS</strong><small>2026 <span class="dot">·</span> Travel <span class="dot">·</span> Air &amp; Rail</small></span>
+      <span class="section-name"><strong>ANNUALS</strong><small>Travel <span class="dot">·</span> Air &amp; Rail</small></span>
       <svg viewBox="0 0 360 124" preserveAspectRatio="xMidYMax meet" aria-hidden="true" focusable="false">
         <g transform="translate(207 122) rotate(-23)">
           <circle r="100" fill="#cfe5f6"/>
