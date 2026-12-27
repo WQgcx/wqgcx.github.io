@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#10323c">
 <title>2026 · A year in photographs — Travel and Transport</title>
-<meta name="description" content="A travel year in 41 photographs, from the banks of the Vltava in Prague to the ridges of Mount Danxia. 38 trips across 12 countries in 2026.">
+<meta name="description" content="A travel year in 43 photographs, from the banks of the Vltava in Prague to the ridges of Mount Danxia. 38 trips across 12 countries in 2026.">
 <meta property="og:image" content="https://wqgcx.github.io/travel/annual/2026-travel/inlet.avif?v=5">
 <style>
 *{box-sizing:border-box}
@@ -162,13 +162,48 @@ header p{margin-top:clamp(9px,1.75vh,24px)}
 .autumn{--paper:#f6f2e8;--ink:#47322b}
 .autumn .eyebrow{color:#944d2d}
 .autumn .pic{height:min(47vh,32vw)}
-.swans{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;align-content:center;align-items:center;column-gap:5vw;row-gap:var(--space);background:#f5efe3;color:#4a3927}
+.swans{
+ display:grid;place-content:center;align-items:center;background:#f5efe3;color:#4a3927;
+ grid-template-columns:min(30vw,59vh,685px) min(55vw,87vh,1230px);
+ gap:min(3.2vh,36px) min(5vw,9vh);padding-inline:0
+}
 .swans .eyebrow{color:#90522c}
-.swans header{max-width:38vw}
-.swans h2{font-size:clamp(36px,min(4.6vw,7vh),82px)}
-.bird{grid-row:span 2}
-.bird .pic{height:min(55vh,37vw)}
-.boats .pic{height:min(38vh,28vw)}
+.swans header{grid-row:span 2}
+.swans h2{font-size:clamp(37px,min(5.5vw,9.5vh),108px)}
+.swans h2 em{white-space:nowrap}
+.swans p{max-width:32ch;margin-top:clamp(12px,2.4vh,30px)}
+.swans figure{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(6px,.8vw,16px)}
+.swans .pic{aspect-ratio:4/3}
+.swans .pic img{object-fit:contain;transform:none}
+.swans figcaption{grid-column:1/-1;padding-top:clamp(5px,1vh,13px);font-size:clamp(16px,min(1.58vw,2.7vh),28px)}
+.swans .journal{font-family:"Times New Roman",serif;letter-spacing:0;font-size:1.07em}
+.swans figcaption small{font-size:clamp(11px,min(1vw,1.72vh),16px);font-variant-numeric:tabular-nums;color:#6b5945}
+@media(orientation:portrait){
+ .swans{grid-template-columns:min(90vw,69vh);gap:2.55vh}
+ .swans header{grid-row:auto}
+ .swans h2{font-size:min(10vw,6.5vh)}
+ .swans p{max-width:none;line-height:1.42;text-wrap:pretty;margin-top:1.1vh}
+}
+@media(orientation:portrait) and (max-height:740px){
+ .swans{grid-template-columns:min(90vw,59vh);gap:1.8vh}
+ .swans p{font-size:13px;line-height:1.35}
+ .swans figcaption{font-size:15px}
+}
+@media(orientation:portrait) and (min-width:701px){
+ .swans{grid-template-columns:min(90vw,60vh);gap:1.9vh}
+ .swans h2{font-size:5.7vh}
+ .swans p{font-size:clamp(15px,1.9vh,22px)}
+}
+@media(max-width:365px),(orientation:landscape) and (max-height:430px){
+ .swans figcaption{font-size:14px;letter-spacing:-.02em;gap:4px}
+ .swans figcaption small{font-size:10px;letter-spacing:0}
+ .swans figcaption .journal span{display:none}
+}
+@media(orientation:landscape) and (max-height:600px){
+ .swans{grid-template-columns:min(37vw,82vh) min(50vw,78vh);gap:2.4vh 4vw}
+ .swans h2{font-size:min(5.3vw,9vh)}
+ .swans p{font-size:13px;line-height:1.38;margin-top:1.5vh}
+}
 .tiles{grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(12px,2.2vh,28px) clamp(10px,1.36vw,30px)}
 .tiles .pic{height:min(19.2vh,11.8vw)}
 .tiles figcaption{justify-content:flex-start;align-items:baseline;font-size:clamp(16px,1.45vw,26px);gap:clamp(6px,.72vw,12px);padding-top:clamp(5px,.9vh,12px)}
@@ -256,10 +291,6 @@ html:not(.reader) .bottom{display:none}
   .ocean h2{font-size:clamp(40px,7vw,72px)}
   .ocean>.pic img{object-position:54% center}
   .ocean>.pic:after{background:linear-gradient(0deg,#002231fa 0%,#002631bc 27%,transparent 52%,transparent 78%,#00243470)!important}
-  .swans{display:flex;flex-direction:column;justify-content:center;gap:2.4vh}
-  .swans header{order:-1;max-width:100%;text-align:center}
-  .swans figure{width:min(92%,65vh)}
-  .swans .pic{height:23.5vh}
   .pair .frames{grid-template-columns:1fr;width:min(100%,65vh);margin-inline:auto;gap:2vh}
   .pair .pic{height:23.5vh}
   .autumn .pic{height:42vh}
@@ -286,15 +317,14 @@ html:not(.reader) .bottom{display:none}
   .calendar{font-size:11px;gap:.48vh}
   .dots i{width:min(1.6vw,1.13vh)}
   .legend{font-size:11px;gap:.5em 1em}
-  .numbers h2,.swans h2,.months h2{font-size:var(--serif)}
+  .numbers h2,.months h2{font-size:var(--serif)}
   .aside .pic{height:20vh}
-  .spread p,.swans p{line-height:1.42;text-wrap:pretty}
-  .spread header,.swans header{text-align:left}
+  .spread p{line-height:1.42;text-wrap:pretty}
+  .spread header{text-align:left}
   .spread header{width:100%}
   .eyebrow{margin-bottom:1.1vh}
   header p{margin-top:1.15vh}
-  .pair .pic,.swans .pic{height:23.2vh}
-  .swans figure{width:100%}
+  .pair .pic{height:23.2vh}
   figcaption small{font-size:11px}
   .autumn .frames{grid-template-columns:1fr;gap:1.5vh}
   .autumn figure{display:grid;grid-template-columns:54% 1fr;align-items:center;gap:5vw}
@@ -327,7 +357,7 @@ html:not(.reader) .bottom{display:none}
   .tiles .pic{height:7.1vh}
   .months .pic{height:8vh}
   .months header{margin-bottom:1.6vh}
-  .pair .pic,.swans .pic{height:21.5vh}
+  .pair .pic{height:21.5vh}
   .autumn .pic{height:15.5vh}
   .ocean>.pic img{object-position:55% 40%}
 }
@@ -352,7 +382,7 @@ html:not(.reader) .bottom{display:none}
   .begin{margin-top:2vh;min-height:32px}
   .spread header{text-align:left;display:grid;grid-template-columns:.94fr 1fr;gap:0 3vw;align-items:center;width:100%;margin-bottom:2.6vh}
   .spread header p{grid-column:2;grid-row:1/3;line-height:1.3;margin:0;text-wrap:pretty}
-  .spread header h2,.swans h2,.numbers h2{font-size:var(--serif)}
+  .spread header h2,.numbers h2{font-size:var(--serif)}
   .eyebrow{font-size:9px}
   .spread header .eyebrow{align-self:end}
   .frames .pic{height:44vh}
@@ -361,11 +391,7 @@ html:not(.reader) .bottom{display:none}
   .ocean h2,.end h2{font-size:8vh}
   .ocean header{max-width:34vw}
   .ocean .journal{font-size:17px}
-  .swans{grid-template-columns:1fr 1fr;gap:2vh 4vw}
-  .bird .pic{height:53vh}
-  .boats .pic{height:30vh}
-  .swans header p{line-height:1.34}
-  .swans header .eyebrow,.numbers .eyebrow{display:none}
+  .numbers .eyebrow{display:none}
   .numbers{grid-template-columns:1.45fr 1fr;gap:4vw}
   .numbers .summary{display:grid;grid-template-columns:1fr;align-items:center}
   .stats{font-size:11px;gap:2.3vw;margin:1vh 0}
@@ -393,7 +419,6 @@ html:not(.reader) .bottom{display:none}
   .spread .tiles .pic{height:14vh}
   .spread.months .pic{height:9vh}
   .spread.lake .frames{max-width:115vh}
-  .boats .pic{height:25vh}
   .stats{gap:1.55vw;font-size:10px}
 }
 @media(min-width:701px) and (max-aspect-ratio:11/10){
@@ -455,17 +480,18 @@ html:not(.reader) .bottom{display:none}
 
 <div class="sequence">
 <header><div class="eyebrow">Angkor, Cambodia &nbsp; / &nbsp; 3–5 April</div><h2>Doorways within doorways</h2>
-<p>I stopped at the pool to photograph Angkor Wat and its reflection. Exactly 39&nbsp;minutes later, I was lining up doorways for the third day in a row.</p></header>
-<div class="frames"><figure><a class="pic samre" href="2026-travel/samre.avif" aria-label="Enlarge photograph of Banteay Samré, Cambodia" data-place="Banteay Samré, Cambodia" data-date="3 Apr · 08:36:08" data-trip="../20260401KH/"><img src="2026-travel/s/samre.avif" srcset="2026-travel/s/samre.avif 920w, 2026-travel/samre.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="Stone doorways frame a patch of daylight in the distance"></a><figcaption><a class="journal" href="../20260401KH/">Banteay Samré<span aria-hidden="true">↗</span></a><small>3 Apr</small></figcaption></figure><figure><a class="pic preah" href="2026-travel/preah.avif" aria-label="Enlarge photograph of Preah Khan, Cambodia" data-place="Preah Khan, Cambodia" data-date="4 Apr · 11:16:03" data-trip="../20260401KH/"><img src="2026-travel/s/preah.avif" srcset="2026-travel/s/preah.avif 920w, 2026-travel/preah.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="Carved lintels recede along a sunlit passage"></a><figcaption><a class="journal" href="../20260401KH/">Preah Khan<span aria-hidden="true">↗</span></a><small>4 Apr</small></figcaption></figure><figure><a class="pic angkor" href="2026-travel/angkor.avif" aria-label="Enlarge photograph of Angkor Wat, Cambodia" data-place="Angkor Wat, Cambodia" data-date="5 Apr · 11:06:39" data-trip="../20260401KH/"><img src="2026-travel/s/angkor.avif" srcset="2026-travel/s/angkor.avif 920w, 2026-travel/angkor.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="A wooden walkway leads through a succession of stone doors"></a><figcaption><a class="journal" href="../20260401KH/">Angkor Wat<span aria-hidden="true">↗</span></a><small>5 Apr</small></figcaption></figure></div>
+<p>I stopped by the pool for a view of Angkor Wat and its reflection. Exactly 39&nbsp;minutes later, I photographed one doorway framing the next.</p></header>
+<div class="frames"><figure><a class="pic samre" href="2026-travel/samre.avif" aria-label="Enlarge photograph of Banteay Samré, Cambodia at 08:36:08" data-place="Banteay Samré, Cambodia" data-date="3 Apr · 08:36:08" data-trip="../20260401KH/#banteay-samre"><img src="2026-travel/s/samre.avif" srcset="2026-travel/s/samre.avif 920w, 2026-travel/samre.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="Stone doorways frame a patch of daylight in the distance"></a><figcaption><a class="journal" href="../20260401KH/#banteay-samre">Banteay Samré<span aria-hidden="true">↗</span></a><small>3 Apr</small></figcaption></figure><figure><a class="pic preah" href="2026-travel/preah.avif" aria-label="Enlarge photograph of Preah Khan, Cambodia at 11:16:03" data-place="Preah Khan, Cambodia" data-date="4 Apr · 11:16:03" data-trip="../20260401KH/#preah-khan"><img src="2026-travel/s/preah.avif" srcset="2026-travel/s/preah.avif 920w, 2026-travel/preah.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="Carved lintels recede along a sunlit passage"></a><figcaption><a class="journal" href="../20260401KH/#preah-khan">Preah Khan<span aria-hidden="true">↗</span></a><small>4 Apr</small></figcaption></figure><figure><a class="pic angkor" href="2026-travel/angkor.avif" aria-label="Enlarge photograph of Angkor Wat, Cambodia at 11:06:39" data-place="Angkor Wat, Cambodia" data-date="5 Apr · 11:06:39" data-trip="../20260401KH/#angkor-wat"><img src="2026-travel/s/angkor.avif" srcset="2026-travel/s/angkor.avif 920w, 2026-travel/angkor.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="A wooden walkway leads through a succession of stone doors"></a><figcaption><a class="journal" href="../20260401KH/#angkor-wat">Angkor Wat<span aria-hidden="true">↗</span></a><small>5 Apr</small></figcaption></figure></div>
 </div>
-<a class="pic reflection" href="2026-travel/reflection.avif" aria-label="Enlarge photograph of Angkor Wat, Cambodia" data-place="Angkor Wat, Cambodia" data-date="5 Apr · 10:27:39" data-trip="../20260401KH/"><img src="2026-travel/s/reflection.avif" srcset="2026-travel/s/reflection.avif 1280w, 2026-travel/reflection.avif 3977w" sizes="(orientation: portrait) min(90vw, 51vh), min(48vw, 93vh, 1100px)" loading="lazy" decoding="async" alt="The towers of Angkor Wat and the sugar palms reflected in the pool"></a>
+<a class="pic reflection" href="2026-travel/reflection.avif" aria-label="Enlarge photograph of Angkor Wat, Cambodia at 10:27:39" data-place="Angkor Wat, Cambodia" data-date="5 Apr · 10:27:39" data-trip="../20260401KH/#angkor-wat"><img src="2026-travel/s/reflection.avif" srcset="2026-travel/s/reflection.avif 1280w, 2026-travel/reflection.avif 3977w" sizes="(orientation: portrait) min(90vw, 51vh), min(48vw, 93vh, 1100px)" loading="lazy" decoding="async" alt="The towers of Angkor Wat and the sugar palms reflected in the pool"></a>
 </section>
-<section class="page swans" id="5" aria-label="5 of 11. The other swans" data-name="The other swans">
+<section class="page swans" id="5" aria-label="5 of 11. Wings and pedals" data-name="Wings and pedals">
 
-<figure class="bird"><a class="pic swan" href="2026-travel/swan.avif" aria-label="Enlarge photograph of Ili Valley, China" data-place="Ili Valley, China" data-date="9 Jan" data-trip="../20260104CN/"><img src="2026-travel/s/swan.avif" srcset="2026-travel/s/swan.avif 920w, 2026-travel/swan.avif 2050w" sizes="(max-width: 700px) 100vw, 50vw" loading="lazy" decoding="async" alt="A white swan flying low over its reflection"></a><figcaption><a class="journal" href="../20260104CN/">Ili Valley, China<span aria-hidden="true">↗</span></a><small>9 Jan</small></figcaption></figure>
-<header><div class="eyebrow">Exactly 19 weeks apart</div><h2>The other swans</h2>
-<p>In January I caught a swan flying low over the water in the Ili Valley. In May I found a whole row of them on the Perfume River. These came with pedals.</p></header>
-<figure class="boats"><a class="pic hue" href="2026-travel/hue.avif" aria-label="Enlarge photograph of Huế, Vietnam" data-place="Huế, Vietnam" data-date="22 May" data-trip="../20260522VN/"><img src="2026-travel/s/hue.avif" srcset="2026-travel/s/hue.avif 920w, 2026-travel/hue.avif 2050w" sizes="(max-width: 700px) 100vw, 50vw" loading="lazy" decoding="async" alt="Swan boats silhouetted against the setting sun on the Perfume River"></a><figcaption><a class="journal" href="../20260522VN/">Huế, Vietnam<span aria-hidden="true">↗</span></a><small>22 May</small></figcaption></figure>
+<header><div class="eyebrow">19 weeks apart</div><h2>Wings <em>and pedals</em></h2>
+<p>In the Ili Valley, I caught a swan flying just above its reflection. A second later, a trail of spray cut across the water.</p>
+<p>In Huế, I could take my time. The swan boats were moored on the Perfume River.</p></header>
+<figure><a class="pic swan" href="2026-travel/swan.avif?v=2" aria-label="Enlarge photograph of Ili Valley, China at 15:25:04" data-place="Ili Valley, China" data-date="9 Jan · 15:25:04" data-trip="../20260104CN/#day-17"><img src="2026-travel/s/swan.avif" srcset="2026-travel/s/swan.avif 920w, 2026-travel/swan.avif?v=2 3068w" sizes="(orientation: portrait) 45vw, 29vw" loading="lazy" decoding="async" alt="A white swan flying low over its reflection"></a><a class="pic spray" href="2026-travel/spray.avif" aria-label="Enlarge photograph of Ili Valley, China at 15:25:05" data-place="Ili Valley, China" data-date="9 Jan · 15:25:05" data-trip="../20260104CN/#day-17"><img src="2026-travel/s/spray.avif" srcset="2026-travel/s/spray.avif 920w, 2026-travel/spray.avif 3835w" sizes="(orientation: portrait) 45vw, 29vw" loading="lazy" decoding="async" alt="A swan raises its wings in a trail of spray"></a><figcaption><a class="journal" href="../20260104CN/#day-17">Ili Valley, China<span aria-hidden="true">↗</span></a><small>9 Jan · 15:25:04 &amp; 15:25:05</small></figcaption></figure>
+<figure><a class="pic moored" href="2026-travel/moored.avif" aria-label="Enlarge photograph of Huế, Vietnam at 18:02:09" data-place="Huế, Vietnam" data-date="22 May · 18:02:09" data-trip="../20260522VN/#perfume-river"><img src="2026-travel/s/moored.avif" srcset="2026-travel/s/moored.avif 920w, 2026-travel/moored.avif 5000w" sizes="(orientation: portrait) 45vw, 29vw" loading="lazy" decoding="async" alt="A row of swan pedal boats moored on the Perfume River at sunset"></a><a class="pic hue" href="2026-travel/hue.avif?v=2" aria-label="Enlarge photograph of Huế, Vietnam at 18:06:54" data-place="Huế, Vietnam" data-date="22 May · 18:06:54" data-trip="../20260522VN/#perfume-river"><img src="2026-travel/s/hue.avif" srcset="2026-travel/s/hue.avif 920w, 2026-travel/hue.avif?v=2 4032w" sizes="(orientation: portrait) 45vw, 29vw" loading="lazy" decoding="async" alt="Swan boats silhouetted against the setting sun on the Perfume River"></a><figcaption><a class="journal" href="../20260522VN/#perfume-river">Huế, Vietnam<span aria-hidden="true">↗</span></a><small>22 May · 18:02:09 &amp; 18:06:54</small></figcaption></figure>
 </section>
 <section class="page spread mosaic" id="6" aria-label="6 of 11. Ten Saturdays in a row" data-name="Ten Saturdays in a row">
 
