@@ -57,6 +57,7 @@ img{display:block;width:100%;height:auto}
 .frames{display:grid;align-items:start;gap:9px var(--gap);position:relative}
 .set+.set,.frames+.frames{margin-top:clamp(21px,3.05vw,31px)}
 .frames.part{margin-top:var(--gap)}
+.classic .book .set+.set{margin-top:clamp(26px,3.65vw,38px)}
 .frames.n1{width:calc((100% - var(--gap) * 2) / 3);margin-inline:auto}
 .frames.n2{width:calc((200% - var(--gap)) / 3);margin-inline:auto}
 .frames.n1:first-child:last-child{width:min(62%,430px)}
