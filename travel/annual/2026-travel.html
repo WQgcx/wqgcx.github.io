@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#10323c">
 <title>2026 · A year in photographs — Travel and Transport</title>
-<meta name="description" content="A travel year in 40 photographs, from the banks of the Vltava in Prague to the ridges of Mount Danxia. 38 trips across 12 countries in 2026.">
+<meta name="description" content="A travel year in 41 photographs, from the banks of the Vltava in Prague to the ridges of Mount Danxia. 38 trips across 12 countries in 2026.">
 <meta property="og:image" content="https://wqgcx.github.io/travel/annual/2026-travel/inlet.avif?v=5">
 <style>
 *{box-sizing:border-box}
@@ -113,9 +113,52 @@ header p{margin-top:clamp(9px,1.75vh,24px)}
 .frames,.tiles{display:grid;gap:var(--gap);grid-template-columns:repeat(3,minmax(0,1fr))}
 .pair .frames{grid-template-columns:1fr 1fr}
 .frames .pic{height:min(45vh,32vw)}
-.doors{background:#262a25}
-.doors .pic{height:min(45vh,34vw)}
-.doors .pic img{object-position:center}
+.doors{
+ background:#262a25;display:grid;place-content:center;
+ grid-template-columns:min(38vw,74vh,875px) min(48vw,93vh,1100px);
+ gap:min(4.2vw,7vh);padding-inline:0
+}
+.doors .sequence{display:flex;flex-direction:column;gap:min(2vw,3.1vh)}
+.doors h2{font-size:clamp(24px,min(4vw,7.8vh),88px)}
+.doors p{font-size:clamp(14px,min(1.27vw,2.4vh),23px);line-height:1.48;text-wrap:balance}
+.doors .frames{flex:1;gap:clamp(8px,1vw,22px)}
+.doors .frames figure{display:flex;flex-direction:column}
+.doors .frames .pic{flex:1;height:auto;min-height:min(11vw,22vh)}
+.doors figcaption{display:grid;gap:.2em;font-size:clamp(14px,min(1.32vw,2.5vh),25px)}
+.doors .reflection{align-self:center;aspect-ratio:3977/2982;width:100%}
+.doors .reflection img{object-fit:contain}
+@media(max-width:1060px),(max-height:600px){
+ .doors figcaption .journal span{display:none}
+ .doors figcaption{font-size:clamp(12px,1.56vw,16px);padding-top:.7vh}
+ .doors figcaption small{font-size:11px}
+}
+@media(orientation:portrait){
+ .doors{grid-template-columns:min(90vw,51vh);gap:2.1vh}
+ .doors .sequence{display:contents}
+ .doors h2{font-size:min(7.75vw,4.15vh)}
+ .doors p{font-size:clamp(14px,min(3.68vw,1.79vh),21px);line-height:1.42;text-wrap:pretty}
+ .doors .frames .pic{height:min(15vh,35vw);flex:none}
+ .doors figcaption{font-size:clamp(13px,min(3.62vw,1.96vh),21px);padding-top:.6vh;gap:.12em}
+ .doors figcaption .journal span{display:none}
+}
+@media(orientation:portrait) and (max-height:675px){
+ .doors{grid-template-columns:min(90vw,48vh);gap:1.55vh}
+ .doors p{font-size:13px;line-height:1.38}
+ .doors .frames .pic{height:13vh}
+ .doors figcaption{font-size:12px}
+}
+@media(orientation:landscape) and (max-height:550px){
+ .doors{grid-template-columns:min(44vw,100vh) min(42vw,91vh);gap:3vw}
+ .doors .sequence{gap:2vh}
+ .doors h2{font-size:min(4vw,6.35vh)}
+ .doors p{font-size:13px;line-height:1.32}
+ .doors .frames .pic{min-height:18vh}
+ .doors figcaption{font-size:12px}
+}
+@media(orientation:landscape) and (max-width:685px){
+ .doors{grid-template-columns:46vw 42vw;gap:3vw}
+ .doors .frames{gap:6px}
+}
 .autumn{--paper:#f6f2e8;--ink:#47322b}
 .autumn .eyebrow{color:#944d2d}
 .autumn .pic{height:min(47vh,32vw)}
@@ -219,8 +262,8 @@ html:not(.reader) .bottom{display:none}
   .swans .pic{height:23.5vh}
   .pair .frames{grid-template-columns:1fr;width:min(100%,65vh);margin-inline:auto;gap:2vh}
   .pair .pic{height:23.5vh}
-  .doors .pic,.autumn .pic{height:42vh}
-  .doors figcaption,.autumn figcaption{display:grid;gap:4px}
+  .autumn .pic{height:42vh}
+  .autumn figcaption{display:grid;gap:4px}
 }
 @media (max-width:700px) and (orientation:portrait){
   :root{--top:calc(54px + env(safe-area-inset-top));--foot:calc(60px + env(safe-area-inset-bottom));--body:clamp(14px,3.68vw,18px);--serif:clamp(30px,min(8.6vw,5.2vh),48px);--space:2.5vh;--gap:3vw}
@@ -253,12 +296,12 @@ html:not(.reader) .bottom{display:none}
   .pair .pic,.swans .pic{height:23.2vh}
   .swans figure{width:100%}
   figcaption small{font-size:11px}
-  .doors .frames,.autumn .frames{grid-template-columns:1fr;gap:1.5vh}
-  :is(.doors,.autumn) figure{display:grid;grid-template-columns:54% 1fr;align-items:center;gap:5vw}
-  :is(.doors,.autumn) .pic{height:16.5vh}
-  :is(.doors,.autumn) figcaption{padding:0;font-size:clamp(15px,4.22vw,25px)}
-  :is(.doors,.autumn) figcaption .journal span{display:none}
-  :is(.doors,.autumn) figcaption small{font-size:12px}
+  .autumn .frames{grid-template-columns:1fr;gap:1.5vh}
+  .autumn figure{display:grid;grid-template-columns:54% 1fr;align-items:center;gap:5vw}
+  .autumn .pic{height:16.5vh}
+  .autumn figcaption{padding:0;font-size:clamp(15px,4.22vw,25px)}
+  .autumn figcaption .journal span{display:none}
+  .autumn figcaption small{font-size:12px}
   .lake figcaption .journal span{display:none}
   .lake figcaption{font-size:clamp(15px,3.7vw,21px);gap:4px}
   .mosaic .tiles{gap:1.2vh 3.2vw}
@@ -285,7 +328,7 @@ html:not(.reader) .bottom{display:none}
   .months .pic{height:8vh}
   .months header{margin-bottom:1.6vh}
   .pair .pic,.swans .pic{height:21.5vh}
-  :is(.doors,.autumn) .pic{height:15.5vh}
+  .autumn .pic{height:15.5vh}
   .ocean>.pic img{object-position:55% 40%}
 }
 @media (max-height:720px) and (orientation:landscape){
@@ -408,11 +451,14 @@ html:not(.reader) .bottom{display:none}
 <p>In Prague, the Vltava was almost the same shade of grey as the sky. A day and four minutes later, I was looking down on Vernazza’s sunlit harbour.</p></header>
 <div class="frames"><figure><a class="pic prague" href="2026-travel/prague.avif" aria-label="Enlarge photograph of Prague, Czechia" data-place="Prague, Czechia" data-date="25 Jan" data-trip="../20260121KREU/"><img src="2026-travel/s/prague.avif" srcset="2026-travel/s/prague.avif 920w, 2026-travel/prague.avif 2050w" sizes="(max-width: 700px) 100vw, 50vw" loading="lazy" decoding="async" alt="A curved embankment leads towards the stone arches of Charles Bridge on the Vltava"></a><figcaption><a class="journal" href="../20260121KREU/">Prague, Czechia<span aria-hidden="true">↗</span></a><small>25 Jan · 14:55:44</small></figcaption></figure><figure><a class="pic vernazza" href="2026-travel/vernazza.avif" aria-label="Enlarge photograph of Vernazza, Italy" data-place="Vernazza, Italy" data-date="26 Jan" data-trip="../20260121KREU/"><img src="2026-travel/s/vernazza.avif" srcset="2026-travel/s/vernazza.avif 920w, 2026-travel/vernazza.avif 2050w" sizes="(max-width: 700px) 100vw, 50vw" loading="lazy" decoding="async" alt="The tower and sunlit rooftops of Vernazza above the blue Ligurian Sea"></a><figcaption><a class="journal" href="../20260121KREU/">Vernazza, Italy<span aria-hidden="true">↗</span></a><small>26 Jan · 15:00:05</small></figcaption></figure></div>
 </section>
-<section class="page spread doors dark" id="4" aria-label="4 of 11. Doorways within doorways" data-name="Doorways within doorways">
+<section class="page doors dark" id="4" aria-label="4 of 11. Doorways within doorways" data-name="Doorways within doorways">
 
+<div class="sequence">
 <header><div class="eyebrow">Angkor, Cambodia &nbsp; / &nbsp; 3–5 April</div><h2>Doorways within doorways</h2>
-<p>Three temples in three days. Each time I found myself standing in the middle of a passage, lining up one doorway with the next.</p></header>
-<div class="frames"><figure><a class="pic samre" href="2026-travel/samre.avif" aria-label="Enlarge photograph of Banteay Samré, Cambodia" data-place="Banteay Samré, Cambodia" data-date="3 Apr" data-trip="../20260401KH/"><img src="2026-travel/s/samre.avif" srcset="2026-travel/s/samre.avif 920w, 2026-travel/samre.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="Stone doorways frame a patch of daylight in the distance"></a><figcaption><a class="journal" href="../20260401KH/">Banteay Samré<span aria-hidden="true">↗</span></a><small>3 Apr</small></figcaption></figure><figure><a class="pic preah" href="2026-travel/preah.avif" aria-label="Enlarge photograph of Preah Khan, Cambodia" data-place="Preah Khan, Cambodia" data-date="4 Apr" data-trip="../20260401KH/"><img src="2026-travel/s/preah.avif" srcset="2026-travel/s/preah.avif 920w, 2026-travel/preah.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="Carved lintels recede along a sunlit passage"></a><figcaption><a class="journal" href="../20260401KH/">Preah Khan<span aria-hidden="true">↗</span></a><small>4 Apr</small></figcaption></figure><figure><a class="pic angkor" href="2026-travel/angkor.avif" aria-label="Enlarge photograph of Angkor Wat, Cambodia" data-place="Angkor Wat, Cambodia" data-date="5 Apr" data-trip="../20260401KH/"><img src="2026-travel/s/angkor.avif" srcset="2026-travel/s/angkor.avif 920w, 2026-travel/angkor.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="A wooden walkway leads through a succession of stone doors"></a><figcaption><a class="journal" href="../20260401KH/">Angkor Wat<span aria-hidden="true">↗</span></a><small>5 Apr</small></figcaption></figure></div>
+<p>I stopped at the pool to photograph Angkor Wat and its reflection. Exactly 39&nbsp;minutes later, I was lining up doorways for the third day in a row.</p></header>
+<div class="frames"><figure><a class="pic samre" href="2026-travel/samre.avif" aria-label="Enlarge photograph of Banteay Samré, Cambodia" data-place="Banteay Samré, Cambodia" data-date="3 Apr · 08:36:08" data-trip="../20260401KH/"><img src="2026-travel/s/samre.avif" srcset="2026-travel/s/samre.avif 920w, 2026-travel/samre.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="Stone doorways frame a patch of daylight in the distance"></a><figcaption><a class="journal" href="../20260401KH/">Banteay Samré<span aria-hidden="true">↗</span></a><small>3 Apr</small></figcaption></figure><figure><a class="pic preah" href="2026-travel/preah.avif" aria-label="Enlarge photograph of Preah Khan, Cambodia" data-place="Preah Khan, Cambodia" data-date="4 Apr · 11:16:03" data-trip="../20260401KH/"><img src="2026-travel/s/preah.avif" srcset="2026-travel/s/preah.avif 920w, 2026-travel/preah.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="Carved lintels recede along a sunlit passage"></a><figcaption><a class="journal" href="../20260401KH/">Preah Khan<span aria-hidden="true">↗</span></a><small>4 Apr</small></figcaption></figure><figure><a class="pic angkor" href="2026-travel/angkor.avif" aria-label="Enlarge photograph of Angkor Wat, Cambodia" data-place="Angkor Wat, Cambodia" data-date="5 Apr · 11:06:39" data-trip="../20260401KH/"><img src="2026-travel/s/angkor.avif" srcset="2026-travel/s/angkor.avif 920w, 2026-travel/angkor.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="A wooden walkway leads through a succession of stone doors"></a><figcaption><a class="journal" href="../20260401KH/">Angkor Wat<span aria-hidden="true">↗</span></a><small>5 Apr</small></figcaption></figure></div>
+</div>
+<a class="pic reflection" href="2026-travel/reflection.avif" aria-label="Enlarge photograph of Angkor Wat, Cambodia" data-place="Angkor Wat, Cambodia" data-date="5 Apr · 10:27:39" data-trip="../20260401KH/"><img src="2026-travel/s/reflection.avif" srcset="2026-travel/s/reflection.avif 1280w, 2026-travel/reflection.avif 3977w" sizes="(orientation: portrait) min(90vw, 51vh), min(48vw, 93vh, 1100px)" loading="lazy" decoding="async" alt="The towers of Angkor Wat and the sugar palms reflected in the pool"></a>
 </section>
 <section class="page swans" id="5" aria-label="5 of 11. The other swans" data-name="The other swans">
 
