@@ -33,12 +33,27 @@ header,footer,.row,.footl,.footr,nav,.endtools,.mapopts{display:flex;align-items
 header,footer{position:fixed;left:var(--side);right:var(--side);height:var(--edge);z-index:5}
 header{top:0;border-bottom:1px solid var(--hair)}
 footer{bottom:0;border-top:1px solid var(--hair)}
-.home{font-size:clamp(17px,1.38vw,26px);font-weight:800;letter-spacing:.1em;gap:.5em}
-.home span{opacity:.5;font-weight:400}
-.home b{font:700 .76em var(--number);letter-spacing:.14em;padding-top:.12em}
-.home svg{width:2.28em}
-nav{gap:clamp(16px,2.1vw,48px)}
-nav button{font-size:clamp(14px,1vw,19px);font-weight:bold;gap:.5em;min-height:40px}
+header nav{width:100%;display:grid;grid-template-columns:1fr auto 1fr}
+header a,#contents{min-height:44px;display:inline-flex;align-items:center;gap:12px;color:inherit;text-decoration:none;font:600 clamp(11px,.88vw,15px)/1.5 Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase}
+header a{justify-self:start}
+header a svg{width:21px;height:21px}
+#contents{grid-column:3;justify-self:end}
+#contents svg{width:18px;height:18px}
+header a:hover,.outlinks a:hover{opacity:.79}
+header a:focus-visible,.outlinks a:focus-visible{outline:3px solid #ee8b22;outline-offset:3px}
+.home{min-height:44px;gap:.45em;font-size:clamp(14px,1.05vw,19px);font-weight:800;letter-spacing:.1em}
+.home svg{width:2.1em}
+body[data-page="1"] .home{display:none}
+body[data-page="1"] header{color:white;text-shadow:0 1px 5px #001c4d99}
+body[data-page="1"] #contents{text-shadow:inherit}
+@media(orientation:landscape){
+ .coverbg:after{content:"";position:absolute;inset:0 0 auto;height:calc(var(--edge)*1.5);background:linear-gradient(#021c46a6,#021c4680 35%,transparent)}
+}
+@media(max-width:700px){
+ header a,#contents{font-size:10px;gap:7px}
+ .home span{display:none}
+ .home{min-width:44px}
+}
 .footl{gap:1.2vw}
 #counter{font:600 16px var(--mono);letter-spacing:.04em}
 #counter span{opacity:.65;font-size:.81em}
@@ -74,8 +89,6 @@ section:before{position:absolute;content:"";inset:0;pointer-events:none;z-index:
 .cover{background:#02367d;overflow:hidden}
 .coverbg{position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#001832c7,transparent 17%),linear-gradient(90deg,#001c4d42,transparent 60%),var(--cover) 50% 50%/100% 100% no-repeat}
 body[data-page="1"] header,body[data-page="1"] footer{border:0}
-body[data-page="1"] nav{background:#052e62e8;border:1px solid #fff4;padding:0 21px;border-radius:40px;gap:18px}
-body[data-page="1"] nav button{min-height:43px}
 .covercopy{position:absolute;top:17%;left:8vw;text-shadow:0 2px 14px #04214918}
 .coverdates{display:flex;align-items:center;gap:1em;font-size:clamp(13px,1.05vw,24px);letter-spacing:.16em}
 .coverdates em{height:1px;width:4.7em;background:currentColor;opacity:.8}
@@ -172,7 +185,6 @@ h1{font:900 min(15vw,24vh)/.95 Arial,sans-serif;letter-spacing:-.078em;margin:.0
 .endtools .pill{gap:.65em}
 #pass{justify-self:center;transform:rotate(3deg);box-shadow:0 22px 54px #0004}
 #souvenir{width:min(34vw,52vh);display:block;border-radius:8px}
-#method{font-weight:400}
 
 .atlas{background:#071e36}
 .atlas .page{padding-left:0;padding-right:0}
@@ -252,10 +264,6 @@ summary::-webkit-details-marker{display:none}
  body.dark header,body.dark footer{background:#0b2848}
  body[data-page="4"] header,body[data-page="4"] footer{background:#071e36}
  body[data-page="1"] header,body[data-page="1"] footer{background:transparent}
- body[data-page="1"] nav{gap:15px;padding:0 12px}
- body[data-page="1"] nav button{min-height:34px}
- .home{font-size:16px;gap:.35em}
- nav button{font-size:13px;gap:.36em}
  .footr{gap:8px}
  .round{width:38px}
  #steps{gap:3px}
@@ -338,8 +346,6 @@ summary::-webkit-details-marker{display:none}
  .coverbg{background-size:cover,cover,133% 58%;background-position:0 0,0 0,83% bottom}
 }
 @media(max-width:480px){
- .home b,.home span{display:none}
- .home{font-size:17px}
  .legend{font-size:12px}
  .page h2{font-size:clamp(26px,6.95vw,34px)}
  .tabs{padding:3px}
@@ -414,8 +420,6 @@ summary::-webkit-details-marker{display:none}
 }
 @media(max-width:360px){.totals{gap:5vw}.ranktabs{gap:.93em}#picks button{padding:7px}.mini s{margin:0 .25em}}
 
-.toTravel{display:inline-flex;align-items:center;color:inherit;text-decoration:none;gap:.45em;font-size:clamp(14px,1vw,19px);font-weight:bold;min-height:40px}
-.toTravel:hover{opacity:.83}
 #portFilter{width:100%;text-overflow:ellipsis}
 .codes span{text-align:right;font-size:clamp(16px,1.35vw,25px);line-height:1.55}
 .rankline{align-items:center;gap:.45em}
@@ -458,7 +462,6 @@ summary::-webkit-details-marker{display:none}
 .photoViewer .dlghead{padding-bottom:.8em;margin-bottom:.8em}
 .fullPhoto{width:100%;height:min(70dvh,840px);background-size:contain}
 @media(max-width:800px),(max-aspect-ratio:5/6),(max-height:600px){
- .toTravel{font-size:13px;gap:.36em;min-height:34px}
  .rankline{grid-template-columns:1.6em minmax(7em,47%) 1fr 1.5em auto}
  .rankline b{font-size:.98em}
  .mapopts{display:block}
@@ -582,7 +585,7 @@ summary::-webkit-details-marker{display:none}
 
 /* English typography */
 .covertitle{font-weight:700;letter-spacing:-.03em;line-height:1.28}
-.home,.kicker{letter-spacing:.09em}
+.kicker{letter-spacing:.09em}
 #pagetitle{letter-spacing:.035em}
 h2,.page h2,.wk .wkIntro h2{line-height:1.1;letter-spacing:-.037em}
 p,.lead,.mapcontent p,.letter p,.tbody p,.wk .lead,.wk #wkStory p{line-height:1.55}
@@ -758,8 +761,6 @@ p,.lead,.mapcontent p,.letter p,.tbody p,.wk .lead,.wk #wkStory p{line-height:1.
 }
 @media(max-width:360px){
  :root{--edge:50px}
- .home{font-size:15px}
- body[data-page="1"] nav{gap:10px;padding-inline:10px}
  .kicker{font-size:11px;letter-spacing:.06em}
  #picks button{padding:.5em .5em;font-size:11.5px}
  .ranktabs{gap:.85em}
@@ -1012,12 +1013,73 @@ p,.lead,.mapcontent p,.letter p,.tbody p,.wk .lead,.wk #wkStory p{line-height:1.
  .cards .page{padding-block:1.5vh}
 }
 
+#method{font-weight:400;color:var(--sub)}
+.end .split>div:first-child{container-type:inline-size}
+.endtools button{white-space:nowrap;min-height:44px}
+.outlinks{display:flex;flex-wrap:wrap;gap:0 2.4em;font:600 clamp(11px,.86vw,17px)/1.5 Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.outlinks a{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-decoration:none;gap:.5em;border-bottom:1px solid #fff9}
+.outlinks span{font-size:1.2em;line-height:1}
+@container (max-width:485px){
+ #method{min-width:44px;font-size:16px}
+ #method span{display:none}
+ .outlinks{gap:0 1.4em;font-size:10px;letter-spacing:.04em}
+}
+@container (max-width:340px){
+ .end .endtools{gap:12px}
+ .end .endtools .pill{padding:.75em 1em}
+ .outlinks{column-gap:12px}
+}
+@media (max-width:660px) and (max-height:960px){
+ .end .page h2{font-size:clamp(23px,6.95vw,32px)}
+ .end .split{gap:14px}
+ .end #souvenir{width:min(56vw,30vh)}
+}
+@media (max-width:660px) and (max-height:800px){
+ .end .split{gap:10px}
+ .end #souvenir{width:min(54vw,27vh)}
+}
+@media (min-width:481px) and (max-width:660px) and (max-height:800px){
+ .end .lead{line-height:1.4;margin-top:8px}
+ .end .page h2{font-size:27px}
+ .end .page.split{padding-block:10px}
+}
+@media (max-width:360px) and (max-height:666px){
+ .end #souvenir{width:min(45vw,21vh)}
+ .end .page.split{padding-block:6px;gap:7px}
+ .end .endtools{margin:8px 0 0}
+}
+@media (orientation:landscape) and (min-width:560px) and (max-height:600px){
+ .end .page.split{width:100%;grid-template-columns:1.75fr 1fr;gap:3vw;padding-block:10px}
+ .end .page h2{font-size:clamp(22px,6vh,31px)}
+ .end .lead{font-size:14px;line-height:1.4;margin-top:8px}
+ .end .endtools{margin:12px 0 0;gap:14px}
+ .end .endtools .pill{padding:.7em 1.15em}
+ .end #souvenir{width:min(27vw,50vh)}
+}
+@media (orientation:landscape) and (max-height:450px){
+ .end .kicker{display:none}
+ .end .page h2{font-size:23px}
+ .end .lead{font-size:13.5px;line-height:1.4;margin-top:7px}
+ .end .endtools{margin:8px 0 0}
+ .end .page.split{padding-block:6px}
+}
+@media (orientation:landscape) and (min-width:560px) and (max-height:350px){
+ .end .page.split{grid-template-columns:2.55fr 1fr;padding-block:4px}
+ .end .page h2{font-size:20px}
+ .end .lead{font-size:13px;line-height:1.3;margin-top:4px}
+ .end #souvenir{width:min(23vw,45vh)}
+ .end .endtools{margin-top:5px}
+ .end .outlinks a{min-height:34px}
+}
 </style>
 </head>
 <body data-page="1" class="dark">
 <header>
-<button class="home" data-go="1" aria-label="Back to cover"><svg viewBox="0 0 62 32" width="49" fill="currentColor" aria-hidden="true"><path d="M1 4h41l-6 6H8zM10 13h23l-6 6H17zM19 22h7l-4 4zM25 29 50 4h10L35 29zm14 0L60 8v10L49 29z"/></svg>VIA<span> / </span><b>TRAVEL LOG</b></button>
-<nav><a class="toTravel" href="/travel/"><i data-icon="back"></i>Travel</a><button id="contents"><i data-icon="grid"></i>Contents</button></nav>
+ <nav aria-label="Air and rail">
+  <a href="../#annuals"><i data-icon="back"></i>Annuals</a>
+  <button class="home" data-go="1" aria-label="Back to cover" title="Back to cover"><svg viewBox="0 0 62 32" width="49" fill="currentColor" aria-hidden="true"><path d="M1 4h41l-6 6H8zM10 13h23l-6 6H17zM19 22h7l-4 4zM25 29 50 4h10L35 29zm14 0L60 8v10L49 29z"/></svg><span>VIA</span></button>
+  <button id="contents" aria-haspopup="dialog" aria-controls="modal"><i data-icon="grid"></i>Contents</button>
+ </nav>
 </header>
 <main id="deck">
 <section class="cover active" aria-label="Cover">
@@ -1223,8 +1285,15 @@ p,.lead,.mapcontent p,.letter p,.tbody p,.wk .lead,.wk #wkStory p{line-height:1.
    <h2>Out of Beijing by air.<br>Back to Beijing by rail.</h2>
    <p class="lead">I started the year flying from Beijing to Dali, then took the train to Baoshan. My last flight took me from Guangzhou to Shijiazhuang.</p>
    <p class="lead">Each of my three arrivals in Shijiazhuang ended the same way, in a hard seat on a Z-series train back to Beijing.</p>
-   <div class="endtools"><button id="save" class="pill primary"><i data-icon="save"></i>Save ticket</button><button class="link" data-go="1">Replay<i data-icon="again"></i></button></div>
-   <button id="method" class="tip link">Methods and sources<i data-icon="info"></i></button>
+   <div class="endtools">
+    <button id="save" class="pill primary"><i data-icon="save"></i>Save ticket</button>
+    <button class="link" data-go="1">Replay<i data-icon="again"></i></button>
+    <button id="method" class="tip link" aria-label="Methods and sources" title="Methods and sources"><span>Methods and sources</span><i data-icon="info"></i></button>
+   </div>
+   <div class="outlinks">
+    <a href="../#year-2026">All 38 trips <span aria-hidden="true">↗</span></a>
+    <a href="2026-travel.html">Travel Year in Review <span aria-hidden="true">↗</span></a>
+   </div>
   </div>
   <div id="pass"><canvas id="souvenir" width="1080" height="1440" aria-label="2026 souvenir ticket with distance, flights, train rides and travel days"></canvas></div>
  </div>
@@ -1268,7 +1337,7 @@ document.addEventListener('keydown',e=>{
  else if(k=='ArrowLeft'||k=='PageUp')goto(page-1);
  else if(k=='Home')goto(1);else if(k=='End')goto(10);else return;e.preventDefault()
 });
-$('#deck').addEventListener('touchstart',e=>{slideStart=e.touches.length===1&&!e.target.closest('button,input,select,#map,#picks')?e.touches[0]:null},{passive:true});
+$('#deck').addEventListener('touchstart',e=>{slideStart=e.touches.length===1&&!e.target.closest('a,button,input,select,#map,#picks')?e.touches[0]:null},{passive:true});
 $('#deck').addEventListener('touchend',e=>{if(!slideStart)return;const x=e.changedTouches[0].clientX-slideStart.clientX,y=e.changedTouches[0].clientY-slideStart.clientY;slideStart=null;if(Math.abs(x)>55&&Math.abs(x)>Math.abs(y)*1.6)goto(page-Math.sign(x))},{passive:true});
 function show(kind,title,html){
  modal.className=kind;$('#modtitle').textContent=title;$('#modbody').innerHTML=html;$('#modbody').scrollTop=0;
@@ -1276,7 +1345,7 @@ function show(kind,title,html){
 }
 $('#close').onclick=()=>modal.close();
 modal.onclick=e=>{if(e.target===modal){const r=modal.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)modal.close()}};
-$('#contents').onclick=()=>show('toc','Travel log 2026',titles.map((t,i)=>navbtn(i,`<b>${pad(i+1)}</b>${t}${icon('arrow')}`)).join('')+'<button data-about>Methods and sources '+icon('info')+'</button>');
+$('#contents').onclick=()=>show('toc','Air & Rail 2026',titles.map((t,i)=>navbtn(i,`<b>${pad(i+1)}</b>${t}${icon('arrow')}`)).join('')+'<button data-about>Methods and sources '+icon('info')+'</button>');
 const pct=(x,y)=>(100*x/y).toFixed(4)+'%';
 const duplex=(a,b)=>`<i class="barAir" style="width:${a}"></i><i class="barRail" style="width:${b}"></i>`;
 $('#years').innerHTML=hist.map(([y,t,a])=>`<div class="yr"><label>${y}</label><div class="track">${duplex(pct(a,180291),pct(t-a,180291))}</div><b>${fmt(t)}</b></div>`).join('');
