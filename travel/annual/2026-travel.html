@@ -772,6 +772,21 @@ html:not(.reader) .plates-of-food{display:grid;gap:2em}
   .end .outlinks{font-size:10px;gap:1em}
 }
 
+/* Keep the three 2026 photos and their captions on a common baseline. */
+@media (aspect-ratio > 9/10) and (min-width:701px), (orientation:landscape){
+ .residence:not(.with-past) .history-book{grid-template-columns:39% 57%;column-gap:4%;grid-template-rows:1fr auto;align-items:end}
+ .residence:not(.with-past) .in-may{align-self:end}
+ .residence:not(.with-past) figure figcaption{display:grid;justify-content:start;gap:clamp(2px,.55cqh,6px);font:400 clamp(14px,min(1.58vw,3.05cqh),29px)/1.14 var(--book)}
+ .residence:not(.with-past) figure small{display:block;font:400 clamp(11px,min(1vw,2.1cqh),17px)/1.35 Arial,sans-serif}
+}
+@media (orientation:landscape) and (max-height:610px){
+ .residence:not(.with-past) figure figcaption{font-size:clamp(13px,3.8cqh,17px)}
+}
+@media (orientation:landscape) and (max-height:385px){
+ .residence:not(.with-past) .history-book{grid-template-columns:40% 56%;row-gap:1cqh}
+ .residence:not(.with-past) h2{margin-bottom:0}
+ .residence:not(.with-past) .add-years{min-height:23px;margin-top:1cqh}
+}
 /* The house came last — two earlier visits, in camera order. */
 .residence:not(.with-past) .past-copy,.with-past .just-2026,#earlier-visits[hidden]{display:none!important}
 .add-years{display:flex;align-items:center;gap:8px;min-height:40px;margin-top:1.35cqh;padding-right:6px;border-top:1px solid #cabab0;font:600 clamp(11px,.88vw,15px)/1.3 Arial,sans-serif;letter-spacing:.085em;text-transform:uppercase;color:#8f432b}
@@ -1070,7 +1085,7 @@ html:not(.reader) .add-years{display:none}
 </main>
 <nav class="bottom" aria-label="Turn pages">
 <span class="folio"><b></b> <span>/</span> 14</span>
-<div class="steps" data-previews="preview/2026-travel.webp?v=2"></div>
+<div class="steps" data-previews="preview/2026-travel.webp?v=3"></div>
 <div class="controls">
 <button class="up" aria-label="Previous page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></button>
 <button class="down" aria-label="Next page"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="forward" d="M12 3v18m-7-7 7 7 7-7"/><path class="restart" d="M4 9a8.5 8.5 0 1 1 .7 7.3M4 3.5V9h5.5"/></svg></button>
