@@ -613,6 +613,12 @@ for(const box of all('.sequence')){
   btns.forEach((b,j)=>{b.setAttribute('aria-pressed',String(j===at));pics[j].hidden=j!==at});
  }
  btns.forEach((b,j)=>b.onclick=()=>select(j));
+ if(box.id && box.dataset.linkPhoto){
+  const linked=pics.findIndex(pic=>pic.dataset.n===box.dataset.linkPhoto);
+  const reveal=()=>{if(linked>=0 && location.hash==='#'+box.id)select(linked)};
+  reveal();
+  window.addEventListener('hashchange',reveal);
+ }
  swipe($('.sequencepics',box),inc=>select(at+inc));
  box.addEventListener('keydown',e=>{
   if(!['ArrowLeft','ArrowRight'].includes(e.key))return;
