@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#10323c">
 <title>2026 · A year in photographs — Travel and Transport</title>
-<meta name="description" content="A travel year in 45 photographs, from the banks of the Vltava in Prague to the ridges of Mount Danxia. 38 trips across 12 countries in 2026.">
+<meta name="description" content="A travel year in 54 photographs, from the banks of the Vltava in Prague to the ridges of Mount Danxia. 38 trips across 12 countries in 2026.">
 <meta property="og:image" content="https://wqgcx.github.io/travel/annual/2026-travel/inlet.avif?v=5">
 <style>
 *{box-sizing:border-box}
@@ -162,48 +162,6 @@ header p{margin-top:clamp(9px,1.75vh,24px)}
 .autumn{--paper:#f6f2e8;--ink:#47322b}
 .autumn .eyebrow{color:#944d2d}
 .autumn .pic{height:min(47vh,32vw)}
-.swans{
- display:grid;place-content:center;align-items:center;background:#f5efe3;color:#4a3927;
- grid-template-columns:min(30vw,59vh,685px) min(55vw,87vh,1230px);
- gap:min(3.2vh,36px) min(5vw,9vh);padding-inline:0
-}
-.swans .eyebrow{color:#90522c}
-.swans header{grid-row:span 2}
-.swans h2{font-size:clamp(37px,min(5.5vw,9.5vh),108px)}
-.swans h2 em{white-space:nowrap}
-.swans p{max-width:32ch;margin-top:clamp(12px,2.4vh,30px)}
-.swans figure{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(6px,.8vw,16px)}
-.swans .pic{aspect-ratio:4/3}
-.swans .pic img{object-fit:contain;transform:none}
-.swans figcaption{grid-column:1/-1;padding-top:clamp(5px,1vh,13px);font-size:clamp(16px,min(1.58vw,2.7vh),28px)}
-.swans .journal{font-family:"Times New Roman",serif;letter-spacing:0;font-size:1.07em}
-.swans figcaption small{font-size:clamp(11px,min(1vw,1.72vh),16px);font-variant-numeric:tabular-nums;color:#6b5945}
-@media(orientation:portrait){
- .swans{grid-template-columns:min(90vw,69vh);gap:2.55vh}
- .swans header{grid-row:auto}
- .swans h2{font-size:min(10vw,6.5vh)}
- .swans p{max-width:none;line-height:1.42;text-wrap:pretty;margin-top:1.1vh}
-}
-@media(orientation:portrait) and (max-height:740px){
- .swans{grid-template-columns:min(90vw,59vh);gap:1.8vh}
- .swans p{font-size:13px;line-height:1.35}
- .swans figcaption{font-size:15px}
-}
-@media(orientation:portrait) and (min-width:701px){
- .swans{grid-template-columns:min(90vw,60vh);gap:1.9vh}
- .swans h2{font-size:5.7vh}
- .swans p{font-size:clamp(15px,1.9vh,22px)}
-}
-@media(max-width:365px),(orientation:landscape) and (max-height:430px){
- .swans figcaption{font-size:14px;letter-spacing:-.02em;gap:4px}
- .swans figcaption small{font-size:10px;letter-spacing:0}
- .swans figcaption .journal span{display:none}
-}
-@media(orientation:landscape) and (max-height:600px){
- .swans{grid-template-columns:min(37vw,82vh) min(50vw,78vh);gap:2.4vh 4vw}
- .swans h2{font-size:min(5.3vw,9vh)}
- .swans p{font-size:13px;line-height:1.38;margin-top:1.5vh}
-}
 .tiles{grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(12px,2.2vh,28px) clamp(10px,1.36vw,30px)}
 .tiles .pic{height:min(19.2vh,11.8vw)}
 .tiles figcaption{justify-content:flex-start;align-items:baseline;font-size:clamp(16px,1.45vw,26px);gap:clamp(6px,.72vw,12px);padding-top:clamp(5px,.9vh,12px)}
@@ -549,16 +507,172 @@ html:not(.reader) .gates footer{display:none}
 .gate-wipe:has(input:focus-visible){outline:2px solid #ffca7c;outline-offset:5px}
 @media(max-width:380px){.gate-choices{font-size:12px;gap:10px}}
 @media(max-height:500px){.gate-modal{gap:0;padding-block:0}}
+/* The table, the waterline and the family home */
+.info a[hidden]{display:none}
+:is(.supper,.waterline,.residence){display:grid;place-items:safe center;grid-template-columns:100%}
+.reader :is(.supper,.waterline,.residence){container-type:size}
+:is(.supper,.waterline,.residence) .pic{aspect-ratio:4/3;width:100%}
+:is(.supper,.waterline,.residence) .pic img{transform:none;object-fit:contain}
+:is(.supper,.waterline,.residence) figcaption{font-size:clamp(17px,min(2vw,3.55cqh),34px);line-height:1.13}
+:is(.supper,.waterline,.residence) .eyebrow{margin-bottom:1.4cqh}
+:is(.supper,.waterline,.residence) p{font-size:clamp(15px,min(1.38vw,2.7cqh),24px);line-height:1.46}
+:is(.supper,.waterline,.residence) h2{font-size:clamp(36px,min(4.5vw,8.5cqh),92px)}
+.supper{background:#fbf4e8;color:#482718;--rust:#974321}
+.supper .eyebrow,.supper small{color:var(--rust)}
+.table-book{display:grid;width:min(100%,165cqh,1790px);grid-template-columns:39% 56%;grid-template-rows:auto 1fr;gap:3.1cqh 5%;align-items:center}
+.supper h2{font-size:min(4.45vw,8cqh,90px)}
+.order{display:grid;align-self:stretch;border-bottom:1px solid #562d142e}
+.order button{display:flex;align-items:center;gap:1.2vw;border-top:1px solid #562d142e;text-align:left;color:#583d2b;padding:1.05cqh 1.1vw 1.05cqh 0;position:relative}
+.order button img{width:min(5.2vw,9.3cqh,108px);aspect-ratio:4/3;object-fit:cover}
+.order button span{font:400 clamp(18px,min(2vw,3.9cqh),40px)/1.1 var(--book);letter-spacing:-.03em}
+.order small{margin-left:auto;font-size:clamp(12px,min(1.1vw,2.2cqh),18px);font-variant-numeric:tabular-nums}
+.order button:hover{background:#bb804f13}
+.order [aria-pressed=true]{color:var(--rust);background:#ad522316}
+.order [aria-pressed=true]:before{position:absolute;content:"";inset:0 auto 0 -4px;width:4px;background:var(--rust)}
+.order [aria-pressed=true] span{font-style:italic}
+.plates-of-food{grid-area:1/2/3/3;width:100%}
+.reader .dish:not(.served){display:none}
+.dish p{margin-top:1.3cqh;color:#674d3d;min-height:4.4em}
+.dish figcaption{padding-top:1.9cqh;color:#552411}
+.waterline{background:#102f35;color:#f9f5e8}
+.water-book{display:grid;width:min(100%,178cqh,1970px);grid-template-columns:50% 46%;grid-template-rows:auto auto;gap:4.5cqh 4%;align-items:center}
+.water-book>figure{grid-area:1/1/3/2}
+.waterline header{align-self:end}
+.waterline p{margin-top:2.4cqh;max-width:38ch;color:#e5efeb}
+.waterline h2{max-width:10ch;font-size:min(5.2vw,9.8cqh,105px)}
+.waterline .eyebrow{color:#f3cf96}
+.shoreline,.in-may{display:grid;align-self:start;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(7px,1vw,22px)}
+.shoreline figcaption,.in-may figcaption{display:grid;gap:5px;font-size:clamp(15px,min(1.5vw,3cqh),27px)}
+.shoreline small,.in-may small{font-size:clamp(11px,min(1vw,2.1cqh),17px)}
+.residence{background:#f5f2e9;color:#372e27}
+.residence .eyebrow,.residence small{color:#8f432b}
+.history-book{width:min(100%,173cqh,1930px);display:grid;grid-template-columns:40% 54%;grid-template-rows:auto auto;align-items:center;gap:3.2cqh 6%}
+.history-book header{align-self:end}
+.residence header{font-size:0}
+.history-book>figure{grid-area:1/2/3/3}
+.in-may{grid-template-columns:repeat(2,minmax(0,1fr))}
+.residence p{margin-top:1.65cqh;max-width:46ch}
+.residence h2 em{color:#9e3f2a}
+.residence h2{font-size:min(4.7vw,8.3cqh,94px)}
+@media(max-aspect-ratio:6/5){
+ .table-book{width:100%;grid-template-columns:37% 59%;column-gap:4%}
+ .supper h2{font-size:min(6.4vw,7.4cqh);max-width:7ch}
+ .water-book,.history-book{width:100%}
+ .waterline h2,.residence h2{font-size:5.7vw}
+ .order button span{font-size:clamp(16px,2.8vw,32px)}
+ .order button img{width:6.5vw}
+ .shoreline figcaption,.in-may figcaption{font-size:clamp(14px,1.98vw,23px)}
+}
+@media(max-aspect-ratio:9/10),(orientation:portrait) and (max-width:700px){
+ .table-book,.water-book,.history-book{width:min(100%,63cqh);display:flex;flex-direction:column;align-items:stretch;gap:1.85cqh}
+ .table-book{width:min(100%,57cqh)}
+ .plates-of-food{order:1}
+ .order{order:2;grid-template-columns:repeat(3,minmax(0,1fr));gap:1cqh 2.4vw;border:0}
+ .order button{flex-direction:column;gap:.7cqh;border:0;padding:0 0 .65cqh;border-bottom:2px solid transparent}
+ .order [aria-pressed=true]{border-bottom-color:var(--rust)}
+ .order [aria-pressed=true]:before,.order small{display:none}
+ .order button span{font:400 clamp(14px,min(4.15vw,2.6cqh),25px)/1.04 "Times New Roman",serif}
+ .order button img{width:100%;height:min(12vw,8.5cqh);object-position:center}
+ :is(.supper,.waterline,.residence) .eyebrow{margin-bottom:.8cqh}
+ :is(.supper,.waterline,.residence) h2{max-width:none;font-size:clamp(28px,min(8.7vw,5.75cqh),70px)}
+ :is(.supper,.waterline,.residence) p{font-size:clamp(14px,min(3.64vw,2.44cqh),22px);margin-top:1.05cqh;line-height:1.39;max-width:none}
+ :is(.supper,.waterline,.residence) figcaption{padding-top:1cqh}
+ .supper .dish p{min-height:4.18em}
+ .water-book>figure{order:1}
+ .shoreline,.in-may{order:2;width:100%;gap:2.2vw}
+ .shoreline figcaption,.in-may figcaption{gap:.42cqh;font-size:clamp(14px,min(3.94vw,2.7cqh),23px);font-family:"Times New Roman",serif}
+ .shoreline .journal span{display:none}
+ .residence h2 br{display:none}
+ .history-book{width:min(100%,53cqh)}
+ .history-book>figure{order:2}
+ .history-book header,.waterline header{align-self:stretch}
+ .residence p{display:inline}
+ .residence p+p{margin-left:.27em}
+ .residence h2{margin-bottom:1.15cqh}
+ .in-may{order:1}
+ .in-may figcaption{display:flex;gap:4px}
+ .in-may .journal span{margin-left:3px}
+}
+@media(orientation:portrait) and (max-height:740px){
+ .table-book,.history-book,.water-book{gap:1.4cqh}
+ .supper .order button img{height:7.7cqh}
+ .history-book{width:min(100%,50cqh)}
+ .table-book{width:min(100%,54cqh)}
+ .in-may .journal span{display:none}
+ :is(.supper,.waterline,.residence) p{font-size:13px;line-height:1.32}
+ :is(.supper,.waterline,.residence) figcaption small{font-size:10px}
+ .history-book>figure figcaption{font-size:16px}
+ .supper .dish p{min-height:3.97em}
+}
+@media(orientation:landscape) and (max-height:610px){
+ .table-book{width:min(100%,148cqh);gap:2cqh 6%}
+ .order button{padding-block:.6cqh}
+ .order button span{font-size:clamp(15px,4.7cqh,22px)}
+ .order button img{width:min(4.25vw,10cqh)}
+ .order small{font-size:11px}
+ :is(.supper,.waterline,.residence) p{font-size:clamp(12px,3.2cqh,15px);line-height:1.28;margin-top:1.3cqh}
+ :is(.supper,.waterline,.residence) .eyebrow{font-size:9px;letter-spacing:.07em;margin-bottom:1.3cqh}
+ :is(.supper,.waterline,.residence) figcaption{padding-top:1.5cqh}
+ :is(.supper,.waterline,.residence) figcaption small{font-size:11px}
+ .history-book,.water-book{width:min(100%,185cqh);row-gap:2.5cqh}
+ .residence h2 br,.shoreline .journal span,.in-may .journal span{display:none}
+ .residence h2{font-size:7.6cqh}
+ .waterline h2{font-size:8cqh}
+ .waterline p{max-width:none}
+ .in-may figcaption,.shoreline figcaption{font:400 clamp(13px,3.8cqh,17px)/1.15 "Times New Roman",serif;gap:2px}
+ .supper .dish p{min-height:3.85em}
+}
+@media(max-height:385px) and (orientation:landscape){
+ .table-book{width:min(100%,168cqh)}
+ .plates-of-food .pic{width:min(100%,70cqh);margin:auto}
+ .supper .dish p{min-height:0}
+ .order button{padding-block:.4cqh}
+ .supper .eyebrow{display:none}
+ .history-book,.water-book{width:min(100%,198cqh)}
+ .residence p{display:inline}
+ .residence h2{margin-bottom:1cqh}
+ .waterline h2{max-width:none}
+}
+@media(orientation:portrait) and (max-height:620px){
+ .residence h2,.supper h2,.waterline h2{font-size:26px}
+ .supper .order button img{height:6.5cqh}
+ .residence .in-may figcaption{font-size:13px}
+ .residence p,.waterline p,.supper .dish p{font-size:12px;line-height:1.26}
+ .residence h2 br{display:none}
+ .history-book{width:min(100%,47cqh)}
+ .in-may small{display:none}
+}
+@media(orientation:portrait) and (max-height:535px){
+ .table-book,.water-book,.history-book{width:min(100%,73cqh);gap:1.4cqh}
+ .table-book header,.water-book header{line-height:1.1}
+ :is(.residence,.supper,.waterline) .eyebrow{display:none}
+ .supper .dish .pic,.water-book>figure .pic,.history-book>figure .pic{width:45cqh;margin:auto}
+ .supper .order button img{height:6cqh}
+ .in-may{gap:4vw}
+ .in-may .pic{width:27cqh}
+ .in-may figcaption{display:block}
+ .residence .in-may figure{justify-items:center;display:grid}
+ .water-book>figure figcaption,.history-book>figure figcaption{justify-content:center}
+}
+@media(orientation:landscape) and (max-height:385px){
+ .residence .eyebrow{display:none}
+ .residence p{font-size:11.5px;line-height:1.22}
+ .residence p+p{margin-left:.27em}
+ .history-book{grid-template-columns:45% 51%;column-gap:4%;row-gap:2cqh}
+ .in-may small{display:none}
+}
+html:not(.reader) .order{display:none}
+html:not(.reader) .plates-of-food{display:grid;gap:2em}
 </style>
 <script>document.documentElement.classList.add('reader')</script>
 </head>
 <body class="night">
 <nav class="top" aria-label="Travel">
 <a href="../#annuals"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3m7-7-7 7 7 7"/></svg> Annuals</a>
-<a class="index" href="#11"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>Photo index</a>
+<a class="index" href="#13"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>Photo index</a>
 </nav>
 <main>
-<section class="page hero dark" id="1" aria-label="1 of 12. A year in photographs" data-name="A year in photographs">
+<section class="page hero dark" id="1" aria-label="1 of 14. A year in photographs" data-name="A year in photographs">
 
 <a class="pic inlet" href="2026-travel/inlet.avif?v=5" aria-label="Enlarge photograph of Hill Inlet, Australia" data-place="Hill Inlet, Australia" data-date="6 Sep" data-trip="../20260901AU/"><img src="2026-travel/s/inlet.avif?v=5" srcset="2026-travel/s/inlet.avif?v=5 1280w, 2026-travel/inlet.avif?v=5 3200w" sizes="(max-aspect-ratio: 4/3) 133.4vh, 100vw" fetchpriority="high" alt="The winding upper channel of Hill Inlet opening into white sandbars and turquoise shallows"></a>
 <div class="opening"><div class="eyebrow">Travel year in review</div>
@@ -566,7 +680,7 @@ html:not(.reader) .gates footer{display:none}
 <a class="begin" href="#2">Begin <span aria-hidden="true">↓</span></a></div>
 <div class="credit"><a class="journal" href="../20260901AU/">Hill Inlet, Australia<span aria-hidden="true">↗</span></a><small>6 September</small></div>
 </section>
-<section class="page numbers" id="2" aria-label="2 of 12. The year in days" data-name="The year in days">
+<section class="page numbers" id="2" aria-label="2 of 14. The year in days" data-name="The year in days">
 
 <div class="summary">
 <div class="eyebrow">January — December</div>
@@ -590,13 +704,13 @@ html:not(.reader) .gates footer{display:none}
 </div>
 <figure class="aside"><a class="pic bends" href="2026-travel/bends.avif" aria-label="Enlarge photograph of Morigele River, China" data-place="Morigele River, China" data-date="17 Jun" data-trip="../20260616CN/"><img src="2026-travel/s/bends.avif" srcset="2026-travel/s/bends.avif 1280w, 2026-travel/bends.avif 2440w" sizes="(max-width: 700px) 100vw, 48vw" loading="lazy" decoding="async" alt="The river looping through the green grasslands of Hulunbuir"></a><figcaption><a class="journal" href="../20260616CN/">Morigele River, China<span aria-hidden="true">↗</span></a><small>17 Jun</small></figcaption></figure>
 </section>
-<section class="page spread pair" id="3" aria-label="3 of 12. Almost exactly a day apart" data-name="Almost exactly a day apart">
+<section class="page spread pair" id="3" aria-label="3 of 14. Almost exactly a day apart" data-name="Almost exactly a day apart">
 
 <header><div class="eyebrow">25 &amp; 26 January</div><h2>Almost exactly a day apart</h2>
 <p>In Prague, the Vltava was almost the same shade of grey as the sky. A day and four minutes later, I was looking down on Vernazza’s sunlit harbour.</p></header>
 <div class="frames"><figure><a class="pic prague" href="2026-travel/prague.avif" aria-label="Enlarge photograph of Prague, Czechia" data-place="Prague, Czechia" data-date="25 Jan" data-trip="../20260121KREU/"><img src="2026-travel/s/prague.avif" srcset="2026-travel/s/prague.avif 920w, 2026-travel/prague.avif 2050w" sizes="(max-width: 700px) 100vw, 50vw" loading="lazy" decoding="async" alt="A curved embankment leads towards the stone arches of Charles Bridge on the Vltava"></a><figcaption><a class="journal" href="../20260121KREU/">Prague, Czechia<span aria-hidden="true">↗</span></a><small>25 Jan · 14:55:44</small></figcaption></figure><figure><a class="pic vernazza" href="2026-travel/vernazza.avif" aria-label="Enlarge photograph of Vernazza, Italy" data-place="Vernazza, Italy" data-date="26 Jan" data-trip="../20260121KREU/"><img src="2026-travel/s/vernazza.avif" srcset="2026-travel/s/vernazza.avif 920w, 2026-travel/vernazza.avif 2050w" sizes="(max-width: 700px) 100vw, 50vw" loading="lazy" decoding="async" alt="The tower and sunlit rooftops of Vernazza above the blue Ligurian Sea"></a><figcaption><a class="journal" href="../20260121KREU/">Vernazza, Italy<span aria-hidden="true">↗</span></a><small>26 Jan · 15:00:05</small></figcaption></figure></div>
 </section>
-<section class="page doors dark" id="4" aria-label="4 of 12. Doorways within doorways" data-name="Doorways within doorways">
+<section class="page doors dark" id="4" aria-label="4 of 14. Doorways within doorways" data-name="Doorways within doorways">
 
 <div class="sequence">
 <header><div class="eyebrow">Angkor, Cambodia &nbsp; / &nbsp; 3–5 April</div><h2>Doorways within doorways</h2>
@@ -605,7 +719,7 @@ html:not(.reader) .gates footer{display:none}
 </div>
 <a class="pic reflection" href="2026-travel/reflection.avif" aria-label="Enlarge photograph of Angkor Wat, Cambodia at 10:27:39" data-place="Angkor Wat, Cambodia" data-date="5 Apr · 10:27:39" data-trip="../20260401KH/#angkor-wat"><img src="2026-travel/s/reflection.avif" srcset="2026-travel/s/reflection.avif 1280w, 2026-travel/reflection.avif 3977w" sizes="(orientation: portrait) min(90vw, 51vh), min(48vw, 93vh, 1100px)" loading="lazy" decoding="async" alt="The towers of Angkor Wat and the sugar palms reflected in the pool"></a>
 </section>
-<section class="page gates" id="5" aria-label="5 of 12. Down the middle" data-name="Down the middle">
+<section class="page gates" id="5" aria-label="5 of 14. Down the middle" data-name="Down the middle">
 <div class="gate-book">
 <header>
 <div><div class="eyebrow"><span class="duo">Two imperial cities · Two days apart</span><span class="trio">Three cities · Three palace gates</span></div>
@@ -633,15 +747,26 @@ html:not(.reader) .gates footer{display:none}
 </footer>
 </div>
 </section>
-<section class="page swans" id="6" aria-label="6 of 12. Wings and pedals" data-name="Wings and pedals">
-
-<header><div class="eyebrow">19 weeks apart</div><h2>Wings <em>and pedals</em></h2>
-<p>In the Ili Valley, I caught a swan flying just above its reflection. A second later, a trail of spray cut across the water.</p>
-<p>In Huế, I could take my time. The swan boats were moored on the Perfume River.</p></header>
-<figure><a class="pic swan" href="2026-travel/swan.avif?v=2" aria-label="Enlarge photograph of Ili Valley, China at 15:25:04" data-place="Ili Valley, China" data-date="9 Jan · 15:25:04" data-trip="../20260104CN/#day-17"><img src="2026-travel/s/swan.avif" srcset="2026-travel/s/swan.avif 920w, 2026-travel/swan.avif?v=2 3068w" sizes="(orientation: portrait) 45vw, 29vw" loading="lazy" decoding="async" alt="A white swan flying low over its reflection"></a><a class="pic spray" href="2026-travel/spray.avif" aria-label="Enlarge photograph of Ili Valley, China at 15:25:05" data-place="Ili Valley, China" data-date="9 Jan · 15:25:05" data-trip="../20260104CN/#day-17"><img src="2026-travel/s/spray.avif" srcset="2026-travel/s/spray.avif 920w, 2026-travel/spray.avif 3835w" sizes="(orientation: portrait) 45vw, 29vw" loading="lazy" decoding="async" alt="A swan raises its wings in a trail of spray"></a><figcaption><a class="journal" href="../20260104CN/#day-17">Ili Valley, China<span aria-hidden="true">↗</span></a><small>9 Jan · 15:25:04 &amp; 15:25:05</small></figcaption></figure>
-<figure><a class="pic moored" href="2026-travel/moored.avif" aria-label="Enlarge photograph of Huế, Vietnam at 18:02:09" data-place="Huế, Vietnam" data-date="22 May · 18:02:09" data-trip="../20260522VN/#perfume-river"><img src="2026-travel/s/moored.avif" srcset="2026-travel/s/moored.avif 920w, 2026-travel/moored.avif 5000w" sizes="(orientation: portrait) 45vw, 29vw" loading="lazy" decoding="async" alt="A row of swan pedal boats moored on the Perfume River at sunset"></a><a class="pic hue" href="2026-travel/hue.avif?v=2" aria-label="Enlarge photograph of Huế, Vietnam at 18:06:54" data-place="Huế, Vietnam" data-date="22 May · 18:06:54" data-trip="../20260522VN/#perfume-river"><img src="2026-travel/s/hue.avif" srcset="2026-travel/s/hue.avif 920w, 2026-travel/hue.avif?v=2 4032w" sizes="(orientation: portrait) 45vw, 29vw" loading="lazy" decoding="async" alt="Swan boats silhouetted against the setting sun on the Perfume River"></a><figcaption><a class="journal" href="../20260522VN/#perfume-river">Huế, Vietnam<span aria-hidden="true">↗</span></a><small>22 May · 18:02:09 &amp; 18:06:54</small></figcaption></figure>
-</section>
-<section class="page spread mosaic" id="7" aria-label="7 of 12. Ten Saturdays in a row" data-name="Ten Saturdays in a row">
+<section class="page supper" id="6" aria-label="6 of 14. A year in noodles" data-name="A year in noodles">
+<div class="table-book">
+<header><div class="eyebrow">Six cities · Six dishes</div><h2>A year in <em>noodles</em></h2></header>
+<div class="order" role="group" aria-label="Choose a city">
+<button type="button" aria-pressed="false" aria-controls="plate-0"><img src="2026-travel/s/rome-pasta.avif" alt="" loading="lazy"><span>Rome</span><small>28 Jan</small></button>
+<button type="button" aria-pressed="false" aria-controls="plate-1"><img src="2026-travel/s/guangzhou-noodles.avif" alt="" loading="lazy"><span>Guangzhou</span><small>9 May</small></button>
+<button type="button" aria-pressed="true" aria-controls="plate-2"><img src="2026-travel/s/beijing-noodles.avif" alt="" loading="lazy"><span>Beijing</span><small>21 May</small></button>
+<button type="button" aria-pressed="false" aria-controls="plate-3"><img src="2026-travel/s/danang-noodles.avif" alt="" loading="lazy"><span>Da Nang</span><small>23 May</small></button>
+<button type="button" aria-pressed="false" aria-controls="plate-4"><img src="2026-travel/s/yanji-noodles.avif" alt="" loading="lazy"><span>Yanji</span><small>29 Sep</small></button>
+<button type="button" aria-pressed="false" aria-controls="plate-5"><img src="2026-travel/s/kunming-noodles.avif" alt="" loading="lazy"><span>Kunming</span><small>14 Nov</small></button>
+</div>
+<div class="plates-of-food" aria-live="polite">
+<figure id="plate-0" class="dish"><a class="pic rome-pasta" href="2026-travel/rome-pasta.avif" aria-label="Enlarge photograph of Rome, Italy" data-place="Rome, Italy" data-date="28 Jan" data-trip="../20260121KREU/#part-6"><img src="2026-travel/s/rome-pasta.avif" srcset="2026-travel/s/rome-pasta.avif 1120w, 2026-travel/rome-pasta.avif 3896w" sizes="(orientation: portrait) 87vw, 52vw" loading="lazy" decoding="async" alt="Pasta served in a small metal pan with two handles"></a><figcaption><a class="journal" href="../20260121KREU/#part-6">Rome, Italy<span aria-hidden="true">↗</span></a><small>28 Jan</small></figcaption><p>The next picture after this pan of pasta is the Colosseum, lit up for the evening. About 46 minutes separate the two.</p></figure>
+<figure id="plate-1" class="dish"><a class="pic guangzhou-noodles" href="2026-travel/guangzhou-noodles.avif" aria-label="Enlarge photograph of Guangzhou, China" data-place="Guangzhou, China" data-date="9 May" data-trip="../20260507CN/#guangzhou-lunch"><img src="2026-travel/s/guangzhou-noodles.avif" srcset="2026-travel/s/guangzhou-noodles.avif 1120w, 2026-travel/guangzhou-noodles.avif 4032w" sizes="(orientation: portrait) 87vw, 52vw" loading="lazy" decoding="async" alt="Wide stir-fried rice noodles with bean sprouts"></a><figcaption><a class="journal" href="../20260507CN/#guangzhou-lunch">Guangzhou, China<span aria-hidden="true">↗</span></a><small>9 May</small></figcaption><p>The bean sprouts were almost as long as the ribbons of rice noodles curled around them.</p></figure>
+<figure id="plate-2" class="dish served"><a class="pic beijing-noodles" href="2026-travel/beijing-noodles.avif" aria-label="Enlarge photograph of Beijing, China" data-place="Beijing, China" data-date="21 May"><img src="2026-travel/s/beijing-noodles.avif" srcset="2026-travel/s/beijing-noodles.avif 1120w, 2026-travel/beijing-noodles.avif 5712w" sizes="(orientation: portrait) 87vw, 52vw" loading="lazy" decoding="async" alt="A bowl of broad noodles with sauce and neatly separated toppings on a tray"></a><figcaption><span>Beijing, China</span><small>21 May</small></figcaption><p>Dinner in Beijing on the day between the two gates. The noodles came with a little grid of toppings.</p></figure>
+<figure id="plate-3" class="dish"><a class="pic danang-noodles" href="2026-travel/danang-noodles.avif" aria-label="Enlarge photograph of Da Nang, Vietnam" data-place="Da Nang, Vietnam" data-date="23 May" data-trip="../20260522VN/#part-2"><img src="2026-travel/s/danang-noodles.avif" srcset="2026-travel/s/danang-noodles.avif 1120w, 2026-travel/danang-noodles.avif 4032w" sizes="(orientation: portrait) 87vw, 52vw" loading="lazy" decoding="async" alt="Sliced beef, chopped spring onions and rice noodles in broth"></a><figcaption><a class="journal" href="../20260522VN/#part-2">Da Nang, Vietnam<span aria-hidden="true">↗</span></a><small>23 May</small></figcaption><p>The pink cathedral, a plate of fresh spring rolls, then a bowl of noodles. Three photographs in 22 minutes.</p></figure>
+<figure id="plate-4" class="dish"><a class="pic yanji-noodles" href="2026-travel/yanji-noodles.avif" aria-label="Enlarge photograph of Yanji, China" data-place="Yanji, China" data-date="29 Sep" data-trip="../20260927CN/#day-11"><img src="2026-travel/s/yanji-noodles.avif" srcset="2026-travel/s/yanji-noodles.avif 1120w, 2026-travel/yanji-noodles.avif 5712w" sizes="(orientation: portrait) 87vw, 52vw" loading="lazy" decoding="async" alt="Cold noodles in a metal bowl with strips of cucumber and an egg"></a><figcaption><a class="journal" href="../20260927CN/#day-11">Yanji, China<span aria-hidden="true">↗</span></a><small>29 Sep</small></figcaption><p>At 19:22 I was photographing the shop signs lighting up the street. At 19:29 I was looking down into a bowl of cold noodles.</p></figure>
+<figure id="plate-5" class="dish"><a class="pic kunming-noodles" href="2026-travel/kunming-noodles.avif" aria-label="Enlarge photograph of Kunming, China" data-place="Kunming, China" data-date="14 Nov" data-trip="../20261114CN/#day-1"><img src="2026-travel/s/kunming-noodles.avif" srcset="2026-travel/s/kunming-noodles.avif 1120w, 2026-travel/kunming-noodles.avif 4032w" sizes="(orientation: portrait) 87vw, 52vw" loading="lazy" decoding="async" alt="Crossing-the-bridge rice noodles in a dark bowl with a wooden spoon"></a><figcaption><a class="journal" href="../20261114CN/#day-1">Kunming, China<span aria-hidden="true">↗</span></a><small>14 Nov</small></figcaption><p>At first, the ingredients for my crossing-the-bridge rice noodles filled a whole tray. Thirteen minutes later they all fitted in one bowl.</p></figure>
+</div></div></section>
+<section class="page spread mosaic" id="7" aria-label="7 of 14. Ten Saturdays in a row" data-name="Ten Saturdays in a row">
 
 <header><div class="eyebrow">20 June — 22 August</div><h2>Ten Saturdays in a row</h2>
 <p>It started with a mammoth in Inner Mongolia and ended with stone guardians in Gongyi. For ten weeks, every Saturday left a picture in my travel albums.</p></header>
@@ -657,7 +782,7 @@ html:not(.reader) .gates footer{display:none}
 <figure><a class="pic gongyi" href="2026-travel/gongyi.avif" aria-label="Enlarge photograph of Gongyi, China" data-place="Gongyi, China" data-date="22 Aug" data-trip="../20260821CN/"><img src="2026-travel/s/gongyi.avif"  loading="lazy" decoding="async" alt="Stone figures standing guard at the Northern Song imperial tombs"></a><figcaption><small>22 Aug</small><a class="journal" href="../20260821CN/">Gongyi<span aria-hidden="true">↗</span></a></figcaption></figure>
 </div>
 </section>
-<section class="page ocean dark" id="8" aria-label="8 of 12. A heart in the reef" data-name="A heart in the reef">
+<section class="page ocean dark" id="8" aria-label="8 of 14. A heart in the reef" data-name="A heart in the reef">
 
 <a class="pic reef" href="2026-travel/reef.avif" aria-label="Enlarge photograph of Heart Reef, Australia" data-place="Heart Reef, Australia" data-date="6 Sep" data-trip="../20260901AU/"><img src="2026-travel/s/reef.avif" srcset="2026-travel/s/reef.avif 1280w, 2026-travel/reef.avif 2800w" sizes="(max-width: 700px) 100vw, 110vw" loading="lazy" decoding="async" alt="A heart-shaped patch of coral surrounded by bright blue water"></a>
 <header><div class="eyebrow">Queensland, Australia &nbsp; / &nbsp; 6 September</div>
@@ -665,20 +790,35 @@ html:not(.reader) .gates footer{display:none}
 <p>I took the cover photograph of Hill Inlet at 08:41. Fourteen minutes later, a tiny heart of coral came into view.</p>
 <a class="journal" href="../20260901AU/">The Whitsundays<span aria-hidden="true">↗</span></a></header>
 </section>
-<section class="page spread lake" id="9" aria-label="9 of 12. One lake, three sides" data-name="One lake, three sides">
+<section class="page waterline dark" id="9" aria-label="9 of 14. At the water’s edge" data-name="At the water’s edge">
+<div class="water-book">
+<header><div class="eyebrow">January to October</div><h2>At the water’s <em>edge</em></h2>
+<p>In January, a swan skimmed the water in the Ili Valley. In October, I watched one slip off a wooden platform in Bukhara. Two stayed behind.</p></header>
+<figure><a class="pic swan" href="2026-travel/swan.avif?v=2" aria-label="Enlarge photograph of Ili Valley, China" data-place="Ili Valley, China" data-date="9 Jan" data-trip="../20260104CN/#day-17"><img src="2026-travel/s/swan.avif" srcset="2026-travel/s/swan.avif 920w, 2026-travel/swan.avif?v=2 3068w" sizes="(orientation: portrait) 86vw, 50vw" loading="lazy" decoding="async" alt="A swan flying low above its white reflection"></a><figcaption><a class="journal" href="../20260104CN/#day-17">Ili Valley, China<span aria-hidden="true">↗</span></a><small>9 Jan</small></figcaption></figure>
+<div class="shoreline"><figure><a class="pic suizenji" href="2026-travel/suizenji.avif" aria-label="Enlarge photograph of Kumamoto, Japan" data-place="Kumamoto, Japan" data-date="8 Jun" data-trip="../20260604JP/#day-20"><img src="2026-travel/s/suizenji.avif" srcset="2026-travel/s/suizenji.avif 1120w, 2026-travel/suizenji.avif 4032w" sizes="(orientation: portrait) 30vw, 19vw" loading="lazy" decoding="async" alt="A white bird standing on a single rock at Suizenji Garden"></a><figcaption><a class="journal" href="../20260604JP/#day-20">Kumamoto<span aria-hidden="true">↗</span></a><small>8 Jun</small></figcaption></figure><figure><a class="pic whitehaven" href="2026-travel/whitehaven.avif" aria-label="Enlarge photograph of Whitehaven Beach, Australia" data-place="Whitehaven Beach, Australia" data-date="6 Sep" data-trip="../20260901AU/#part-4"><img src="2026-travel/s/whitehaven.avif" srcset="2026-travel/s/whitehaven.avif 1120w, 2026-travel/whitehaven.avif 4032w" sizes="(orientation: portrait) 30vw, 19vw" loading="lazy" decoding="async" alt="A gull on wet sand just beyond the breaking waves"></a><figcaption><a class="journal" href="../20260901AU/#part-4">Whitehaven<span aria-hidden="true">↗</span></a><small>6 Sep</small></figcaption></figure><figure><a class="pic bukhara" href="2026-travel/bukhara.avif" aria-label="Enlarge photograph of Bukhara, Uzbekistan" data-place="Bukhara, Uzbekistan" data-date="5 Oct" data-trip="../20261003UZ/#part-2"><img src="2026-travel/s/bukhara.avif" srcset="2026-travel/s/bukhara.avif 1120w, 2026-travel/bukhara.avif 4032w" sizes="(orientation: portrait) 30vw, 19vw" loading="lazy" decoding="async" alt="Three swans beside a carved wooden pavilion, one slipping into the water"></a><figcaption><a class="journal" href="../20261003UZ/#part-2">Bukhara<span aria-hidden="true">↗</span></a><small>5 Oct</small></figcaption></figure></div>
+</div></section>
+<section class="page spread lake" id="10" aria-label="10 of 14. One lake, three sides" data-name="One lake, three sides">
 
 <header><div class="eyebrow">Changbai Mountain, China &nbsp; / &nbsp; 29 Sep – 12 Oct</div><h2>One lake, three sides</h2>
 <p>Thirteen days after I stood on the north rim of Heaven Lake, I was looking across it from the south. In between, I went to Uzbekistan and came back to snow on the western rim.</p></header>
 <div class="frames"><figure><a class="pic north" href="2026-travel/north.avif?v=2" aria-label="Enlarge photograph of North rim, Changbai Mountain" data-place="North rim, Changbai Mountain" data-date="29 Sep" data-trip="../20260927CN/"><img src="2026-travel/s/north.avif?v=2" srcset="2026-travel/s/north.avif?v=2 1000w, 2026-travel/north.avif?v=2 3779w" sizes="(max-aspect-ratio: 11/10) 45vw, 24vw" loading="lazy" decoding="async" alt="Sunlight across Heaven Lake and the broad arc of the crater walls seen from the northern rim"></a><figcaption><a class="journal" href="../20260927CN/">North rim<span aria-hidden="true">↗</span></a><small>29 Sep</small></figcaption></figure><figure><a class="pic khiva" href="2026-travel/khiva.avif" aria-label="Enlarge photograph of Khiva, Uzbekistan" data-place="Khiva, Uzbekistan" data-date="6 Oct" data-trip="../20261003UZ/"><img src="2026-travel/s/khiva.avif" srcset="2026-travel/s/khiva.avif 920w, 2026-travel/khiva.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="The Islam Khodja Minaret above a tiled dome at dusk"></a><figcaption><a class="journal" href="../20261003UZ/">Khiva, Uzbekistan<span aria-hidden="true">↗</span></a><small>6 Oct</small></figcaption></figure><figure><a class="pic west" href="2026-travel/west.avif" aria-label="Enlarge photograph of West rim, Changbai Mountain" data-place="West rim, Changbai Mountain" data-date="11 Oct" data-trip="../20261010CN/"><img src="2026-travel/s/west.avif" srcset="2026-travel/s/west.avif 920w, 2026-travel/west.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="Snow in the foreground on the western rim of Heaven Lake"></a><figcaption><a class="journal" href="../20261010CN/">West rim<span aria-hidden="true">↗</span></a><small>11 Oct</small></figcaption></figure><figure><a class="pic south" href="2026-travel/south.avif" aria-label="Enlarge photograph of South rim, Changbai Mountain" data-place="South rim, Changbai Mountain" data-date="12 Oct" data-trip="../20261010CN/"><img src="2026-travel/s/south.avif" srcset="2026-travel/s/south.avif 920w, 2026-travel/south.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="The oval of Heaven Lake from the south with a broad blue sky"></a><figcaption><a class="journal" href="../20261010CN/">South rim<span aria-hidden="true">↗</span></a><small>12 Oct</small></figcaption></figure></div>
 
 </section>
-<section class="page spread autumn" id="10" aria-label="10 of 12. A long autumn" data-name="A long autumn">
+<section class="page spread autumn" id="11" aria-label="11 of 14. A long autumn" data-name="A long autumn">
 
 <header><div class="eyebrow">21 September — 1 December</div><h2>A long autumn</h2>
 <p>At Moon Bay the trees were just beginning to turn. A month later the poplars in Zepu were gold. December began under red maples in southern Japan.</p></header>
 <div class="frames"><figure><a class="pic kanas" href="2026-travel/kanas.avif" aria-label="Enlarge photograph of Kanas, China" data-place="Kanas, China" data-date="21 Sep" data-trip="../20260918CN/"><img src="2026-travel/s/kanas.avif" srcset="2026-travel/s/kanas.avif 920w, 2026-travel/kanas.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="A turquoise bend in the river at Moon Bay among the first yellow trees"></a><figcaption><a class="journal" href="../20260918CN/">Kanas, China<span aria-hidden="true">↗</span></a><small>21 Sep</small></figcaption></figure><figure><a class="pic zepu" href="2026-travel/zepu.avif" aria-label="Enlarge photograph of Zepu, China" data-place="Zepu, China" data-date="19 Oct" data-trip="../20261018CN/"><img src="2026-travel/s/zepu.avif" srcset="2026-travel/s/zepu.avif 920w, 2026-travel/zepu.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="Golden poplars mirrored in a narrow channel of water"></a><figcaption><a class="journal" href="../20261018CN/">Zepu, China<span aria-hidden="true">↗</span></a><small>19 Oct</small></figcaption></figure><figure><a class="pic kirishima" href="2026-travel/kirishima.avif" aria-label="Enlarge photograph of Kirishima, Japan" data-place="Kirishima, Japan" data-date="1 Dec" data-trip="../20261126JP/"><img src="2026-travel/s/kirishima.avif" srcset="2026-travel/s/kirishima.avif 920w, 2026-travel/kirishima.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="A mountain framed by red maple leaves and dark branches"></a><figcaption><a class="journal" href="../20261126JP/">Kirishima, Japan<span aria-hidden="true">↗</span></a><small>1 Dec</small></figcaption></figure></div>
 </section>
-<section class="page spread mosaic months" id="11" aria-label="11 of 12. Twelve months, twelve places" data-name="Twelve months, twelve places">
+<section class="page residence" id="12" aria-label="12 of 14. The house came last" data-name="The house came last">
+<div class="history-book">
+<header><div class="eyebrow">Sun Yat-sen · Southern China</div><h2>The house<br> came <em>last</em></h2>
+<p>In May I went from Sun Yat-sen’s 1917 headquarters in Guangzhou to his memorial hall in Wuzhou, completed in 1930.</p>
+<p>December took me further back, to the house his family built in Cuiheng in 1892.</p></header>
+<div class="in-may"><figure><a class="pic headquarters" href="2026-travel/headquarters.avif" aria-label="Enlarge photograph of Guangzhou, China" data-place="Guangzhou, China" data-date="9 May" data-trip="../20260507CN/#headquarters"><img src="2026-travel/s/headquarters.avif" srcset="2026-travel/s/headquarters.avif 1120w, 2026-travel/headquarters.avif 3759w" sizes="(orientation: portrait) 40vw, 20vw" loading="lazy" decoding="async" alt="Palm trees in front of the arched verandas of Sun Yat-sen’s former headquarters"></a><figcaption><a class="journal" href="../20260507CN/#headquarters">Guangzhou<span aria-hidden="true">↗</span></a><small>9 May</small></figcaption></figure><figure><a class="pic memorial" href="2026-travel/memorial.avif" aria-label="Enlarge photograph of Wuzhou, China" data-place="Wuzhou, China" data-date="10 May" data-trip="../20260507CN/#wuzhou-memorial"><img src="2026-travel/s/memorial.avif" srcset="2026-travel/s/memorial.avif 1120w, 2026-travel/memorial.avif 5573w" sizes="(orientation: portrait) 40vw, 20vw" loading="lazy" decoding="async" alt="Rows of empty seats facing the stage in the Sun Yat-sen Memorial Hall"></a><figcaption><a class="journal" href="../20260507CN/#wuzhou-memorial">Wuzhou<span aria-hidden="true">↗</span></a><small>10 May</small></figcaption></figure></div>
+<figure><a class="pic cuiheng" href="2026-travel/cuiheng.avif" aria-label="Enlarge photograph of Cuiheng, Zhongshan" data-place="Cuiheng, Zhongshan" data-date="23 Dec" data-trip="../20261219CN/#cuiheng"><img src="2026-travel/s/cuiheng.avif" srcset="2026-travel/s/cuiheng.avif 1120w, 2026-travel/cuiheng.avif 3680w" sizes="(orientation: portrait) 82vw, 47vw" loading="lazy" decoding="async" alt="Two storeys of red arches on Sun Yat-sen’s former home in Cuiheng"></a><figcaption><a class="journal" href="../20261219CN/#cuiheng">Cuiheng, Zhongshan<span aria-hidden="true">↗</span></a><small>23 Dec</small></figcaption></figure>
+</div></section>
+<section class="page spread mosaic months" id="13" aria-label="13 of 14. Twelve months, twelve places" data-name="Twelve months, twelve places">
 
 <header><div class="eyebrow">Photo index &nbsp; / &nbsp; 2026</div><h2>Twelve months, twelve places</h2><p>Open a photograph for a closer look, or follow a place name to its travel journal.</p></header>
 <div class="tiles"><figure><a class="pic snow" href="2026-travel/snow.avif" aria-label="Enlarge photograph of Ili Valley, China" data-place="Ili Valley, China" data-date="10 Jan" data-trip="../20260104CN/"><img src="2026-travel/s/snow.avif"  loading="lazy" decoding="async" alt="A pink horizon above blue ridges and snow-covered hills"></a><figcaption><small>Jan</small><a class="journal" href="../20260104CN/">Ili Valley<span aria-hidden="true">↗</span></a></figcaption></figure>
@@ -695,7 +835,7 @@ html:not(.reader) .gates footer{display:none}
 <figure><a class="pic danxia" href="2026-travel/danxia.avif" aria-label="Enlarge photograph of Mount Danxia, China" data-place="Mount Danxia, China" data-date="21 Dec" data-trip="../20261219CN/"><img src="2026-travel/s/danxia.avif"  loading="lazy" decoding="async" alt="A blue river winding between red sandstone cliffs"></a><figcaption><small>Dec</small><a class="journal" href="../20261219CN/">Mount Danxia<span aria-hidden="true">↗</span></a></figcaption></figure>
 </div>
 </section>
-<section class="page end dark" id="12" aria-label="12 of 12. The last trip of the year" data-name="The last trip of the year">
+<section class="page end dark" id="14" aria-label="14 of 14. The last trip of the year" data-name="The last trip of the year">
 
 <a class="pic swirls" href="2026-travel/swirls.avif" aria-label="Enlarge photograph of Mount Danxia, China" data-place="Mount Danxia, China" data-date="21 Dec" data-trip="../20261219CN/"><img src="2026-travel/s/swirls.avif" srcset="2026-travel/s/swirls.avif 1280w, 2026-travel/swirls.avif 2800w" sizes="(max-width: 700px) 100vw, 110vw" loading="lazy" decoding="async" alt="Successive ridges fading into pale blue haze beyond Mount Danxia"></a>
 <header><div class="eyebrow">21 December &nbsp; / &nbsp; Guangdong, China</div>
@@ -705,7 +845,7 @@ html:not(.reader) .gates footer{display:none}
 </section>
 </main>
 <nav class="bottom" aria-label="Turn pages">
-<span class="folio"><b></b> <span>/</span> 12</span>
+<span class="folio"><b></b> <span>/</span> 14</span>
 <div class="steps"></div>
 <div class="controls">
 <button class="up" aria-label="Previous page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></button>
@@ -812,6 +952,12 @@ html:not(.reader) .gates footer{display:none}
   };
   one('.gate-bar button').onclick = () => comparison.close();
   comparison.onclose = () => wipe.querySelectorAll('img').forEach(img => img.remove());
+  const dishes = [...document.querySelectorAll('.dish')];
+  const orders = [...document.querySelectorAll('.order button')];
+  orders.forEach((button, i) => button.onclick = () => {
+    orders.forEach((item, k) => item.setAttribute('aria-pressed',String(i===k)));
+    dishes.forEach((dish, k) => dish.classList.toggle('served',i===k));
+  });
   const last = pages.length - 1;
   let active = -1, photo = 0, group = [], scrollSum = 0, trailing = 0, blockUntil = 0;
   let openFrom, loadId = 0;
@@ -932,7 +1078,9 @@ html:not(.reader) .gates footer{display:none}
     }).catch(() => {});
     label.textContent = link.dataset.place + ' · ' + link.dataset.date;
     toJournal.textContent = 'Open travel journal ↗';
-    toJournal.href = link.dataset.trip;
+    toJournal.hidden = !link.dataset.trip;
+    if (link.dataset.trip) toJournal.href = link.dataset.trip;
+    else toJournal.removeAttribute('href');
     one('.prev').style.visibility = one('.next').style.visibility = group.length < 2 ? 'hidden' : 'visible';
   }
   document.querySelectorAll('.pic').forEach(link => link.onclick = e => {
