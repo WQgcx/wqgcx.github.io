@@ -1,0 +1,71 @@
+[data-previews] {
+  touch-action: pinch-zoom;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+.page-peek {
+  --frame: 272px;
+  --mat: #102b33;
+  --accent: #ffda9d;
+  position: fixed;
+  z-index: 20;
+  pointer-events: none;
+  width: min(calc(var(--frame) + 10px), 100vw - 24px);
+  padding: 5px;
+  border-radius: 10px;
+  background: var(--mat);
+  color: #fff;
+  box-shadow: 0 0 0 1px #ffffff42, 0 5px 25px #00132647, 0 2px 6px #00132635;
+  font: 600 13px/1.3 "Segoe UI", Arial, sans-serif;
+  text-align: left;
+}
+.page-peek[data-theme="steps"] { --mat: #0b2543; --accent: #ffc966 }
+.page-peek::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: var(--tip);
+  transform: translateX(-50%);
+  border: 7px solid transparent;
+  border-top-color: var(--mat);
+}
+.page-peek-frame {
+  overflow: hidden;
+  border-radius: 6px;
+  aspect-ratio: 16 / 9;
+}
+.page-peek-frame img {
+  display: block;
+  width: 200%;
+  max-width: none;
+  height: auto;
+}
+.page-peek-label {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding: 9px 7px 5px;
+  text-wrap: balance;
+}
+.page-peek-label b {
+  font: 600 13px/1 Consolas, monospace;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+@media (min-width: 1750px) and (min-height: 800px) {
+  .page-peek { --frame: 320px; font-size: 15px }
+  .page-peek-label b { font-size: 15px }
+}
+@media (max-width: 580px), (max-height: 520px) {
+  .page-peek { --frame: 224px; font-size: 12px }
+  .page-peek-label { padding: 7px 4px 3px; gap: 7px }
+  .page-peek-label b { font-size: 12px }
+}
+@media (max-height: 300px) {
+  .page-peek { --frame: min(224px, 85vh) }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .page-peek:not([hidden]) { animation: peek-in .12s ease-out }
+  @keyframes peek-in { from { opacity: 0; transform: translateY(3px) } }
+}

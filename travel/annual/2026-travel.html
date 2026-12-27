@@ -41,6 +41,10 @@ body.night nav{color:white;text-shadow:0 1px 5px #0005}
 .controls{display:flex;gap:10px}
 .controls button{width:clamp(42px,3.6vw,58px);aspect-ratio:1;border:1px solid color-mix(in srgb,currentColor 40%,transparent);border-radius:50%;display:grid;place-items:center}
 .controls button:disabled{opacity:.35;cursor:default}
+@media(max-width:319px){
+  .bottom .controls{gap:4px}
+  .bottom .controls button{width:32px}
+}
 .controls .down:not(.reset) .restart,.controls .reset .forward{display:none}
 .page{position:relative;isolation:isolate;min-height:100vh;min-height:100dvh;background:var(--paper);color:var(--ink);padding:var(--top) var(--side) var(--foot)}
 .reader .page{position:absolute;inset:0;min-height:0;overflow:auto;overscroll-behavior:contain;touch-action:pan-y pinch-zoom;scrollbar-width:thin;visibility:hidden;pointer-events:none}
@@ -769,6 +773,8 @@ html:not(.reader) .plates-of-food{display:grid;gap:2em}
 }
 </style>
 <script>document.documentElement.classList.add('reader')</script>
+<link rel="stylesheet" href="preview/pages.css?v=1">
+<script defer src="preview/pages.js?v=1"></script>
 </head>
 <body class="night">
 <nav class="top" aria-label="Travel">
@@ -968,7 +974,7 @@ html:not(.reader) .plates-of-food{display:grid;gap:2em}
 </main>
 <nav class="bottom" aria-label="Turn pages">
 <span class="folio"><b></b> <span>/</span> 14</span>
-<div class="steps"></div>
+<div class="steps" data-previews="preview/2026-travel.webp?v=1"></div>
 <div class="controls">
 <button class="up" aria-label="Previous page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></button>
 <button class="down" aria-label="Next page"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="forward" d="M12 3v18m-7-7 7 7 7-7"/><path class="restart" d="M4 9a8.5 8.5 0 1 1 .7 7.3M4 3.5V9h5.5"/></svg></button>
@@ -1168,7 +1174,7 @@ html:not(.reader) .plates-of-food{display:grid;gap:2em}
   let start;
   document.addEventListener('touchstart', e => {
     start = null;
-    if (countries.open || comparison.open || e.touches.length !== 1 || window.visualViewport?.scale > 1.01) return;
+    if (e.target.closest('.steps') || countries.open || comparison.open || e.touches.length !== 1 || window.visualViewport?.scale > 1.01) return;
     const t = e.touches[0];
     start = {x:t.clientX,y:t.clientY,before:canScroll(-1),after:canScroll(1),modal:viewer.open};
   }, {passive:true});
