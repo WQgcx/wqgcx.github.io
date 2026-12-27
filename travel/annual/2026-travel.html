@@ -574,15 +574,60 @@ html:not(.reader) .gates footer{display:none}
  .dish-name{font-size:clamp(14px,6.35cqi,1em)}
 }
 .waterline{background:#102f35;color:#f9f5e8}
-.water-book{display:grid;width:min(100%,178cqh,1970px);grid-template-columns:50% 46%;grid-template-rows:auto auto;gap:4.5cqh 4%;align-items:center}
-.water-book>figure{grid-area:1/1/3/2}
-.waterline header{align-self:end}
-.waterline p{margin-top:2.4cqh;max-width:38ch;color:#e5efeb}
-.waterline h2{max-width:10ch;font-size:min(5.2vw,9.8cqh,105px)}
 .waterline .eyebrow{color:#f3cf96}
-.shoreline,.in-may{display:grid;align-self:start;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(7px,1vw,22px)}
-.shoreline figcaption,.in-may figcaption{display:grid;gap:5px;font-size:clamp(15px,min(1.5vw,3cqh),27px)}
-.shoreline small,.in-may small{font-size:clamp(11px,min(1vw,2.1cqh),17px)}
+.water-book{width:min(100%,200cqh,2040px);container-type:inline-size}
+.water-book header{display:grid;grid-template-columns:49% 47%;column-gap:4%;align-items:center;margin-bottom:5cqh}
+.waterline .water-book h2{font-size:min(5.35cqw,10cqh,106px)}
+.waterline .water-book p{margin:0;line-height:1.45;max-width:48ch;font-size:clamp(14px,min(1.6cqw,3cqh),25px);color:#e5efeb}
+.shoreline{display:grid;grid-template-columns:1.55fr 1fr 1fr 1.55fr;gap:1.35cqw}
+.waterline .shoreline .pic{aspect-ratio:auto;height:min(52cqh,26cqw);container-type:size}
+.waterline .shoreline img{object-fit:cover}
+.shoreline .swan img{object-position:52% 61%}
+.shoreline .bukhara img{object-position:58% 64%}
+/* Keep each bird in frame, independently of the uncropped viewer. */
+.shoreline .suizenji{--bird-x:50.8%;--bird-y:52%;--zoom:345cqh}
+.shoreline .whitehaven{--bird-x:50.5%;--bird-y:55.5%;--zoom:min(355cqh,370cqw)}
+.waterline .shoreline :is(.suizenji,.whitehaven) img{
+ inset:50% auto auto 50%;height:var(--zoom);width:auto;max-width:none;
+ transform:translate(calc(-1 * var(--bird-x)),calc(-1 * var(--bird-y)))
+}
+.waterline .shoreline figcaption{font-size:clamp(15px,1.66cqw,31px);padding-top:1.6cqh;gap:4px}
+.shoreline small{color:#c6d9d5;font-size:clamp(11px,1.14cqw,18px)}
+@container (max-width:1030px){
+ .waterline .shoreline figcaption{display:grid;justify-content:start;gap:3px;font-size:clamp(15px,2.4cqw,23px)}
+}
+@media(min-aspect-ratio:6/5) and (max-width:800px),(orientation:landscape) and (max-height:450px){
+ .waterline .water-book p{font-size:clamp(12px,1.95cqw,14px);line-height:1.31}
+ .water-book header{margin-bottom:3.2cqh}
+ .shoreline .journal span{display:none}
+}
+@media(max-aspect-ratio:6/5){
+ .water-book{width:min(100%,93cqh,1280px)}
+ .water-book header{display:block;margin-bottom:2.9cqh}
+ .waterline .water-book h2{font-size:clamp(25px,min(9.4cqw,7.25cqh),74px)}
+ .waterline .water-book p{font-size:clamp(13px,min(4cqw,2.6cqh),24px);line-height:1.38;margin-top:1.2cqh;max-width:none}
+ .shoreline{grid-template-columns:repeat(2,minmax(0,1fr));gap:2.35cqh 3.3cqw}
+ .waterline .shoreline .pic{height:min(29cqh,43cqw)}
+ .waterline .shoreline figcaption{display:flex;justify-content:space-between;font-size:clamp(14px,4cqw,25px);padding-top:1cqh}
+}
+@container (max-width:675px){
+ .shoreline .journal span{display:none}
+}
+@media(max-height:610px) and (max-aspect-ratio:6/5){
+ .water-book{width:min(100%,79cqh)}
+ .water-book header{margin-bottom:2cqh}
+ .waterline .water-book p{font-size:12px;line-height:1.28}
+ .waterline .shoreline .pic{height:min(24cqh,42cqw)}
+ .water-book .shoreline figcaption{font-size:14px}
+ .waterline .eyebrow{display:none}
+}
+@media(max-width:363px) and (orientation:portrait){
+ .waterline .shoreline figcaption{font-family:"Times New Roman",serif}
+ .waterline .shoreline small{font-size:10px}
+}
+.in-may{display:grid;align-self:start;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(7px,1vw,22px)}
+.in-may figcaption{display:grid;gap:5px;font-size:clamp(15px,min(1.5vw,3cqh),27px)}
+.in-may small{font-size:clamp(11px,min(1vw,2.1cqh),17px)}
 .residence{background:#f5f2e9;color:#372e27}
 .residence .eyebrow,.residence small{color:#8f432b}
 .history-book{width:min(100%,173cqh,1930px);display:grid;grid-template-columns:40% 54%;grid-template-rows:auto auto;align-items:center;gap:3.2cqh 6%}
@@ -596,14 +641,14 @@ html:not(.reader) .gates footer{display:none}
 @media(max-aspect-ratio:6/5){
  .table-book{width:100%;grid-template-columns:37% 59%;column-gap:4%}
  .supper h2{font-size:min(6.4vw,7.4cqh);max-width:7ch}
- .water-book,.history-book{width:100%}
- .waterline h2,.residence h2{font-size:5.7vw}
+ .history-book{width:100%}
+ .residence h2{font-size:5.7vw}
  .order button span{font-size:clamp(16px,2.8vw,32px)}
  .order button img{width:6.5vw}
- .shoreline figcaption,.in-may figcaption{font-size:clamp(14px,1.98vw,23px)}
+ .in-may figcaption{font-size:clamp(14px,1.98vw,23px)}
 }
 @media(max-aspect-ratio:9/10),(orientation:portrait) and (max-width:700px){
- .table-book,.water-book,.history-book{width:min(100%,63cqh);display:flex;flex-direction:column;align-items:stretch;gap:1.85cqh}
+ .table-book,.history-book{width:min(100%,63cqh);display:flex;flex-direction:column;align-items:stretch;gap:1.85cqh}
  .table-book{width:min(100%,57cqh);gap:1.55cqh}
  .plates-of-food{order:1}
  .order{order:2;grid-template-columns:repeat(3,minmax(0,1fr));gap:1cqh 2.4vw;border:0}
@@ -617,14 +662,12 @@ html:not(.reader) .gates footer{display:none}
  :is(.supper,.waterline,.residence) p{font-size:clamp(14px,min(3.64vw,2.44cqh),22px);margin-top:1.05cqh;line-height:1.39;max-width:none}
  :is(.supper,.waterline,.residence) figcaption{padding-top:1cqh}
  .supper .dish p{min-height:4.18em}
- .water-book>figure{order:1}
- .shoreline,.in-may{order:2;width:100%;gap:2.2vw}
- .shoreline figcaption,.in-may figcaption{gap:.42cqh;font-size:clamp(14px,min(3.94vw,2.7cqh),23px);font-family:"Times New Roman",serif}
- .shoreline .journal span{display:none}
+ .in-may{order:2;width:100%;gap:2.2vw}
+ .in-may figcaption{gap:.42cqh;font-size:clamp(14px,min(3.94vw,2.7cqh),23px);font-family:"Times New Roman",serif}
  .residence h2 br{display:none}
  .history-book{width:min(100%,53cqh)}
  .history-book>figure{order:2}
- .history-book header,.waterline header{align-self:stretch}
+ .history-book header{align-self:stretch}
  .residence p{display:inline}
  .residence p+p{margin-left:.27em}
  .residence h2{margin-bottom:1.15cqh}
@@ -633,7 +676,7 @@ html:not(.reader) .gates footer{display:none}
  .in-may .journal span{margin-left:3px}
 }
 @media(orientation:portrait) and (max-height:740px){
- .table-book,.history-book,.water-book{gap:1.4cqh}
+ .table-book,.history-book{gap:1.4cqh}
  .supper .order button img{height:7.7cqh}
  .history-book{width:min(100%,50cqh)}
  .table-book{width:min(100%,54cqh)}
@@ -653,11 +696,9 @@ html:not(.reader) .gates footer{display:none}
  :is(.supper,.waterline,.residence) .eyebrow{font-size:9px;letter-spacing:.07em;margin-bottom:1.3cqh}
  :is(.supper,.waterline,.residence) figcaption{padding-top:1.5cqh}
  :is(.supper,.waterline,.residence) figcaption small{font-size:11px}
- .history-book,.water-book{width:min(100%,185cqh);row-gap:2.5cqh}
- .residence h2 br,.shoreline .journal span,.in-may .journal span{display:none}
+ .history-book{width:min(100%,185cqh);row-gap:2.5cqh}
+ .residence h2 br,.in-may .journal span{display:none}
  .residence h2{font-size:7.6cqh}
- .waterline h2{font-size:8cqh}
- .waterline p{max-width:none}
  .in-may figcaption,.shoreline figcaption{font:400 clamp(13px,3.8cqh,17px)/1.15 "Times New Roman",serif;gap:2px}
  .supper .dish p{min-height:3.85em}
 }
@@ -667,31 +708,30 @@ html:not(.reader) .gates footer{display:none}
  .supper .dish p{min-height:3.85em}
  .order button{padding-block:.4cqh}
  .supper .eyebrow{display:none}
- .history-book,.water-book{width:min(100%,198cqh)}
+ .history-book{width:min(100%,198cqh)}
  .residence p{display:inline}
  .residence h2{margin-bottom:1cqh}
- .waterline h2{max-width:none}
 }
 @media(orientation:portrait) and (max-height:620px){
- .residence h2,.supper h2,.waterline h2{font-size:26px}
+ .residence h2,.supper h2{font-size:26px}
  .supper .order button img{height:6.5cqh}
  .residence .in-may figcaption{font-size:13px}
- .residence p,.waterline p,.supper .dish p{font-size:12px;line-height:1.26}
+ .residence p,.supper .dish p{font-size:12px;line-height:1.26}
  .residence h2 br{display:none}
  .history-book{width:min(100%,47cqh)}
  .in-may small{display:none}
 }
 @media(orientation:portrait) and (max-height:535px){
- .table-book,.water-book,.history-book{width:min(100%,73cqh);gap:1.4cqh}
+ .table-book,.history-book{width:min(100%,73cqh);gap:1.4cqh}
  .table-book header,.water-book header{line-height:1.1}
- :is(.residence,.supper,.waterline) .eyebrow{display:none}
- .supper .dish .pic,.water-book>figure .pic,.history-book>figure .pic{width:45cqh;margin:auto}
+ :is(.residence,.supper) .eyebrow{display:none}
+ .supper .dish .pic,.history-book>figure .pic{width:45cqh;margin:auto}
  .supper .order button img{height:6cqh}
  .in-may{gap:4vw}
  .in-may .pic{width:27cqh}
  .in-may figcaption{display:block}
  .residence .in-may figure{justify-items:center;display:grid}
- .water-book>figure figcaption,.history-book>figure figcaption{justify-content:center}
+ .history-book>figure figcaption{justify-content:center}
 }
 @media(orientation:landscape) and (max-height:385px){
  .residence .eyebrow{display:none}
@@ -871,10 +911,13 @@ html:not(.reader) .plates-of-food{display:grid;gap:2em}
 </section>
 <section class="page waterline dark" id="9" aria-label="9 of 14. At the water’s edge" data-name="At the water’s edge">
 <div class="water-book">
-<header><div class="eyebrow">January to October</div><h2>At the water’s <em>edge</em></h2>
+<header><div><div class="eyebrow">January to October</div><h2>At the water’s <em>edge</em></h2></div>
 <p>In January, a swan skimmed the water in the Ili Valley. In October, I watched one slip off a wooden platform in Bukhara. Two stayed behind.</p></header>
-<figure><button type="button" class="pic swan" data-full="2026-travel/swan.avif?v=2" aria-haspopup="dialog" aria-label="Enlarge photograph of Ili Valley, China" data-place="Ili Valley, China" data-date="9 Jan" data-trip="../20260104CN/#swans-in-flight"><img src="2026-travel/s/swan.avif" srcset="2026-travel/s/swan.avif 920w, 2026-travel/swan.avif?v=2 3068w" sizes="(orientation: portrait) 86vw, 50vw" loading="lazy" decoding="async" alt="A swan flying low above its white reflection"></button><figcaption><a class="journal" href="../20260104CN/#swans-in-flight">Ili Valley, China<span aria-hidden="true">↗</span></a><small>9 Jan</small></figcaption></figure>
-<div class="shoreline"><figure><button type="button" class="pic suizenji" data-full="2026-travel/suizenji.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Kumamoto, Japan" data-place="Kumamoto, Japan" data-date="8 Jun" data-trip="../20260604JP/#suizenji"><img src="2026-travel/s/suizenji.avif" srcset="2026-travel/s/suizenji.avif 1120w, 2026-travel/suizenji.avif 4032w" sizes="(orientation: portrait) 30vw, 19vw" loading="lazy" decoding="async" alt="A white bird standing on a single rock at Suizenji Garden"></button><figcaption><a class="journal" href="../20260604JP/#suizenji">Kumamoto<span aria-hidden="true">↗</span></a><small>8 Jun</small></figcaption></figure><figure><button type="button" class="pic whitehaven" data-full="2026-travel/whitehaven.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Whitehaven Beach, Australia" data-place="Whitehaven Beach, Australia" data-date="6 Sep" data-trip="../20260901AU/#whitehaven-beach"><img src="2026-travel/s/whitehaven.avif" srcset="2026-travel/s/whitehaven.avif 1120w, 2026-travel/whitehaven.avif 4032w" sizes="(orientation: portrait) 30vw, 19vw" loading="lazy" decoding="async" alt="A gull on wet sand just beyond the breaking waves"></button><figcaption><a class="journal" href="../20260901AU/#whitehaven-beach">Whitehaven<span aria-hidden="true">↗</span></a><small>6 Sep</small></figcaption></figure><figure><button type="button" class="pic bukhara" data-full="2026-travel/bukhara.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Bukhara, Uzbekistan" data-place="Bukhara, Uzbekistan" data-date="5 Oct" data-trip="../20261003UZ/#lyabi-hauz"><img src="2026-travel/s/bukhara.avif" srcset="2026-travel/s/bukhara.avif 1120w, 2026-travel/bukhara.avif 4032w" sizes="(orientation: portrait) 30vw, 19vw" loading="lazy" decoding="async" alt="Three swans beside a carved wooden pavilion, one slipping into the water"></button><figcaption><a class="journal" href="../20261003UZ/#lyabi-hauz">Bukhara<span aria-hidden="true">↗</span></a><small>5 Oct</small></figcaption></figure></div>
+<div class="shoreline">
+<figure><button type="button" class="pic swan" data-full="2026-travel/swan.avif?v=2" aria-haspopup="dialog" aria-label="Enlarge photograph of Ili Valley, China" data-place="Ili Valley, China" data-date="9 Jan" data-trip="../20260104CN/#swans-in-flight"><img src="2026-travel/s/swan.avif" srcset="2026-travel/s/swan.avif 920w, 2026-travel/swan.avif?v=2 3068w" sizes="(max-aspect-ratio: 6/5) 52vw, 29vw" loading="lazy" decoding="async" alt="A swan flying low above its white reflection"></button><figcaption><a class="journal" href="../20260104CN/#swans-in-flight">Ili Valley, China<span aria-hidden="true">↗</span></a><small>9 Jan</small></figcaption></figure>
+<figure><button type="button" class="pic suizenji" data-full="2026-travel/suizenji.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Kumamoto, Japan" data-place="Kumamoto, Japan" data-date="8 Jun" data-trip="../20260604JP/#suizenji"><img src="2026-travel/s/suizenji.avif" srcset="2026-travel/s/suizenji.avif 1120w, 2026-travel/suizenji.avif 4032w" sizes="(max-aspect-ratio: 6/5) 145vw, 116vw" loading="lazy" decoding="async" alt="A white bird standing on a single rock at Suizenji Garden"></button><figcaption><a class="journal" href="../20260604JP/#suizenji">Kumamoto<span aria-hidden="true">↗</span></a><small>8 Jun</small></figcaption></figure>
+<figure><button type="button" class="pic whitehaven" data-full="2026-travel/whitehaven.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Whitehaven Beach, Australia" data-place="Whitehaven Beach, Australia" data-date="6 Sep" data-trip="../20260901AU/#whitehaven-beach"><img src="2026-travel/s/whitehaven.avif" srcset="2026-travel/s/whitehaven.avif 1120w, 2026-travel/whitehaven.avif 4032w" sizes="(max-aspect-ratio: 6/5) 137vw, 95vw" loading="lazy" decoding="async" alt="A gull on wet sand just beyond the breaking waves"></button><figcaption><a class="journal" href="../20260901AU/#whitehaven-beach">Whitehaven<span aria-hidden="true">↗</span></a><small>6 Sep</small></figcaption></figure>
+<figure><button type="button" class="pic bukhara" data-full="2026-travel/bukhara.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Bukhara, Uzbekistan" data-place="Bukhara, Uzbekistan" data-date="5 Oct" data-trip="../20261003UZ/#lyabi-hauz"><img src="2026-travel/s/bukhara.avif" srcset="2026-travel/s/bukhara.avif 1120w, 2026-travel/bukhara.avif 4032w" sizes="(max-aspect-ratio: 6/5) 56vw, 35vw" loading="lazy" decoding="async" alt="Three swans beside a carved wooden pavilion, one slipping into the water"></button><figcaption><a class="journal" href="../20261003UZ/#lyabi-hauz">Bukhara<span aria-hidden="true">↗</span></a><small>5 Oct</small></figcaption></figure></div>
 </div></section>
 <section class="page spread lake" id="10" aria-label="10 of 14. One lake, three sides" data-name="One lake, three sides">
 
