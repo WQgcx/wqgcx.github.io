@@ -181,8 +181,9 @@ header p{margin-top:clamp(9px,1.75vh,24px)}
  .doors .pool small span{display:none}
  .doors figcaption{font-size:11px}
 }
-.autumn{--paper:#f6f2e8;--ink:#47322b}
-.autumn .eyebrow{color:#944d2d}
+.autumn{--paper:#f5ebd2;--ink:#3b321d}
+.autumn .eyebrow,.autumn figcaption small{color:#7d501e}
+.autumn h2 em{color:#a44917}
 .autumn .pic{height:min(47vh,32vw)}
 .tiles{grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(12px,2.2vh,28px) clamp(10px,1.36vw,30px)}
 .tiles .pic{height:min(19.2vh,11.8vw)}
@@ -408,7 +409,7 @@ html:not(.reader) .bottom{display:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
 
 /* Down the middle */
-.gates{--ochre:#91452f;background:#f8f6ef;display:grid;place-items:safe center;grid-template-columns:100%}
+.gates{--ochre:#ffda8b;background:#88291b;color:#fff9eb;display:grid;place-items:safe center;grid-template-columns:100%}
 .reader .gates{container-type:size}
 .gate-book{display:grid;gap:clamp(10px,2.4cqh,32px);width:min(100%,165cqh,1800px)}
 .gates.archive .gate-book{width:min(100%,218cqh,1940px)}
@@ -424,10 +425,10 @@ html:not(.reader) .bottom{display:none}
 .gates .pic img{transform:none;object-fit:contain}
 .gates figcaption{display:block;font:400 clamp(19px,min(2.12vw,3.54vh),40px)/1.12 "Times New Roman",serif;padding-top:clamp(7px,1.14vh,18px)}
 .gates .journal span{font-size:.58em;margin-left:.38em}
-.gate-meta{display:flex;justify-content:space-between;margin-top:.36em;font:400 clamp(12px,min(1.13vw,1.85vh),19px)/1.4 Arial,sans-serif;color:#506461;letter-spacing:0;gap:5px}
+.gate-meta{display:flex;justify-content:space-between;margin-top:.36em;font:400 clamp(12px,min(1.13vw,1.85vh),19px)/1.4 Arial,sans-serif;color:#fae3c4;letter-spacing:0;gap:5px}
 .gates time{font-variant-numeric:tabular-nums;white-space:nowrap}
 #seoul time{color:var(--ochre)}
-.gates footer{border-top:1px solid #bdc9c0;display:flex;align-items:center;justify-content:space-between;padding-top:clamp(2px,.85vh,12px)}
+.gates footer{border-top:1px solid #fbd78766;display:flex;align-items:center;justify-content:space-between;padding-top:clamp(2px,.85vh,12px)}
 .gates footer button{display:inline-flex;align-items:center;gap:9px;min-height:44px;font:600 clamp(11px,.88vw,15px)/1.3 Arial,sans-serif;letter-spacing:.088em;text-transform:uppercase}
 .gates footer button:hover{color:var(--ochre)}
 .gates footer svg{width:19px;height:19px}
@@ -508,21 +509,21 @@ html:not(.reader) .gates footer{display:none}
  .gate-plates{gap:10px}
  .gates .gate-meta{letter-spacing:-.02em}
 }
-.gate-dialog{background:#102527}
+.gate-dialog{background:#241c18;color:#fff9eb}
 .gate-modal{height:100%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:1.5vh;padding:max(1vh,env(safe-area-inset-top)) 4vw max(2vh,env(safe-area-inset-bottom))}
 .gate-bar,.gate-choices{display:flex;justify-content:space-between;align-items:center;gap:14px}
 .gate-bar h2{font:400 clamp(21px,2.2vw,32px) "Times New Roman",serif;letter-spacing:-.015em}
 .gate-modal button{min-width:44px;min-height:44px;display:grid;place-items:center}
 .gate-choices{justify-content:center;flex-wrap:wrap;font-size:clamp(13px,1.3vw,19px);gap:1.4em}
-.gate-choices button{color:#c6d6d3;border-bottom:1px solid transparent}
-.gate-choices button[aria-pressed=true]{color:white;border-color:white}
+.gate-choices button{color:#e1d3be;border-bottom:1px solid transparent}
+.gate-choices button[aria-pressed=true]{color:#ffda8b;border-color:currentColor}
 .gate-stage{min-height:0;display:grid;place-items:center;container-type:size}
 .gate-wipe{width:min(100%,133.33cqh);max-height:100%;position:relative;aspect-ratio:4/3;--cut:50%}
 .gate-wipe img,.gate-wipe input{position:absolute;inset:0;width:100%;height:100%;display:block}
 .gate-wipe img:first-child{clip-path:inset(0 0 0 var(--cut))}
 .gate-wipe img:nth-child(2){clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
 .gate-handle{position:absolute;top:0;bottom:0;left:var(--cut);width:2px;transform:translateX(-1px);background:white;box-shadow:0 0 6px #0005}
-.gate-handle svg{box-sizing:content-box;position:absolute;top:82%;left:50%;transform:translate(-50%,-50%);border-radius:50%;background:#11332ee0;border:1px solid white;padding:10px}
+.gate-handle svg{box-sizing:content-box;position:absolute;top:82%;left:50%;transform:translate(-50%,-50%);border-radius:50%;background:#88291b;color:#ffda8b;border:1px solid currentColor;padding:10px}
 .gate-wipe input{margin:0;opacity:0;cursor:ew-resize;touch-action:none}
 .gate-wipe:has(input:focus-visible){outline:2px solid #ffca7c;outline-offset:5px}
 @media(max-width:380px){.gate-choices{font-size:12px;gap:10px}}
@@ -537,7 +538,7 @@ html:not(.reader) .gates footer{display:none}
 :is(.supper,.waterline,.residence) .eyebrow{margin-bottom:1.4cqh}
 :is(.supper,.waterline,.residence) p{font-size:clamp(15px,min(1.38vw,2.7cqh),24px);line-height:1.46}
 :is(.supper,.waterline,.residence) h2{font-size:clamp(36px,min(4.5vw,8.5cqh),92px)}
-.supper{background:#fbf4e8;color:#482718;--rust:#974321}
+.supper{background:#fcfaf4;color:#372e22;--rust:#97501d}
 .supper .eyebrow,.supper small{color:var(--rust)}
 .table-book{display:grid;width:min(100%,165cqh,1790px);grid-template-columns:39% 56%;grid-template-rows:auto 1fr;gap:3.1cqh 5%;align-items:center}
 .supper h2{font-size:min(4.45vw,8cqh,90px)}
@@ -861,10 +862,7 @@ html:not(.reader) .add-years{display:none}
 .numbers i.away{background:#b46724}
 .pair{--paper:#e5edf1;--ink:#1d3d51}
 .pair .eyebrow,.pair small{color:#405f73}
-.gates{--ochre:#973f2b;background:#f4e3d8;color:#4f2524}
-.gates .gate-meta{color:#70473f}
-.gates footer{border-color:#b388765e}
-.gates h2 em{color:var(--ochre)}
+.gates h2 em,.gates footer svg{color:var(--ochre)}
 @media (aspect-ratio > 11/10) and (min-height:551px){
   .spread.pair{background:linear-gradient(to right,#e5e9e9 50%,#dcebf5 50%)}
   .pair .frames{order:-1}
@@ -883,14 +881,7 @@ html:not(.reader) .add-years{display:none}
 }
 
 /* A dinner menu, then a summer contact sheet */
-.supper{background:#382122;--rust:#ffc782;color:#fff4e6}
-.supper .order,.supper .order button{border-color:#f6d3ac45}
-.supper .order button{color:#fae4cc}
-.supper .order button:hover{background:#fff3dc10}
-.supper .order button[aria-pressed=true]{color:var(--rust);background:#ffd2931c;border-bottom-color:var(--rust)}
-.supper .dish p{color:#f0d7c3}
-.supper .dish figcaption{color:#fff3e1}
-.supper .eyebrow,.supper .dish small,.supper h2 em{color:var(--rust)}
+.supper h2 em{color:var(--rust)}
 .mosaic:not(.months){--paper:#f4f3ea;--ink:#34432b}
 .mosaic:not(.months) .eyebrow,.mosaic:not(.months) figcaption small{color:#596a41}
 @media (min-width:701px) and (max-aspect-ratio:11/10) and (max-height:920px){
@@ -940,8 +931,6 @@ html:not(.reader) .add-years{display:none}
 }
 
 /* The colour of the canopy passes from gold to maple red. */
-.autumn{background:#46212a;color:#fff3e2}
-.autumn .eyebrow,.autumn figcaption small,.autumn em{color:#f7c381}
 @media (aspect-ratio > 11/10) and (min-height:551px){
   .spread.autumn{display:grid;grid-template-columns:min(40vw,73vh) repeat(2,min(21vw,38vh));align-content:center;justify-content:center;gap:min(3.8vh,38px) min(2.15vw,42px)}
   .autumn header{grid-area:1/2/2/4;align-self:end;width:100%;margin:0;text-align:left}
@@ -1051,7 +1040,7 @@ html:not(.reader) .add-years{display:none}
 <figcaption><a class="journal" href="../20260401KH/#angkor-wat-reflection">Angkor Wat and its reflection<span aria-hidden="true">↗</span></a><small><span>5 Apr · </span>10:27</small></figcaption>
 </figure>
 </section>
-<section class="page gates" id="5" aria-label="5 of 14. Down the middle" data-name="Down the middle">
+<section class="page gates dark" id="5" aria-label="5 of 14. Down the middle" data-name="Down the middle">
 <div class="gate-book">
 <header>
 <div><div class="eyebrow"><span class="duo">Two imperial cities · Two days apart</span><span class="trio">Three cities · Three palace gates</span></div>
@@ -1079,7 +1068,7 @@ html:not(.reader) .add-years{display:none}
 </footer>
 </div>
 </section>
-<section class="page supper dark" id="6" aria-label="6 of 14. A year in noodles" data-name="A year in noodles">
+<section class="page supper" id="6" aria-label="6 of 14. A year in noodles" data-name="A year in noodles">
 <div class="table-book">
 <header><div class="eyebrow">Six cities · Six dishes</div><h2>A year in <em>noodles</em></h2></header>
 <div class="order" role="group" aria-label="Choose a city">
@@ -1151,7 +1140,7 @@ html:not(.reader) .add-years{display:none}
 <div class="frames"><figure><button type="button" class="pic north" data-full="2026-travel/north.avif?v=2" aria-haspopup="dialog" aria-label="Enlarge photograph of North rim, Changbai Mountain" data-place="North rim, Changbai Mountain" data-date="29 Sep" data-trip="../20260927CN/#north-slope"><img src="2026-travel/s/north.avif?v=2" srcset="2026-travel/s/north.avif?v=2 1000w, 2026-travel/north.avif?v=2 3779w" sizes="(max-aspect-ratio: 9/10) 60vw, 31vw" loading="lazy" decoding="async" alt="Sunlight across Heaven Lake and the broad arc of the crater walls seen from the northern rim"></button><figcaption><a class="journal" href="../20260927CN/#north-slope">North rim<span aria-hidden="true">↗</span></a><small>29 Sep</small></figcaption></figure><figure><button type="button" class="pic west" data-full="2026-travel/west.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of West rim, Changbai Mountain" data-place="West rim, Changbai Mountain" data-date="11 Oct" data-trip="../20261010CN/#west-slope"><img src="2026-travel/s/west.avif" srcset="2026-travel/s/west.avif 920w, 2026-travel/west.avif 1800w" sizes="(max-aspect-ratio: 9/10) 60vw, 31vw" loading="lazy" decoding="async" alt="Snow in the foreground on the western rim of Heaven Lake"></button><figcaption><a class="journal" href="../20261010CN/#west-slope">West rim<span aria-hidden="true">↗</span></a><small>11 Oct</small></figcaption></figure><figure><button type="button" class="pic south" data-full="2026-travel/south.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of South rim, Changbai Mountain" data-place="South rim, Changbai Mountain" data-date="12 Oct" data-trip="../20261010CN/#south-slope"><img src="2026-travel/s/south.avif" srcset="2026-travel/s/south.avif 920w, 2026-travel/south.avif 1800w" sizes="(max-aspect-ratio: 9/10) 60vw, 31vw" loading="lazy" decoding="async" alt="The oval of Heaven Lake from the south with a broad blue sky"></button><figcaption><a class="journal" href="../20261010CN/#south-slope">South rim<span aria-hidden="true">↗</span></a><small>12 Oct</small></figcaption></figure></div>
 
 </section>
-<section class="page spread autumn dark" id="11" aria-label="11 of 14. A long autumn" data-name="A long autumn">
+<section class="page spread autumn" id="11" aria-label="11 of 14. A long autumn" data-name="A long autumn">
 
 <header><div class="eyebrow">21 September — 1 December</div><h2>A long <em>autumn</em></h2>
 <p>For once I kept pace with autumn. I caught its first hint of yellow at Moon Bay, its gold in Zepu and, in December, its last blaze of red in Kirishima.</p></header>
@@ -1198,7 +1187,7 @@ html:not(.reader) .add-years{display:none}
 </main>
 <nav class="bottom" aria-label="Turn pages">
 <span class="folio"><b></b> <span>/</span> 14</span>
-<div class="steps" data-previews="preview/2026-travel.webp?v=5"></div>
+<div class="steps" data-previews="preview/2026-travel.webp?v=6"></div>
 <div class="controls">
 <button class="up" aria-label="Previous page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></button>
 <button class="down" aria-label="Next page"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="forward" d="M12 3v18m-7-7 7 7 7-7"/><path class="restart" d="M4 9a8.5 8.5 0 1 1 .7 7.3M4 3.5V9h5.5"/></svg></button>
