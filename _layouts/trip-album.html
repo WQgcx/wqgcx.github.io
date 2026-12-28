@@ -12,8 +12,8 @@
 <link rel="canonical" href="{{ page.url | absolute_url }}">
 {% if page.cover != "" %}<meta property="og:image" content="{{ page.cover | absolute_url }}">
 <link rel="preload" as="image" href="{{ page.cover }}" fetchpriority="high">{% endif %}
-<link rel="stylesheet" href="/travel/folio/journal.css?v=8a623dc1">
-<script defer src="/travel/folio/view.js?v=26f"></script>
+<link rel="stylesheet" href="/travel/folio/journal.css?v=afa1dde2">
+<script defer src="/travel/folio/view.js?v=3fa25cf9"></script>
 <link rel="stylesheet" href="/travel/folio/services.css?v=b300d960">
 </head>
 <body class="{{ page.theme }}">
@@ -34,6 +34,15 @@
 </defs></svg>
 <a class="skip" href="#content">Skip to photographs</a>
 {{ content }}
+{% if page.theme contains "essay" %}
+<dialog id="gallery" aria-labelledby="galleryTitle">
+  <header class="gallerybar">
+    <h2 id="galleryTitle">Photo index <sup></sup></h2>
+    <button class="close" type="button" aria-label="Close photo index" autofocus><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-close"></use></svg></button>
+  </header>
+  <div class="gallery-scroll" role="region" aria-label="Photographs by date" tabindex="0"></div>
+</dialog>
+{% endif %}
 <dialog id="photo-view" aria-label="Photograph viewer">
 <div class="vbar"><span id="v-index"></span><span class="v-actions"><a id="v-open" rel="noopener noreferrer" target="_blank">Full size <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-open"></use></svg></a><button type="button" aria-label="Close viewer" id="v-close" autofocus><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#fm-close"></use></svg></button></span></div>
 <div class="v-stage"><span id="v-state" role="status"></span></div>

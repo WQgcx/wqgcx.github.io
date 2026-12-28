@@ -592,18 +592,12 @@ body{--muted:color-mix(in srgb,var(--ink) 77%,var(--paper));--rule:color-mix(in 
  .chaphead .over .local-name{font-size:11px}
  .thumbs h4 .local-name,.caption .local-name{font-size:12px}
 }
-#pisa-tower .pic:first-child{aspect-ratio:4/3}
-#pisa-tower .pic:last-child{aspect-ratio:3/4}
-@media(min-width:701px){
- #pisa-tower{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);grid-template-rows:1.35fr auto 1fr;column-gap:clamp(24px,3.8vw,60px)}
- #pisa-tower .arrange{display:contents}
- #pisa-tower .caption{grid-column:1;grid-row:1;align-self:end}
- #pisa-tower .pic:first-child{grid-column:1;grid-row:2}
- #pisa-tower .pic:last-child{grid-column:2;grid-row:1/4;align-self:center}
-}
+#pisa-tower{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);align-items:center;gap:clamp(24px,3.8vw,60px)}
+#pisa-tower figure:first-child .pic{aspect-ratio:4/3}
+#pisa-tower figure:last-child .pic{aspect-ratio:3/4}
 @media(max-width:700px){
- #pisa-tower .arrange{gap:clamp(16px,4vw,25px)}
- #pisa-tower .pic:last-child{width:84%;justify-self:center}
+ #pisa-tower{grid-template-columns:minmax(0,1fr);gap:clamp(24px,6vw,36px)}
+ #pisa-tower figure:last-child{width:84%;justify-self:center}
 }
 </style><link rel="stylesheet" href="/travel/folio/services.css?v=b300d960">
 </head>

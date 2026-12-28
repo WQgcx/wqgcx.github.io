@@ -247,17 +247,61 @@ html.in-viewer{overflow:hidden;overscroll-behavior:none}
 .hours{display:grid;grid-template-columns:repeat(4,1fr);margin:10px auto 0;width:min(100%,600px);gap:clamp(8px,2vw,24px)}
 .hours button{font:400 clamp(16px,1.7vw,20px)/1.2 var(--serif);border-bottom:1px solid var(--hair);min-height:44px;color:var(--soft);font-variant-numeric:lining-nums tabular-nums}
 .hours button[aria-pressed=true]{color:var(--accent);border-bottom:2px solid}
-.essay #journal{margin:clamp(68px,10vw,153px) auto 0;width:var(--body);border-top:1px solid var(--hair);scroll-margin-top:15px}
-.essay #journal>summary{display:flex;align-items:center;justify-content:space-between;gap:20px;list-style:none;padding:clamp(24px,3.6vw,50px) 0}
+.essay details#journal,.essay .index-entry{margin:clamp(68px,10vw,153px) auto 0;width:var(--body);border-top:1px solid var(--hair);scroll-margin-top:15px}
+.essay #journal>summary,.essay .index-launch{display:flex;align-items:center;justify-content:space-between;gap:20px;list-style:none;padding:clamp(24px,3.6vw,50px) 0}
 #journal>summary::-webkit-details-marker{display:none}
-#journal .stamp{margin-bottom:9px}
+.summary-label .stamp{margin-bottom:9px}
 .summary-label strong{display:block;font-size:clamp(28px,3.15vw,40px);letter-spacing:-.016em}
 .summary-label small{display:block;margin-top:12px;color:var(--soft);font:400 15px/1.5 var(--sans);text-wrap:pretty}
 .fold-icon{display:grid;place-items:center;flex:none;width:49px;height:49px;color:var(--accent);transition:transform .2s}
 .fold-icon .ico{width:32px;height:32px;stroke-width:1.2}
 #journal[open] .fold-icon{transform:rotate(45deg)}
 #journal>summary:hover strong{color:var(--accent)}
-.essay .book{color:#283c40;background:white;margin-inline:auto;box-shadow:0 1px #fff,0 -1px #fff,0 0 0 100vmax #fff;clip-path:inset(0 -100vmax);--line:#d9e1df}
+/* The story and its full photo index share the same paper and accent. */
+.essay .index-launch{width:100%;text-align:left}
+.index-launch:hover strong{color:var(--accent)}
+.index-launch .fold-icon .ico{width:26px;height:26px;stroke-width:1.55}
+html:has(#gallery[open]){overflow:hidden;overscroll-behavior:none}
+#gallery{
+  position:fixed;inset:0;margin:0;padding:0;border:0;
+  width:100%;height:100%;max-width:none;max-height:none;
+  color:var(--ink);background:var(--paper);overflow:hidden;overscroll-behavior:contain;
+}
+#gallery[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
+#gallery::backdrop{background:var(--paper)}
+.gallerybar{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:max(24px,env(safe-area-inset-top)) 6% 24px;border-bottom:1px solid var(--hair);
+}
+.gallerybar h2{font:400 clamp(38px,4vw,70px)/1.07 var(--serif);letter-spacing:-.032em}
+.gallerybar sup{color:var(--accent);font:500 14px/1 var(--sans);margin-left:.5em;letter-spacing:0}
+.gallerybar .close{
+  display:grid;place-items:center;flex:none;width:45px;height:45px;
+  border:1px solid currentColor;border-color:color-mix(in srgb,currentColor 48%,transparent);border-radius:50%;
+}
+.gallerybar .close:is(:hover,:focus-visible){color:var(--paper);background:var(--ink)}
+.gallery-scroll{overflow:auto;overscroll-behavior:contain;scroll-padding-top:18px}
+.gallery-scroll:focus-visible{outline-offset:-3px}
+#gallery .book{
+  width:min(89%,900px);margin-inline:auto;padding-block:40px max(80px,env(safe-area-inset-bottom));
+  color:var(--ink);--caption:var(--ink);--sub:var(--soft);--line:var(--hair);
+}
+#gallery .date-index,#gallery .route,#gallery .route dt{color:var(--soft)}
+#gallery .date-index a:hover,#gallery .journey,#gallery .day time{color:var(--accent)}
+#gallery .day{border-top:1px solid var(--hair);padding-top:30px;margin-top:47px}
+#gallery .day:first-child,#gallery .date-index+.day{margin-top:0;border-top:0;padding-top:0}
+#gallery .day h2{display:block;color:var(--ink);font-size:clamp(24px,3vw,32px);line-height:1.16}
+#gallery .day time{display:block;margin-bottom:8px;font-size:11px}
+#gallery .day h2 small{color:var(--soft)}
+#gallery .connections :is(ol,strong){color:var(--ink)}
+#gallery .connections li{border-color:var(--hair)}
+#gallery .connections summary{color:var(--accent)}
+@media(max-width:680px){
+  .gallerybar{padding:max(15px,env(safe-area-inset-top)) 5% 15px}
+  .gallerybar h2{font-size:clamp(30px,9vw,38px)}
+  #gallery .book{width:91%;padding-top:26px}
+  #gallery .day{margin-top:32px;padding-top:23px}
+}
 .essay .endnote{color:var(--accent);border-color:var(--hair)}
 @media(max-width:980px){
  .split{display:block}
