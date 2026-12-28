@@ -621,7 +621,7 @@ html:not(.reader) .gates footer{display:none}
 .in-may{display:grid;align-self:start;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(7px,1vw,22px)}
 .in-may figcaption{display:grid;gap:5px;font-size:clamp(15px,min(1.5vw,3cqh),27px)}
 .in-may small{font-size:clamp(11px,min(1vw,2.1cqh),17px)}
-.residence{background:#f5f2e9;color:#372e27}
+.residence{background:#f4efe4;color:#372e27}
 .residence .eyebrow,.residence small{color:#8f432b}
 .history-book{width:min(100%,173cqh,1930px);display:grid;grid-template-columns:40% 54%;grid-template-rows:auto auto;align-items:center;gap:3.2cqh 6%}
 .history-book header{align-self:end}
@@ -882,15 +882,28 @@ html:not(.reader) .add-years{display:none}
 
 /* A dinner menu, then a summer contact sheet */
 .supper h2 em{color:var(--rust)}
-.mosaic:not(.months){--paper:#f4f3ea;--ink:#34432b}
-.mosaic:not(.months) .eyebrow,.mosaic:not(.months) figcaption small{color:#596a41}
+/* Summer on squared diary paper. */
+.mosaic:not(.months){
+  --paper:#cee5e4;--ink:#143d47;
+  background-image:linear-gradient(180deg,#f3fcfa55,transparent 58%,#8bc2cd35)
+}
+.mosaic:not(.months)::before{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;
+  background:linear-gradient(#2c677515 1px,transparent 1px),
+             linear-gradient(90deg,#2c677515 1px,transparent 1px);
+  background-position:center center;
+  background-size:clamp(23px,3vw,54px) clamp(23px,3vw,54px);
+  mask-image:linear-gradient(166deg,#000 0%,#0004 46%,#0007 77%,#000)
+}
+.mosaic:not(.months) :is(.eyebrow,h2 em,figcaption small){color:#1e606b}
+.mosaic:not(.months) figcaption small{font-variant-numeric:tabular-nums;font-weight:600;letter-spacing:0}
 @media (min-width:701px) and (max-aspect-ratio:11/10) and (max-height:920px){
   .mosaic:not(.months) .tiles .pic{height:7vh}
   .mosaic:not(.months) .tiles{row-gap:1vh}
   .mosaic:not(.months) header{margin-bottom:2vh}
 }
 @media (aspect-ratio > 11/10) and (min-height:621px){
-  .mosaic:not(.months) header{border-bottom:1px solid #57644044;padding-bottom:clamp(12px,2.4vh,36px);margin-bottom:clamp(12px,2.4vh,36px)}
+  .mosaic:not(.months) header{border-bottom:1px solid #1e606b52;padding-bottom:clamp(12px,2.4vh,36px);margin-bottom:clamp(12px,2.4vh,36px)}
 }
 .waterline{background:#1d362f}
 
@@ -967,6 +980,47 @@ html:not(.reader) .add-years{display:none}
   .residence:not(.with-past) .history-book{width:100%;grid-template-columns:42% 54%}
   .residence:not(.with-past) .in-may{column-gap:1.55vw}
 }
+
+/* A group portrait at Sun Yat-sen's inauguration, Guangzhou, 5 May 1921.
+   Keep the scan independent of the travel photographs and their chronology. */
+.history-tools{display:flex;align-items:center;justify-content:space-between;gap:4px}
+.residence .vintage{
+  display:inline-flex;align-items:center;gap:.45em;min-height:28px;white-space:nowrap;margin-top:1.2cqh;
+  font:italic clamp(14px,min(1.35vw,2.4cqh),23px)/1.2 var(--book);color:#75472b
+}
+.vintage svg{width:1em;height:1em;align-self:center}
+.vintage:hover,.vintage:focus-visible{color:#4b2514;text-decoration:underline;text-underline-offset:.2em}
+.vintage img{
+  position:absolute;z-index:-1;pointer-events:none;inset:0;
+  object-fit:cover;object-position:50% 52%;width:100%;height:53%;
+  filter:sepia(.7);mix-blend-mode:multiply;opacity:.29;
+  mask-image:linear-gradient(#0007,#000 24%,#000b 49%,transparent 99%),
+             linear-gradient(to right,#000a,#0005 14%,#0004 28%,#000 51%);
+  mask-composite:intersect
+}
+.with-past .vintage img{opacity:.17}
+@media (max-aspect-ratio:9/10),(max-width:700px) and (orientation:portrait){
+  .vintage img{
+    height:min(31%,45vw);object-position:center 85%;
+    mask-image:linear-gradient(#0006,#000c 21%,#0004 61%,transparent)
+  }
+}
+@media (max-height:515px),(max-width:360px){
+  .residence .vintage{font-size:12px;min-height:22px}
+  .residence .add-years{gap:4px;padding-right:0;letter-spacing:.04em}
+}
+@media (max-height:620px),(max-width:740px) and (max-height:740px){
+  .vintage .photo-word{display:none}
+  .residence .vintage{margin-top:1cqh}
+}
+@media (min-aspect-ratio:9/10) and (max-width:920px), (max-height:660px) {
+  .with-past .vintage .photo-word{display:none}
+}
+@media (max-height:370px){
+  .with-past .vintage svg{display:none}
+}
+html:not(.reader) .vintage{display:none}
+
 </style>
 <script>document.documentElement.classList.add('reader')</script>
 <link rel="stylesheet" href="preview/pages.css?v=1">
@@ -1151,7 +1205,11 @@ html:not(.reader) .add-years{display:none}
 <header><div class="eyebrow">Sun Yat-sen · <span class="just-2026">Southern China</span><span class="past-copy">2022–2026</span></div><h2>The house<br> came <em>last</em></h2>
 <p>May took me from Sun Yat-sen’s 1917 headquarters in Guangzhou to Wuzhou’s 1930 memorial hall.</p>
 <p>Only in December did I reach his front door, under the red arches of his family’s 1892 home.</p>
-<button type="button" class="add-years" aria-controls="earlier-visits" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16"/><path class="just-2026" d="M12 4v16"/></svg><span class="just-2026">Add 2022 &amp; 2024</span><span class="past-copy">2026 only</span></button></header>
+<div class="history-tools"><button type="button" class="add-years" aria-controls="earlier-visits" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16"/><path class="just-2026" d="M12 4v16"/></svg><span class="just-2026">Add 2022 &amp; 2024</span><span class="past-copy">2026 only</span></button>
+<button class="vintage" type="button" aria-label="View the photograph of Sun Yat-sen’s inauguration in Guangzhou, 5 May 1921" aria-haspopup="dialog" data-source="https://commons.wikimedia.org/wiki/File:1921年5月5日，孙中山在广州就任非常大总统时合影。.jpg" data-place="Sun Yat-sen’s inauguration, Guangzhou" data-date="5 May 1921">
+<img loading="lazy" decoding="async" src="2026-travel/sun-1921.jpg" alt="Group portrait at Sun Yat-sen’s inauguration in Guangzhou in 1921">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="1"/><circle cx="8" cy="9.5" r="1.5"/><path d="m3 17 4-4 3 3 5-6 7 8"/></svg>
+<span>1921<span class="photo-word"> photograph</span></span></button></div></header>
 <div id="earlier-visits" hidden>
 <figure><button type="button" class="pic hall" data-full="2026-travel/guangzhou-2022.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Sun Yat-sen Memorial Hall, Guangzhou" data-place="Sun Yat-sen Memorial Hall, Guangzhou" data-date="10 Jan 2022"><img src="2026-travel/s/guangzhou-2022.avif" srcset="2026-travel/s/guangzhou-2022.avif 1280w, 2026-travel/guangzhou-2022.avif 4000w" sizes="(orientation: portrait) 56vw, 37vw" width="4000" height="1800" loading="lazy" decoding="async" alt="Sun Yat-sen’s statue framed by the blue roofs of the memorial hall in Guangzhou"></button><figcaption><span>Memorial Hall</span><small>Guangzhou <span aria-hidden="true">·</span> <time datetime="2022-01-10">10 Jan 2022</time></small></figcaption></figure>
 <figure><button type="button" class="pic tomb" data-full="2026-travel/nanjing.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Sun Yat-sen Mausoleum, Nanjing" data-place="Sun Yat-sen Mausoleum, Nanjing" data-date="26 Sep 2024"><img src="2026-travel/s/nanjing.avif" srcset="2026-travel/s/nanjing.avif 1280w, 2026-travel/nanjing.avif 4032w" sizes="(orientation: portrait) 34vw, 22vw" width="4032" height="3024" loading="lazy" decoding="async" alt="The blue-tiled sacrificial hall of Sun Yat-sen Mausoleum at the top of the steps in Nanjing"></button><figcaption><span>Mausoleum</span><small>Nanjing <span aria-hidden="true">·</span> <time datetime="2024-09-26">26 Sep 2024</time></small></figcaption></figure>
@@ -1187,7 +1245,7 @@ html:not(.reader) .add-years{display:none}
 </main>
 <nav class="bottom" aria-label="Turn pages">
 <span class="folio"><b></b> <span>/</span> 14</span>
-<div class="steps" data-previews="preview/2026-travel.webp?v=6"></div>
+<div class="steps" data-previews="preview/2026-travel.webp?v=7"></div>
 <div class="controls">
 <button class="up" aria-label="Previous page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></button>
 <button class="down" aria-label="Next page"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="forward" d="M12 3v18m-7-7 7 7 7-7"/><path class="restart" d="M4 9a8.5 8.5 0 1 1 .7 7.3M4 3.5V9h5.5"/></svg></button>
@@ -1422,12 +1480,12 @@ html:not(.reader) .add-years{display:none}
     view.replaceChildren(small);
     const full = new Image();
     full.alt = image.alt;
-    full.src = link.dataset.full;
+    full.src = link.dataset.full || image.src;
     full.decode().then(() => {
       if (id === loadId && viewer.open) view.replaceChildren(full);
     }).catch(() => {});
     label.textContent = link.dataset.place + ' · ' + link.dataset.date;
-    if (link.closest('.residence.with-past') && !link.closest('#earlier-visits')) label.textContent += ' 2026';
+    if (!link.dataset.source && link.closest('.residence.with-past') && !link.closest('#earlier-visits')) label.textContent += ' 2026';
     const dish = link.closest('.dish')?.querySelector('.dish-name');
     if (dish) {
       const meta = document.createElement('small');
@@ -1435,19 +1493,27 @@ html:not(.reader) .add-years{display:none}
       meta.textContent = label.textContent;
       label.replaceChildren(dish.textContent + ' ', meta);
     }
-    toJournal.textContent = 'Open travel journal ↗';
-    toJournal.hidden = !link.dataset.trip;
-    if (link.dataset.trip) toJournal.href = link.dataset.trip;
+    const {trip, source} = link.dataset;
+    toJournal.textContent = source ? 'Source · Wikimedia Commons ↗' : 'Open travel journal ↗';
+    toJournal.hidden = !trip && !source;
+    if (trip || source) toJournal.href = trip || source;
     else toJournal.removeAttribute('href');
+    if (source) {
+      toJournal.target = '_blank';
+      toJournal.rel = 'noopener noreferrer';
+    } else {
+      toJournal.removeAttribute('target');
+      toJournal.removeAttribute('rel');
+    }
     one('.prev').style.visibility = one('.next').style.visibility = group.length < 2 ? 'hidden' : 'visible';
   }
-  document.querySelectorAll('.pic').forEach(button => {
-    const openOriginal = () => window.open(button.dataset.full, '_blank', 'noopener');
+  document.querySelectorAll('.pic, .vintage').forEach(button => {
+    const openOriginal = () => window.open(button.dataset.full || button.querySelector('img').src, '_blank', 'noopener');
     button.onauxclick = e => { if (e.button === 1) openOriginal(); };
     button.onclick = e => {
       if (e.metaKey || e.ctrlKey || e.shiftKey) return openOriginal();
       openFrom = button;
-      group = Array.from(pages[active].querySelectorAll('.pic')).filter(pic => !pic.closest('[hidden]'));
+      group = button.dataset.source ? [button] : Array.from(pages[active].querySelectorAll('.pic')).filter(pic => !pic.closest('[hidden]'));
       viewer.showModal();
       enlarge(group.indexOf(button));
     };
