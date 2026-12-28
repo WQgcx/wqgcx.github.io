@@ -1,0 +1,66 @@
+/* Rail connections inside the album, in the same rhythm as the flight notes. */
+#gallery .thumbs .passage{display:flex}
+@media (max-width:520px){
+  .connections>summary small{font-size:14px}
+}
+:is(.book,#gallery .thumbs) .connections{
+  margin:clamp(26px,3vw,34px) 0;
+  color:#95512d;
+}
+:is(.book,#gallery .thumbs) .connections:first-child{margin-top:0}
+:is(.book,#gallery .thumbs) .connections:last-child{margin-bottom:0}
+:is(.book,#gallery .thumbs) .connections>summary{
+  display:flex;
+  align-items:flex-start;
+  list-style:none;
+  margin:0;
+  cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+}
+.connections>summary::-webkit-details-marker{display:none}
+.connections>summary>span{min-width:0;overflow-wrap:anywhere}
+.connections>summary small{
+  display:inline-flex;
+  align-items:center;
+  gap:.65em;
+  margin-inline-start:.35em;
+  font:500 .77em/1.5 var(--sans, sans-serif);
+  white-space:nowrap;
+  border-bottom:1px dotted currentColor;
+  vertical-align:.1em;
+}
+.connections>summary small::after{
+  content:"";
+  width:.46em;
+  height:.46em;
+  margin:-.15em .16em 0 0;
+  border:solid currentColor;
+  border-width:0 1.5px 1.5px 0;
+  transform:rotate(45deg);
+}
+.connections[open]>summary small::after{transform:rotate(225deg);margin-top:.26em}
+.connections>summary:hover small,.connections>summary:focus-visible small{border-bottom-style:solid}
+:is(.book,#gallery .thumbs) .connections ol{
+  display:grid;
+  grid-template-columns:max-content minmax(0,1fr);
+  column-gap:clamp(12px,2vw,24px);
+  margin:10px 0 0 clamp(29px,3vw,34px);
+  padding:0;
+  max-width:42rem;
+  color:#415755;
+  list-style:none;
+  font:400 clamp(14px,1.3vw,16px)/1.45 var(--sans,sans-serif);
+}
+.connections li{display:grid;grid-template-columns:subgrid;grid-column:1/-1;align-items:baseline;gap:inherit;padding:.45em 0;border-top:1px solid #d6e0dd}
+.connections li strong{font-weight:600;white-space:nowrap;color:#854728}
+.connections li span{min-width:0;overflow-wrap:anywhere}
+@supports not (grid-template-columns:subgrid){.connections li{grid-template-columns:4.7em minmax(0,1fr)}}
+.book>.connections+.day{margin-top:0}
+:is(.book,#gallery .thumbs) :is(.connections,.passage,.journey)+:is(.connections,.passage,.journey){margin-top:14px}
+:is(.book,#gallery .thumbs) :is(.connections,.passage,.journey):has(+:is(.connections,.passage,.journey)){margin-bottom:14px}
+:is(.book,#gallery .thumbs) .service-note{min-width:0;overflow-wrap:anywhere}
+#wuzhou-yulin{scroll-margin-top:clamp(50px,22vh,260px)}
+#gallery .thumbs .sheet.short-rows{grid-template-columns:repeat(6,minmax(0,1fr))}
+#gallery .thumbs .sheet.short-rows>.pic{grid-column:span 2}
+#gallery .thumbs .sheet.short-rows>.pic:nth-last-child(-n+2){grid-column:span 3}
+#gallery .thumbs .sheet.short-rows.seven>.pic:nth-last-child(-n+4){grid-column:span 3}
