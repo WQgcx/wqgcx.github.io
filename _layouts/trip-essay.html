@@ -592,6 +592,19 @@ body{--muted:color-mix(in srgb,var(--ink) 77%,var(--paper));--rule:color-mix(in 
  .chaphead .over .local-name{font-size:11px}
  .thumbs h4 .local-name,.caption .local-name{font-size:12px}
 }
+#pisa-tower .pic:first-child{aspect-ratio:4/3}
+#pisa-tower .pic:last-child{aspect-ratio:3/4}
+@media(min-width:701px){
+ #pisa-tower{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);grid-template-rows:1.35fr auto 1fr;column-gap:clamp(24px,3.8vw,60px)}
+ #pisa-tower .arrange{display:contents}
+ #pisa-tower .caption{grid-column:1;grid-row:1;align-self:end}
+ #pisa-tower .pic:first-child{grid-column:1;grid-row:2}
+ #pisa-tower .pic:last-child{grid-column:2;grid-row:1/4;align-self:center}
+}
+@media(max-width:700px){
+ #pisa-tower .arrange{gap:clamp(16px,4vw,25px)}
+ #pisa-tower .pic:last-child{width:84%;justify-self:center}
+}
 </style><link rel="stylesheet" href="/travel/folio/services.css?v=b300d960">
 </head>
 <body class="{{ page.variant }}" data-trip="{{ page.idcode }}" style="{{ page.paint }}">
@@ -599,7 +612,7 @@ body{--muted:color-mix(in srgb,var(--ink) 77%,var(--paper));--rule:color-mix(in 
 <script>(()=>{
 const $=(s,el=document)=>el.querySelector(s),all=(s,el=document)=>[...el.querySelectorAll(s)],pad=n=>String(n).padStart(2,'0');
 const cover=$('.cover'),slides=all('.scene'),gallery=$('#gallery'),viewer=$('#viewer'),full=$('#full'),days=all('.days a'),chapters=all('.chapter'),rail=$('.days');
-const photos=all('.sheet a').map(a=>({src:a.href,alt:$('img',a).alt,title:a.dataset.heading,date:a.dataset.date}));
+const photos=all('.sheet a').map(a=>({src:a.href,fullSrc:a.dataset.fullSrc,alt:$('img',a).alt,title:a.dataset.heading,date:a.dataset.date}));
 const reduce=matchMedia('(prefers-reduced-motion: reduce)'),smooth=()=>reduce.matches?'instant':'smooth';
 let slide=0,current=0,token=0;
 function turn(inc){
@@ -708,6 +721,7 @@ const restoredPortraits = {
   "20250825ME-258": "archive/20250825ME_photos/IMG_2604.avif"
 };
 const originals=photos.map((p,i)=>{
+ if(p.fullSrc)return p.fullSrc;
  const path=restoredPortraits[albumID+'-'+(i+1)] || albumID+'-'+String(i+1).padStart(3,'0')+'.avif';
  return 'https://raw.githubusercontent.com/WQgcx/wqgcx.github.io/travel-hd/travel_hd/'+path;
 });
