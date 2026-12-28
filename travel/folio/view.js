@@ -29,7 +29,7 @@
     }
     const here = ++ticket, a = frames[index];
     const tile = a.querySelector('img');
-    const small = tile ? tile.currentSrc || tile.src : new URL(a.dataset.small,document.baseURI).href;
+    const small = tile ? tile.dataset.preview || tile.currentSrc || tile.src : new URL(a.dataset.small,document.baseURI).href;
     const alt = tile ? tile.alt : a.dataset.alt;
     const url = a.href;
     title.textContent = a.dataset.label;
@@ -43,14 +43,21 @@
     status.textContent = '';
     stage.querySelector('img')?.remove();
     let shown = 0, failed = 0;
-    const attempt = (src, quality) => load(src,alt,'high').then(im => {
+    const attempt = (src, quality, retry = quality === 2) => load(src,alt,'high').then(im => {
       if (ticket !== here || shown >= quality || !viewer.open) return;
       shown = quality;
       stage.querySelector('img')?.remove();
+      im.style.objectFit = 'scale-down';
       stage.prepend(im);
       status.textContent = '';
     }, () => {
       if (ticket !== here || !viewer.open) return;
+      if (retry) {
+        setTimeout(() => {
+          if (ticket === here && viewer.open) attempt(src,quality,false);
+        }, 900);
+        return;
+      }
       failed++;
       if (quality === 2 && small !== url) {
         open.href = small;
@@ -292,24 +299,5 @@
     controls.hidden = false;
     sequence.classList.add('interactive');
     choose(0);
-  }
-  const upgrade = im => {
-    const url = im.closest('a').href;
-    if (url === im.src) return;
-    load(url,im.alt,'low').then(() => {
-      if (!im.isConnected) return;
-      const before = im.src;
-      im.addEventListener('error', () => {im.src=before}, {once:true});
-      im.src = url;
-    }, () => {});
-  };
-  if ('IntersectionObserver' in window) {
-    const io = new IntersectionObserver(items => {
-      items.filter(t => t.isIntersecting).forEach(({target}) => {
-        io.unobserve(target);
-        upgrade(target);
-      });
-    },{rootMargin:'350px 170px'});
-    document.querySelectorAll('img[data-large]').forEach(im => io.observe(im));
   }
 })();

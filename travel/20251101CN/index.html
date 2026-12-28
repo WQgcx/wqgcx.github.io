@@ -397,6 +397,7 @@ footer .wrap{display:grid;grid-template-columns:1fr 1fr;row-gap:30px}footer .lin
 .stations .local-name{margin-top:4px;font-size:13px;line-height:19px;letter-spacing:.03em}
 </style>
 <link rel="stylesheet" href="/travel/folio/services.css?v=b300d960">
+<script defer src="/travel/folio/resolution.js?v=7de26d74"></script>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -596,7 +597,7 @@ const albumID=document.body.dataset.trip||'20251101CN';
 const keepLandscape=new Set(['20240930EU-218','20240930EU-275','20240930EU-309','20250101JP-19','20250825ME-258']);
 const originals=photos.map((p,i)=>keepLandscape.has(albumID+'-'+(i+1))?'':
  'https://raw.githubusercontent.com/WQgcx/wqgcx.github.io/travel-hd/travel_hd/'+albumID+'-'+String(i+1).padStart(3,'0')+'.avif');
-const originalByName=new Map(photos.map((p,i)=>[p.src.split('/').pop(),originals[i]]));
+const hdByPreview=new Map(photos.map((p,i)=>[new URL(p.src,document.baseURI).href,originals[i]]));
 const fullLink=document.createElement('a');
 fullLink.className='full-size';fullLink.hidden=true;fullLink.target='_blank';fullLink.rel='noopener noreferrer';
 fullLink.setAttribute('aria-label','Open full size photograph in a new tab');
@@ -612,9 +613,17 @@ function detailAt(i){
  candidate.fetchPriority='high';
  candidate.referrerPolicy='no-referrer';
  candidate.decoding='async';
- candidate.onerror=()=>{if(candidate===detailRequest)detailRequest=null};
+ let retried=false;
+ candidate.onerror=()=>{
+  if(detailRequest!==candidate)return;
+  if(retried){detailRequest=null;return}
+  retried=true;
+  setTimeout(()=>{
+   if(detailRequest===candidate&&viewer.open&&current===i)candidate.src=src;
+  },900);
+ };
  candidate.onload=async()=>{
-  try{await candidate.decode()}catch{return}
+  try{await candidate.decode()}catch{if(!candidate.naturalWidth)return candidate.onerror?.()}
   if(detailRequest!==candidate||!viewer.open||current!==i||!candidate.naturalWidth)return;
   full.src=src;
   fullLink.href=src;
@@ -625,34 +634,15 @@ function detailAt(i){
  };
  candidate.src=src;
 }
-// Only upgrade pictures displayed large enough to benefit. Never preload a whole album.
-const pendingHD=new WeakSet();
-function upgrade(img){
- if(!img||pendingHD.has(img)||!img.complete||!img.naturalWidth)return;
- const src=originalByName.get(img.src.split('/').pop());
- if(!src||img.closest('.scene:not(.current),[hidden]'))return;
- const box=img.getBoundingClientRect();
- const density=window.devicePixelRatio||1;
- if(!box.width||!box.height||box.bottom<0||box.top>innerHeight)return;
- if(Math.max(box.width/img.naturalWidth,box.height/img.naturalHeight)*density<.83&&Math.max(box.width,box.height)<860)return;
- pendingHD.add(img);
- const candidate=new Image();
- candidate.fetchPriority='low';candidate.referrerPolicy='no-referrer';
- candidate.onload=()=>{if(candidate.naturalWidth>img.naturalWidth)img.src=src};
- candidate.src=src;
+// Gallery thumbnails can differ from their preview URL. Use the same
+// lookup as the viewer, including any gaps in the original numbering.
+for(const img of all('.cover .scene img, main .pic img, main .compare img, .sheet img')){
+ const url=hdByPreview.get(img.closest('a.pic')?.href || img.src);
+ if(url)img.dataset.hd=url;
 }
-if('IntersectionObserver' in window&&!navigator.connection?.saveData){
- const watch=new IntersectionObserver(events=>events.forEach(e=>{if(e.isIntersecting)upgrade(e.target)}));
- for(const img of all('.cover .scene img,main .pic img,main .compare img')){
-  img.addEventListener('load',()=>upgrade(img),{once:true});
-  watch.observe(img);
- }
- const changes=new MutationObserver(events=>events.forEach(e=>upgrade($('img',e.target))));
- for(const el of all('.cover .scene,.sequencepics .pic'))changes.observe(el,{attributes:true,attributeFilter:['class','hidden']});
-}
-
 function show(i){
  current=(i+photos.length)%photos.length;let p=photos[current],id=++nonce;
+ full.style.objectFit='scale-down';
  full.alt=p.alt;full.src=p.src;detailAt(current);
  $('#fraction').textContent=pad(current+1)+' / '+photos.length;
  $('#position').textContent=p.title+'   ·   '+pad(p.day)+' Nov   '+p.time;
