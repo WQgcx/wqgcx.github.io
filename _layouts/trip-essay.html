@@ -606,7 +606,9 @@ body{--muted:color-mix(in srgb,var(--ink) 77%,var(--paper));--rule:color-mix(in 
 <script>(()=>{
 const $=(s,el=document)=>el.querySelector(s),all=(s,el=document)=>[...el.querySelectorAll(s)],pad=n=>String(n).padStart(2,'0');
 const cover=$('.cover'),slides=all('.scene'),gallery=$('#gallery'),viewer=$('#viewer'),full=$('#full'),days=all('.days a'),chapters=all('.chapter'),rail=$('.days');
-const photos=all('.sheet a').map(a=>({src:a.href,fullSrc:a.dataset.fullSrc,alt:$('img',a).alt,title:a.dataset.heading,date:a.dataset.date}));
+const photos=all('.sheet a').map(a=>({id:Number(a.dataset.n),src:a.href,fullSrc:a.dataset.fullSrc,alt:$('img',a).alt,title:a.dataset.heading,date:a.dataset.date}));
+// Asset IDs stay fixed when the photo index is edited. Only the displayed position changes.
+const photoIndex=new Map(photos.map((p,i)=>[p.id,i]));
 const reduce=matchMedia('(prefers-reduced-motion: reduce)'),smooth=()=>reduce.matches?'instant':'smooth';
 let slide=0,current=0,token=0;
 function turn(inc){
@@ -714,9 +716,9 @@ const restoredPortraits = {
   "20250101JP-19": "archive/20250101JP_photos/IMG_5868.avif",
   "20250825ME-258": "archive/20250825ME_photos/IMG_2604.avif"
 };
-const originals=photos.map((p,i)=>{
+const originals=photos.map(p=>{
  if(p.fullSrc)return p.fullSrc;
- const path=restoredPortraits[albumID+'-'+(i+1)] || albumID+'-'+String(i+1).padStart(3,'0')+'.avif';
+ const path=restoredPortraits[albumID+'-'+p.id] || albumID+'-'+String(p.id).padStart(3,'0')+'.avif';
  return 'https://raw.githubusercontent.com/WQgcx/wqgcx.github.io/travel-hd/travel_hd/'+path;
 });
 const originalByName=new Map(photos.map((p,i)=>[p.src.split('/').pop(),originals[i]]));
@@ -782,12 +784,13 @@ function show(i){
  $('#description').textContent=p.alt;
  full.decode().then(()=>{if(token!==id||!viewer.open)return;for(const j of [-1,1]){const img=new Image();img.src=photos[(current+j+photos.length)%photos.length].src}}).catch(()=>{});
 }
-function state(){return {essay:true,grid:gallery.open,image:viewer.open?current:null}}
+function state(){return {essay:true,grid:gallery.open,image:viewer.open?photos[current].id-1:null}}
 function sync(v){
  const has=v?.essay;
- if(!has||v.image===null){if(viewer.open)viewer.close()}
+ const position=has&&v.image!==null?photoIndex.get(v.image+1):undefined;
+ if(position===undefined&&viewer.open)viewer.close();
  if(has&&v.grid){if(!gallery.open)gallery.showModal()}else if(gallery.open)gallery.close();
- if(has&&v.image!==null){if(!viewer.open)viewer.showModal();show(v.image)}
+ if(position!==undefined){if(!viewer.open)viewer.showModal();show(position)}
  if(!gallery.open&&!viewer.open)document.body.style.paddingRight='';
 }
 function open(dialog){
@@ -805,7 +808,9 @@ all('.all').forEach(el=>el.onclick=()=>open(gallery));
 document.addEventListener('click',e=>{
  const a=e.target.closest('[data-n]');
  if(!a||e.defaultPrevented||e.ctrlKey||e.shiftKey||e.metaKey||e.altKey)return;
- e.preventDefault();current=Number(a.dataset.n)-1;open(viewer);show(current);
+ const position=photoIndex.get(Number(a.dataset.n));
+ if(position===undefined)return;
+ e.preventDefault();current=position;open(viewer);show(current);
 });
 $('#older').onclick=()=>jump(-1);$('#newer').onclick=()=>jump(1);
 swipe($('.stage'),jump);$('.stage').onclick=e=>{if(e.target!==full)history.back()};
