@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#10323c">
 <title>2026 · A year in photographs — Travel and Transport</title>
-<meta name="description" content="A travel year in 54 photographs, from the banks of the Vltava in Prague to the ridges of Mount Danxia. 38 trips across 12 countries in 2026.">
+<meta name="description" content="A travel year in 53 photographs, from the banks of the Vltava in Prague to the ridges of Mount Danxia. 38 trips across 12 countries in 2026.">
 <meta property="og:image" content="https://wqgcx.github.io/travel/annual/2026-travel/inlet.avif?v=5">
 <style>
 *{box-sizing:border-box}
@@ -215,12 +215,6 @@ header p{margin-top:clamp(9px,1.75vh,24px)}
 }
 .ocean h2,.end h2{font-size:clamp(46px,min(6vw,10vh),125px)}
 .ocean .journal{display:inline-block;margin-top:var(--space);font:italic 400 clamp(21px,1.75vw,34px)/1.2 var(--book)}
-.lake .frames{grid-template-columns:1fr .7fr 1fr 1fr;gap:clamp(10px,1.33vw,35px);width:min(100%,168vh);margin-inline:auto}
-.spread.lake .pic{height:auto;aspect-ratio:4/3}
-.spread.lake .pic:not(.khiva) img{object-fit:contain;transform:none}
-.spread.lake .pic.khiva{aspect-ratio:14/15}
-.lake .khiva img{object-position:42% center}
-.lake figcaption{display:grid;gap:.18em}
 .end header{align-self:flex-end;width:42vw;max-width:830px;text-align:center;margin-bottom:2vh}
 .end p{margin:1.15em auto 0;max-width:41ch;text-wrap:balance}
 @media (min-height:570px){.end p span{display:block;text-wrap:balance;margin-top:.32em}}
@@ -272,9 +266,6 @@ html:not(.reader) .bottom{display:none}
   .tiles figcaption{font-size:clamp(15px,2.8vw,22px)}
   .months .tiles{grid-template-columns:repeat(3,minmax(0,1fr))}
   .months .pic{height:min(10.5vh,19vw)}
-  .lake .frames{grid-template-columns:repeat(2,1fr);gap:2vh 3vw;width:min(100%,53vh)}
-  .spread.lake .pic.khiva{aspect-ratio:4/3}
-  .lake figcaption{display:flex}
   .ocean{justify-content:flex-end}
   .ocean header{max-width:90%;margin-bottom:3vh}
   .ocean h2 br{display:none}
@@ -323,8 +314,6 @@ html:not(.reader) .bottom{display:none}
   .autumn figcaption{padding:0;font-size:clamp(15px,4.22vw,25px)}
   .autumn figcaption .journal span{display:none}
   .autumn figcaption small{font-size:12px}
-  .lake figcaption .journal span{display:none}
-  .lake figcaption{font-size:clamp(15px,3.7vw,21px);gap:4px}
   .mosaic .tiles{gap:1.2vh 3.2vw}
   .tiles figcaption{font-size:clamp(14px,3.6vw,21px);gap:6px;padding-top:.58vh}
   .tiles .pic{height:8.1vh}
@@ -377,8 +366,6 @@ html:not(.reader) .bottom{display:none}
   .eyebrow{font-size:9px}
   .spread header .eyebrow{align-self:end}
   .frames .pic{height:44vh}
-  .lake .frames{max-width:153vh}
-  .lake figcaption{gap:.1em}
   .ocean h2,.end h2{font-size:8vh}
   .ocean header{max-width:34vw}
   .ocean .journal{font-size:17px}
@@ -409,7 +396,6 @@ html:not(.reader) .bottom{display:none}
   .spread .pic{height:36vh}
   .spread .tiles .pic{height:14vh}
   .spread.months .pic{height:9vh}
-  .spread.lake .frames{max-width:120vh}
   .spread.mosaic:not(.months) .tiles figcaption{font-size:11px;gap:2px}
   .stats{gap:1.55vw;font-size:10px}
 }
@@ -846,7 +832,7 @@ html:not(.reader) .add-years{display:none}
  .residence:not(.with-past) .history-book{width:min(100%,45cqh)}
  .residence:not(.with-past) h2{font-size:22px}
 }
-@media(orientation:portrait) and (max-height:820px),(min-width:465px) and (max-aspect-ratio:9/10){
+@media(orientation:portrait) and (max-width:700px) and (max-height:820px),(min-width:465px) and (max-aspect-ratio:9/10){
  .residence.with-past .history-book{width:min(100%,78cqh);grid-template-columns:repeat(3,minmax(0,1fr));row-gap:2.35cqh}
  #earlier-visits{grid-column:1/-1}
  .residence.with-past .history-book>figure{grid-column:auto;width:100%}
@@ -867,6 +853,130 @@ html:not(.reader) .add-years{display:none}
  .residence.with-past .city{display:block}
  .residence.with-past .city::after{content:none}
  .residence.with-past .history-book{width:min(100%,calc(278cqh - 225px))}
+}
+/* Grassland, January light and the two palace courtyards */
+.numbers{--paper:#e1eee3;--ink:#163e35}
+.numbers i:not(.yes,.away){background:#b4cbbd}
+.numbers i.yes{background:#076c55}
+.numbers i.away{background:#b46724}
+.pair{--paper:#e5edf1;--ink:#1d3d51}
+.pair .eyebrow,.pair small{color:#405f73}
+.gates{--ochre:#973f2b;background:#f4e3d8;color:#4f2524}
+.gates .gate-meta{color:#70473f}
+.gates footer{border-color:#b388765e}
+.gates h2 em{color:var(--ochre)}
+@media (aspect-ratio > 11/10) and (min-height:551px){
+  .spread.pair{background:linear-gradient(to right,#e5e9e9 50%,#dcebf5 50%)}
+  .pair .frames{order:-1}
+  .pair .pic{height:min(46vh,31.7vw)}
+  .pair header,.mosaic:not(.months) header{
+    width:100%;display:grid;grid-template-columns:1fr 1fr;
+    column-gap:var(--gap);text-align:left;align-items:end
+  }
+  .pair header{margin:clamp(20px,4.7vh,65px) 0 0}
+  .pair header p,.mosaic:not(.months) header p{
+    grid-column:2;grid-row:1/3;align-self:center;max-width:52ch;
+    margin:0;text-wrap:pretty;line-height:1.43
+  }
+  .pair .eyebrow,.mosaic:not(.months) .eyebrow{margin-bottom:1vh}
+  .pair h2,.mosaic:not(.months) h2{font-size:min(3.87vw,6.45vh,86px)}
+}
+
+/* A dinner menu, then a summer contact sheet */
+.supper{background:#382122;--rust:#ffc782;color:#fff4e6}
+.supper .order,.supper .order button{border-color:#f6d3ac45}
+.supper .order button{color:#fae4cc}
+.supper .order button:hover{background:#fff3dc10}
+.supper .order button[aria-pressed=true]{color:var(--rust);background:#ffd2931c;border-bottom-color:var(--rust)}
+.supper .dish p{color:#f0d7c3}
+.supper .dish figcaption{color:#fff3e1}
+.supper .eyebrow,.supper .dish small,.supper h2 em{color:var(--rust)}
+.mosaic:not(.months){--paper:#f4f3ea;--ink:#34432b}
+.mosaic:not(.months) .eyebrow,.mosaic:not(.months) figcaption small{color:#596a41}
+@media (min-width:701px) and (max-aspect-ratio:11/10) and (max-height:920px){
+  .mosaic:not(.months) .tiles .pic{height:7vh}
+  .mosaic:not(.months) .tiles{row-gap:1vh}
+  .mosaic:not(.months) header{margin-bottom:2vh}
+}
+@media (aspect-ratio > 11/10) and (min-height:621px){
+  .mosaic:not(.months) header{border-bottom:1px solid #57644044;padding-bottom:clamp(12px,2.4vh,36px);margin-bottom:clamp(12px,2.4vh,36px)}
+}
+.waterline{background:#1d362f}
+
+/* Three complete 4:3 photographs in chronological order */
+.lake{--ink:#163957;--paper:#e0edf6}
+.lake .eyebrow,.lake figcaption small{color:#375f80}
+.lake em{color:#235e92}
+.lake .frames{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.45vw,36px);width:min(100%,165vh);margin-inline:auto}
+.spread.lake .pic{height:auto;aspect-ratio:4/3;background:transparent}
+.spread.lake .pic img{object-fit:contain;transform:none}
+.lake figcaption{gap:.4em;font-variant-numeric:tabular-nums}
+.lake header p{max-width:66ch}
+@media (max-aspect-ratio:11/10) and (min-aspect-ratio:9/10) and (min-width:701px){
+  .lake header{margin-bottom:4vh}
+  .lake figcaption{font-size:clamp(16px,2.23vw,25px)}
+}
+@media (max-aspect-ratio:9/10),(orientation:portrait) and (max-width:700px){
+  .spread.lake header{text-align:left;width:min(100%,74vh);margin-inline:auto}
+  .spread.lake p{margin-inline:0;text-wrap:pretty}
+  .spread.lake .frames{grid-template-columns:1fr;width:min(100%,74vh);gap:min(1.6vh,3vw)}
+  .lake figure{display:grid;align-items:center;grid-template-columns:min(63%,25vh) 1fr;gap:5%}
+  .lake figcaption{display:grid;align-content:center;justify-content:stretch;gap:.45em;padding-top:0;font-size:clamp(17px,4.6vw,32px)}
+  .lake figcaption small{font-size:clamp(12px,2.65vw,18px)}
+  .lake .journal span{display:none}
+}
+@media (orientation:portrait) and (max-height:740px){
+  .lake figure{grid-template-columns:min(63%,24.5vh) 1fr}
+  .lake .frames{gap:1.2vh}
+}
+@media (orientation:portrait) and (max-height:610px){
+  .lake figure{grid-template-columns:min(62%,23.6vh) 1fr}
+}
+@media (orientation:landscape) and (max-height:550px){
+  .spread.lake .frames{width:min(100%,143vh)}
+}
+@media (orientation:landscape) and (max-height:365px){
+  .spread.lake .frames{width:min(100%,128vh)}
+}
+
+/* The colour of the canopy passes from gold to maple red. */
+.autumn{background:#46212a;color:#fff3e2}
+.autumn .eyebrow,.autumn figcaption small,.autumn em{color:#f7c381}
+@media (aspect-ratio > 11/10) and (min-height:551px){
+  .spread.autumn{display:grid;grid-template-columns:min(40vw,73vh) repeat(2,min(21vw,38vh));align-content:center;justify-content:center;gap:min(3.8vh,38px) min(2.15vw,42px)}
+  .autumn header{grid-area:1/2/2/4;align-self:end;width:100%;margin:0;text-align:left}
+  .autumn header p{margin-inline:0;max-width:46ch;line-height:1.45;text-wrap:pretty}
+  .autumn h2{font-size:min(5.5vw,9vh,108px)}
+  .autumn .frames{display:contents}
+  .autumn figure:first-child{grid-area:1/1/3/2;display:flex;flex-direction:column;align-self:stretch}
+  .autumn figure:first-child .pic{height:auto;flex:1}
+  .autumn figure:nth-child(n+2) .pic{height:min(19.2vw,32vh)}
+  .autumn figcaption{font-size:clamp(16px,1.54vw,30px);display:flex}
+  .autumn figcaption small{font-size:clamp(11px,.94vw,17px)}
+}
+@media (orientation:portrait) and (max-width:700px){
+  .autumn figure{grid-template-columns:58% auto;gap:5%}
+  .autumn figure:nth-child(2){grid-template-columns:auto 58%}
+  .autumn figure:nth-child(2) .pic{grid-area:1/2}
+  .autumn figure:nth-child(2) figcaption{text-align:right;justify-content:end}
+  .autumn .frames figcaption{gap:.4em}
+}
+.months{background:#1b273b;color:#f6f5f0}
+.months .eyebrow,.months .tiles figcaption small{color:#eec389}
+.months p{color:#d7e1ed}
+@media (min-width:701px) and (min-aspect-ratio:9/10) and (max-aspect-ratio:11/10){
+  .numbers{padding-inline:var(--side);grid-template-columns:52% 43%;gap:5%}
+  .numbers .aside .pic{height:min(53vh,54vw)}
+  .numbers .stats{gap:3vw;font-size:clamp(12px,1.52vw,16px)}
+  .numbers .dots i{width:.82vw}
+  .numbers .calendar{font-size:clamp(11px,1.5vw,16px);gap:.6vh}
+  .numbers figcaption{font-size:clamp(16px,2.1vw,22px)}
+}
+@media (min-width:701px) and (aspect-ratio > 9/10) and (max-aspect-ratio:6/5){
+  .supper h2{max-width:none;font-size:5.2vw}
+  .supper .table-book{width:100%;column-gap:4%}
+  .residence:not(.with-past) .history-book{width:100%;grid-template-columns:42% 54%}
+  .residence:not(.with-past) .in-may{column-gap:1.55vw}
 }
 </style>
 <script>document.documentElement.classList.add('reader')</script>
@@ -925,7 +1035,7 @@ html:not(.reader) .add-years{display:none}
 </section>
 <section class="page spread pair" id="3" aria-label="3 of 14. Almost exactly a day apart" data-name="Almost exactly a day apart">
 
-<header><div class="eyebrow">25 &amp; 26 January</div><h2>Almost exactly a day apart</h2>
+<header><div class="eyebrow">25 &amp; 26 January</div><h2>Almost exactly <em>a day apart</em></h2>
 <p>In Prague, the sky had emptied all its grey into the Vltava. A day and four minutes later, above the harbour at Vernazza, I found where all the blue had gone.</p></header>
 <div class="frames"><figure><button type="button" class="pic prague" data-full="2026-travel/prague.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Prague, Czechia" data-place="Prague, Czechia" data-date="25 Jan" data-trip="../20260121KREU/#vltava"><img src="2026-travel/s/prague.avif" srcset="2026-travel/s/prague.avif 920w, 2026-travel/prague.avif 2050w" sizes="(max-width: 700px) 100vw, 50vw" loading="lazy" decoding="async" alt="A curved embankment leads towards the stone arches of Charles Bridge on the Vltava"></button><figcaption><a class="journal" href="../20260121KREU/#vltava">Prague, Czechia<span aria-hidden="true">↗</span></a><small>25 Jan · 14:55:44</small></figcaption></figure><figure><button type="button" class="pic vernazza" data-full="2026-travel/vernazza.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Vernazza, Italy" data-place="Vernazza, Italy" data-date="26 Jan" data-trip="../20260121KREU/#vernazza"><img src="2026-travel/s/vernazza.avif" srcset="2026-travel/s/vernazza.avif 920w, 2026-travel/vernazza.avif 2050w" sizes="(max-width: 700px) 100vw, 50vw" loading="lazy" decoding="async" alt="The tower and sunlit rooftops of Vernazza above the blue Ligurian Sea"></button><figcaption><a class="journal" href="../20260121KREU/#vernazza">Vernazza, Italy<span aria-hidden="true">↗</span></a><small>26 Jan · 15:00:05</small></figcaption></figure></div>
 </section>
@@ -969,7 +1079,7 @@ html:not(.reader) .add-years{display:none}
 </footer>
 </div>
 </section>
-<section class="page supper" id="6" aria-label="6 of 14. A year in noodles" data-name="A year in noodles">
+<section class="page supper dark" id="6" aria-label="6 of 14. A year in noodles" data-name="A year in noodles">
 <div class="table-book">
 <header><div class="eyebrow">Six cities · Six dishes</div><h2>A year in <em>noodles</em></h2></header>
 <div class="order" role="group" aria-label="Choose a city">
@@ -1002,7 +1112,7 @@ html:not(.reader) .add-years{display:none}
 </div></div></section>
 <section class="page spread mosaic" id="7" aria-label="7 of 14. Ten Saturdays in a row" data-name="Ten Saturdays in a row">
 
-<header><div class="eyebrow">20 June — 22 August</div><h2>Ten Saturdays in a row</h2>
+<header><div class="eyebrow">20 June — 22 August</div><h2>Ten Saturdays <em>in a row</em></h2>
 <p>For ten weeks I could tell my Saturdays apart by their silhouettes, from a mammoth’s curved tusks in Inner Mongolia to the stone sentries of Gongyi.</p></header>
 <div class="tiles"><figure><button type="button" class="pic mammoth" data-full="2026-travel/mammoth.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Zhalainuoer, China" data-place="Zhalainuoer, China" data-date="20 Jun" data-trip="../20260616CN/#zhalainuoer-museum"><img src="2026-travel/s/mammoth.avif"  loading="lazy" decoding="async" alt="The curving tusks of a mammoth skeleton in Zhalainuoer Museum"></button><figcaption><small>20 Jun</small><a class="journal" href="../20260616CN/#zhalainuoer-museum">Zhalainuoer<span aria-hidden="true">↗</span></a></figcaption></figure>
 <figure><button type="button" class="pic carving" data-full="2026-travel/carving.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Dongyang, China" data-place="Dongyang, China" data-date="27 Jun" data-trip="../20260627CN/#luzhai"><img src="2026-travel/s/carving.avif"  loading="lazy" decoding="async" alt="Detail of a carved wooden panel at the Luzhai residential complex"></button><figcaption><small>27 Jun</small><a class="journal" href="../20260627CN/#luzhai">Dongyang<span aria-hidden="true">↗</span></a></figcaption></figure>
@@ -1036,16 +1146,16 @@ html:not(.reader) .add-years{display:none}
 </div></section>
 <section class="page spread lake" id="10" aria-label="10 of 14. One lake, three sides" data-name="One lake, three sides">
 
-<header><div class="eyebrow">Changbai Mountain, China &nbsp; / &nbsp; 29 Sep – 12 Oct</div><h2>One lake, three sides</h2>
-<p>Thirteen days from the north rim of Heaven Lake to the south. I took the long way round, past the minarets of Khiva and the snow on the western rim.</p></header>
-<div class="frames"><figure><button type="button" class="pic north" data-full="2026-travel/north.avif?v=2" aria-haspopup="dialog" aria-label="Enlarge photograph of North rim, Changbai Mountain" data-place="North rim, Changbai Mountain" data-date="29 Sep" data-trip="../20260927CN/#north-slope"><img src="2026-travel/s/north.avif?v=2" srcset="2026-travel/s/north.avif?v=2 1000w, 2026-travel/north.avif?v=2 3779w" sizes="(max-aspect-ratio: 11/10) 45vw, 24vw" loading="lazy" decoding="async" alt="Sunlight across Heaven Lake and the broad arc of the crater walls seen from the northern rim"></button><figcaption><a class="journal" href="../20260927CN/#north-slope">North rim<span aria-hidden="true">↗</span></a><small>29 Sep</small></figcaption></figure><figure><button type="button" class="pic khiva" data-full="2026-travel/khiva.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Khiva, Uzbekistan" data-place="Khiva, Uzbekistan" data-date="6 Oct" data-trip="../20261003UZ/#islam-khodja"><img src="2026-travel/s/khiva.avif" srcset="2026-travel/s/khiva.avif 920w, 2026-travel/khiva.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="The Islam Khodja Minaret above a tiled dome at dusk"></button><figcaption><a class="journal" href="../20261003UZ/#islam-khodja">Khiva, Uzbekistan<span aria-hidden="true">↗</span></a><small>6 Oct</small></figcaption></figure><figure><button type="button" class="pic west" data-full="2026-travel/west.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of West rim, Changbai Mountain" data-place="West rim, Changbai Mountain" data-date="11 Oct" data-trip="../20261010CN/#west-slope"><img src="2026-travel/s/west.avif" srcset="2026-travel/s/west.avif 920w, 2026-travel/west.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="Snow in the foreground on the western rim of Heaven Lake"></button><figcaption><a class="journal" href="../20261010CN/#west-slope">West rim<span aria-hidden="true">↗</span></a><small>11 Oct</small></figcaption></figure><figure><button type="button" class="pic south" data-full="2026-travel/south.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of South rim, Changbai Mountain" data-place="South rim, Changbai Mountain" data-date="12 Oct" data-trip="../20261010CN/#south-slope"><img src="2026-travel/s/south.avif" srcset="2026-travel/s/south.avif 920w, 2026-travel/south.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="The oval of Heaven Lake from the south with a broad blue sky"></button><figcaption><a class="journal" href="../20261010CN/#south-slope">South rim<span aria-hidden="true">↗</span></a><small>12 Oct</small></figcaption></figure></div>
+<header><div class="eyebrow">Changbai Mountain, China &nbsp; / &nbsp; 29 Sep – 12 Oct</div><h2>One lake, <em>three sides</em></h2>
+<p>From the north rim of Heaven Lake, the southern ridge was a thin blue line. Thirteen days later, I stood on it and looked back.</p></header>
+<div class="frames"><figure><button type="button" class="pic north" data-full="2026-travel/north.avif?v=2" aria-haspopup="dialog" aria-label="Enlarge photograph of North rim, Changbai Mountain" data-place="North rim, Changbai Mountain" data-date="29 Sep" data-trip="../20260927CN/#north-slope"><img src="2026-travel/s/north.avif?v=2" srcset="2026-travel/s/north.avif?v=2 1000w, 2026-travel/north.avif?v=2 3779w" sizes="(max-aspect-ratio: 9/10) 60vw, 31vw" loading="lazy" decoding="async" alt="Sunlight across Heaven Lake and the broad arc of the crater walls seen from the northern rim"></button><figcaption><a class="journal" href="../20260927CN/#north-slope">North rim<span aria-hidden="true">↗</span></a><small>29 Sep</small></figcaption></figure><figure><button type="button" class="pic west" data-full="2026-travel/west.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of West rim, Changbai Mountain" data-place="West rim, Changbai Mountain" data-date="11 Oct" data-trip="../20261010CN/#west-slope"><img src="2026-travel/s/west.avif" srcset="2026-travel/s/west.avif 920w, 2026-travel/west.avif 1800w" sizes="(max-aspect-ratio: 9/10) 60vw, 31vw" loading="lazy" decoding="async" alt="Snow in the foreground on the western rim of Heaven Lake"></button><figcaption><a class="journal" href="../20261010CN/#west-slope">West rim<span aria-hidden="true">↗</span></a><small>11 Oct</small></figcaption></figure><figure><button type="button" class="pic south" data-full="2026-travel/south.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of South rim, Changbai Mountain" data-place="South rim, Changbai Mountain" data-date="12 Oct" data-trip="../20261010CN/#south-slope"><img src="2026-travel/s/south.avif" srcset="2026-travel/s/south.avif 920w, 2026-travel/south.avif 1800w" sizes="(max-aspect-ratio: 9/10) 60vw, 31vw" loading="lazy" decoding="async" alt="The oval of Heaven Lake from the south with a broad blue sky"></button><figcaption><a class="journal" href="../20261010CN/#south-slope">South rim<span aria-hidden="true">↗</span></a><small>12 Oct</small></figcaption></figure></div>
 
 </section>
-<section class="page spread autumn" id="11" aria-label="11 of 14. A long autumn" data-name="A long autumn">
+<section class="page spread autumn dark" id="11" aria-label="11 of 14. A long autumn" data-name="A long autumn">
 
-<header><div class="eyebrow">21 September — 1 December</div><h2>A long autumn</h2>
+<header><div class="eyebrow">21 September — 1 December</div><h2>A long <em>autumn</em></h2>
 <p>For once I kept pace with autumn. I caught its first hint of yellow at Moon Bay, its gold in Zepu and, in December, its last blaze of red in Kirishima.</p></header>
-<div class="frames"><figure><button type="button" class="pic kanas" data-full="2026-travel/kanas.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Kanas, China" data-place="Kanas, China" data-date="21 Sep" data-trip="../20260918CN/#moon-bay"><img src="2026-travel/s/kanas.avif" srcset="2026-travel/s/kanas.avif 920w, 2026-travel/kanas.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="A turquoise bend in the river at Moon Bay among the first yellow trees"></button><figcaption><a class="journal" href="../20260918CN/#moon-bay">Kanas, China<span aria-hidden="true">↗</span></a><small>21 Sep</small></figcaption></figure><figure><button type="button" class="pic zepu" data-full="2026-travel/zepu.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Zepu, China" data-place="Zepu, China" data-date="19 Oct" data-trip="../20261018CN/#jinhuyang"><img src="2026-travel/s/zepu.avif" srcset="2026-travel/s/zepu.avif 920w, 2026-travel/zepu.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="Golden poplars mirrored in a narrow channel of water"></button><figcaption><a class="journal" href="../20261018CN/#jinhuyang">Zepu, China<span aria-hidden="true">↗</span></a><small>19 Oct</small></figcaption></figure><figure><button type="button" class="pic kirishima" data-full="2026-travel/kirishima.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Kirishima, Japan" data-place="Kirishima, Japan" data-date="1 Dec" data-trip="../20261126JP/#kirishima-highlands"><img src="2026-travel/s/kirishima.avif" srcset="2026-travel/s/kirishima.avif 920w, 2026-travel/kirishima.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="A mountain framed by red maple leaves and dark branches"></button><figcaption><a class="journal" href="../20261126JP/#kirishima-highlands">Kirishima, Japan<span aria-hidden="true">↗</span></a><small>1 Dec</small></figcaption></figure></div>
+<div class="frames"><figure><button type="button" class="pic kanas" data-full="2026-travel/kanas.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Kanas, China" data-place="Kanas, China" data-date="21 Sep" data-trip="../20260918CN/#moon-bay"><img src="2026-travel/s/kanas.avif" srcset="2026-travel/s/kanas.avif 920w, 2026-travel/kanas.avif 1800w" sizes="(max-width: 700px) 66vw, 44vw" loading="lazy" decoding="async" alt="A turquoise bend in the river at Moon Bay among the first yellow trees"></button><figcaption><a class="journal" href="../20260918CN/#moon-bay">Kanas, China<span aria-hidden="true">↗</span></a><small>21 Sep</small></figcaption></figure><figure><button type="button" class="pic zepu" data-full="2026-travel/zepu.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Zepu, China" data-place="Zepu, China" data-date="19 Oct" data-trip="../20261018CN/#jinhuyang"><img src="2026-travel/s/zepu.avif" srcset="2026-travel/s/zepu.avif 920w, 2026-travel/zepu.avif 1800w" sizes="(max-width: 700px) 66vw, 44vw" loading="lazy" decoding="async" alt="Golden poplars mirrored in a narrow channel of water"></button><figcaption><a class="journal" href="../20261018CN/#jinhuyang">Zepu, China<span aria-hidden="true">↗</span></a><small>19 Oct</small></figcaption></figure><figure><button type="button" class="pic kirishima" data-full="2026-travel/kirishima.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Kirishima, Japan" data-place="Kirishima, Japan" data-date="1 Dec" data-trip="../20261126JP/#kirishima-highlands"><img src="2026-travel/s/kirishima.avif" srcset="2026-travel/s/kirishima.avif 920w, 2026-travel/kirishima.avif 1800w" sizes="(max-width: 700px) 66vw, 44vw" loading="lazy" decoding="async" alt="A mountain framed by red maple leaves and dark branches"></button><figcaption><a class="journal" href="../20261126JP/#kirishima-highlands">Kirishima, Japan<span aria-hidden="true">↗</span></a><small>1 Dec</small></figcaption></figure></div>
 </section>
 <section class="page residence" id="12" aria-label="12 of 14. The house came last" data-name="The house came last">
 <div class="history-book">
@@ -1060,7 +1170,7 @@ html:not(.reader) .add-years{display:none}
 <div class="in-may"><figure><button type="button" class="pic headquarters" data-full="2026-travel/headquarters.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Guangzhou, China" data-place="Guangzhou, China" data-date="9 May" data-trip="../20260507CN/#headquarters"><img src="2026-travel/s/headquarters.avif" srcset="2026-travel/s/headquarters.avif 1120w, 2026-travel/headquarters.avif 3759w" sizes="(orientation: portrait) 40vw, 20vw" loading="lazy" decoding="async" alt="Palm trees in front of the arched verandas of Sun Yat-sen’s former headquarters"></button><figcaption><a class="journal" href="../20260507CN/#headquarters"><span class="just-2026">Guangzhou</span><span class="past-copy">Headquarters</span><span aria-hidden="true">↗</span></a><small><span class="past-copy city">Guangzhou</span>9 May<span class="past-copy"> 2026</span></small></figcaption></figure><figure><button type="button" class="pic memorial" data-full="2026-travel/memorial.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Wuzhou, China" data-place="Wuzhou, China" data-date="10 May" data-trip="../20260507CN/#wuzhou-memorial"><img src="2026-travel/s/memorial.avif" srcset="2026-travel/s/memorial.avif 1120w, 2026-travel/memorial.avif 5573w" sizes="(orientation: portrait) 40vw, 20vw" loading="lazy" decoding="async" alt="Rows of empty seats facing the stage in the Sun Yat-sen Memorial Hall"></button><figcaption><a class="journal" href="../20260507CN/#wuzhou-memorial"><span class="just-2026">Wuzhou</span><span class="past-copy">Memorial Hall</span><span aria-hidden="true">↗</span></a><small><span class="past-copy city">Wuzhou</span>10 May<span class="past-copy"> 2026</span></small></figcaption></figure></div>
 <figure><button type="button" class="pic cuiheng" data-full="2026-travel/cuiheng.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Cuiheng, Zhongshan" data-place="Cuiheng, Zhongshan" data-date="23 Dec" data-trip="../20261219CN/#cuiheng"><img src="2026-travel/s/cuiheng.avif" srcset="2026-travel/s/cuiheng.avif 1120w, 2026-travel/cuiheng.avif 3680w" sizes="(orientation: portrait) 82vw, 47vw" loading="lazy" decoding="async" alt="Two storeys of red arches on Sun Yat-sen’s former home in Cuiheng"></button><figcaption><a class="journal" href="../20261219CN/#cuiheng"><span class="just-2026">Cuiheng, Zhongshan</span><span class="past-copy">Family Home</span><span aria-hidden="true">↗</span></a><small><span class="past-copy city">Cuiheng</span>23 Dec<span class="past-copy"> 2026</span></small></figcaption></figure>
 </div></section>
-<section class="page spread mosaic months" id="13" aria-label="13 of 14. Twelve months, twelve places" data-name="Twelve months, twelve places">
+<section class="page spread mosaic months dark" id="13" aria-label="13 of 14. Twelve months, twelve places" data-name="Twelve months, twelve places">
 
 <header><div class="eyebrow">Photo index &nbsp; / &nbsp; 2026</div><h2>Twelve months, twelve places</h2><p>Open a photograph for a closer look, or follow a place name to its travel journal.</p></header>
 <div class="tiles"><figure><button type="button" class="pic venice" data-full="2026-travel/venice.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Venice, Italy" data-place="Venice, Italy" data-date="24 Jan" data-trip="../20260121KREU/#accademia"><img src="2026-travel/s/venice.avif" loading="lazy" decoding="async" alt="A boat on a narrow canal between pink and ochre houses in Venice"></button><figcaption><small>Jan</small><a class="journal" href="../20260121KREU/#accademia">Venice<span aria-hidden="true">↗</span></a></figcaption></figure>
@@ -1088,7 +1198,7 @@ html:not(.reader) .add-years{display:none}
 </main>
 <nav class="bottom" aria-label="Turn pages">
 <span class="folio"><b></b> <span>/</span> 14</span>
-<div class="steps" data-previews="preview/2026-travel.webp?v=4"></div>
+<div class="steps" data-previews="preview/2026-travel.webp?v=5"></div>
 <div class="controls">
 <button class="up" aria-label="Previous page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></button>
 <button class="down" aria-label="Next page"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="forward" d="M12 3v18m-7-7 7 7 7-7"/><path class="restart" d="M4 9a8.5 8.5 0 1 1 .7 7.3M4 3.5V9h5.5"/></svg></button>
