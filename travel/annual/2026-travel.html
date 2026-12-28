@@ -963,9 +963,78 @@ html:not(.reader) .add-years{display:none}
   .autumn figure:nth-child(2) figcaption{text-align:right;justify-content:end}
   .autumn .frames figcaption{gap:.4em}
 }
-.months{background:#1b273b;color:#f6f5f0}
-.months .eyebrow,.months .tiles figcaption small{color:#eec389}
+/* Photo index · a year under the night sky */
+.months{
+  --gold:#ffcf88;--track:clamp(7px,.86vw,17px);
+  background:radial-gradient(ellipse at 86% 108%,#15455688,transparent 58%),
+    radial-gradient(ellipse at 12% 0%,#224464 0,transparent 54%),
+    linear-gradient(150deg,#12273b,#0d1b32 66%,#13263c);
+  color:#faf8f1
+}
+.months .sky{position:absolute;inset:0;pointer-events:none;z-index:-1;overflow:hidden}
+.months .sky svg{width:100%;height:100%;stroke:none;display:block}
+.months .eyebrow,.months .tiles figcaption small{color:var(--gold)}
 .months p{color:#d7e1ed}
+.months figure{position:relative}
+.almanac{
+  display:grid;grid-template-columns:repeat(7,1fr);grid-template-rows:repeat(7,1fr);
+  place-items:center;position:absolute;pointer-events:none;inset:0 0 0 auto;
+  font:400 11px/1 Arial,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:0;
+  color:#bcd1e2;text-align:center
+}
+.almanac span{position:relative;display:grid;place-items:center}
+.almanac .weekday{color:#87acbf;font-size:.81em;letter-spacing:.04em}
+.almanac .exposed{isolation:isolate;color:#142335;font-weight:700}
+.almanac .exposed::before{
+  content:"";border-radius:50%;position:absolute;width:1.55em;aspect-ratio:1;
+  background:var(--gold);z-index:-1;box-shadow:0 0 .82em #ffbf663d
+}
+.months .tiles figcaption small{font-weight:600;letter-spacing:.07em;text-transform:uppercase}
+@media (min-width:1000px) and (min-height:685px) and (min-aspect-ratio:11/10),
+       (min-width:900px) and (min-height:1000px) and (max-aspect-ratio:11/10){
+  .months figure{--cal-width:min(43%,16.6vh,225px)}
+  .months .pic{width:calc(100% - var(--cal-width) - var(--track))}
+  .almanac{width:var(--cal-width);height:min(14.2vh,12vw);font-size:clamp(9px,min(.82vw,1.34vh),18px)}
+  .months figcaption{border-bottom:1px solid #adcede40;padding-bottom:.6vh}
+  .months .tiles{row-gap:1.15vh}
+}
+@media (max-aspect-ratio:11/10) and (min-width:900px) and (min-height:1000px){
+  .almanac{height:10.1vh;font-size:min(1vw,1vh)}
+}
+@media (max-height:720px) and (orientation:landscape) and (min-height:685px){
+  .almanac{height:13vh}
+  .months figcaption{padding-bottom:.25vh}
+}
+@media (width < 900px), (height < 685px), (max-aspect-ratio:11/10) and (height < 1000px),
+       (min-aspect-ratio:11/10) and (width < 1000px){
+  .months .tiles figcaption{display:grid;grid-template-columns:auto 1fr;gap:2px 6px;align-items:center}
+  .months .tiles .journal{grid-column:1/-1}
+  .almanac{position:static;grid-template-rows:1fr;grid-column:2;grid-row:1;width:100%;max-width:145px;font-size:clamp(9px,2.25vw,11px)}
+  .almanac span:not(.week){display:none}
+  .almanac .exposed::before{width:1.45em}
+}
+@media (max-width:510px),(max-height:650px) and (orientation:landscape),(min-width:701px) and (max-aspect-ratio:11/10) and (max-height:940px){
+  .almanac{grid-template-columns:repeat(7,minmax(0,1fr));font-size:10px;justify-self:center;width:calc(100% - 8px)}
+  .almanac span.week:not(.exposed){font-size:0;width:3px;height:3px;background:#a5c1d9;border-radius:50%}
+  .almanac span.week:empty{opacity:.3}
+  .almanac .exposed::before{width:1.55em}
+  .months .tiles figcaption{gap:4px 7px}
+}
+@media (max-width:360px) and (orientation:portrait){
+  .months .tiles figcaption{font-size:13px}
+}
+@media (max-height:650px) and (orientation:landscape),(min-width:701px) and (max-aspect-ratio:11/10) and (max-height:940px){
+  .months .tiles figcaption{display:flex;align-items:baseline;gap:6px}
+  .months .tiles figcaption small::before{content:attr(data-day) " "}
+  .almanac{display:none}
+}
+@media (max-height:415px) and (orientation:landscape){
+  .months .tiles figcaption small::before{content:none}
+}
+@media (min-aspect-ratio:3/2){
+  .residence .vintage img{object-position:50% calc(29% - 6.8vh)}
+}
+
 @media (min-width:701px) and (min-aspect-ratio:9/10) and (max-aspect-ratio:11/10){
   .numbers{padding-inline:var(--side);grid-template-columns:52% 43%;gap:5%}
   .numbers .aside .pic{height:min(53vh,54vw)}
@@ -981,7 +1050,7 @@ html:not(.reader) .add-years{display:none}
   .residence:not(.with-past) .in-may{column-gap:1.55vw}
 }
 
-/* A group portrait at Sun Yat-sen's inauguration, Guangzhou, 5 May 1921.
+/* A group portrait after Sun Yat-sen's inauguration, Nanjing, 1 Jan 1912.
    Keep the scan independent of the travel photographs and their chronology. */
 .history-tools{display:flex;align-items:center;justify-content:space-between;gap:4px}
 .residence .vintage{
@@ -992,7 +1061,7 @@ html:not(.reader) .add-years{display:none}
 .vintage:hover,.vintage:focus-visible{color:#4b2514;text-decoration:underline;text-underline-offset:.2em}
 .vintage img{
   position:absolute;z-index:-1;pointer-events:none;inset:0;
-  object-fit:cover;object-position:50% 52%;width:100%;height:53%;
+  object-fit:cover;object-position:50% 34%;width:100%;height:53%;
   filter:sepia(.7);mix-blend-mode:multiply;opacity:.29;
   mask-image:linear-gradient(#0007,#000 24%,#000b 49%,transparent 99%),
              linear-gradient(to right,#000a,#0005 14%,#0004 28%,#000 51%);
@@ -1001,7 +1070,7 @@ html:not(.reader) .add-years{display:none}
 .with-past .vintage img{opacity:.17}
 @media (max-aspect-ratio:9/10),(max-width:700px) and (orientation:portrait){
   .vintage img{
-    height:min(31%,45vw);object-position:center 85%;
+    height:min(31%,45vw);object-position:center top;
     mask-image:linear-gradient(#0006,#000c 21%,#0004 61%,transparent)
   }
 }
@@ -1206,10 +1275,10 @@ html:not(.reader) .vintage{display:none}
 <p>May took me from Sun Yat-sen’s 1917 headquarters in Guangzhou to Wuzhou’s 1930 memorial hall.</p>
 <p>Only in December did I reach his front door, under the red arches of his family’s 1892 home.</p>
 <div class="history-tools"><button type="button" class="add-years" aria-controls="earlier-visits" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16"/><path class="just-2026" d="M12 4v16"/></svg><span class="just-2026">Add 2022 &amp; 2024</span><span class="past-copy">2026 only</span></button>
-<button class="vintage" type="button" aria-label="View the photograph of Sun Yat-sen’s inauguration in Guangzhou, 5 May 1921" aria-haspopup="dialog" data-source="https://commons.wikimedia.org/wiki/File:1921年5月5日，孙中山在广州就任非常大总统时合影。.jpg" data-place="Sun Yat-sen’s inauguration, Guangzhou" data-date="5 May 1921">
-<img loading="lazy" decoding="async" src="2026-travel/sun-1921.jpg" alt="Group portrait at Sun Yat-sen’s inauguration in Guangzhou in 1921">
+<button class="vintage" type="button" aria-label="View Sun Yat-sen with the presidential staff in Nanjing, 1 January 1912" aria-haspopup="dialog" data-source="https://commons.wikimedia.org/wiki/File:1912年1月1日，孙中山就职中华民国临时大总统后与总统府职员合影.jpg" data-place="Sun Yat-sen after his inauguration, Nanjing" data-date="1 Jan 1912">
+<img loading="lazy" decoding="async" src="2026-travel/sun-1912.jpg" alt="Sun Yat-sen with the presidential staff after his inauguration in Nanjing, January 1912">
 <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="1"/><circle cx="8" cy="9.5" r="1.5"/><path d="m3 17 4-4 3 3 5-6 7 8"/></svg>
-<span>1921<span class="photo-word"> photograph</span></span></button></div></header>
+<span>1912<span class="photo-word"> photograph</span></span></button></div></header>
 <div id="earlier-visits" hidden>
 <figure><button type="button" class="pic hall" data-full="2026-travel/guangzhou-2022.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Sun Yat-sen Memorial Hall, Guangzhou" data-place="Sun Yat-sen Memorial Hall, Guangzhou" data-date="10 Jan 2022"><img src="2026-travel/s/guangzhou-2022.avif" srcset="2026-travel/s/guangzhou-2022.avif 1280w, 2026-travel/guangzhou-2022.avif 4000w" sizes="(orientation: portrait) 56vw, 37vw" width="4000" height="1800" loading="lazy" decoding="async" alt="Sun Yat-sen’s statue framed by the blue roofs of the memorial hall in Guangzhou"></button><figcaption><span>Memorial Hall</span><small>Guangzhou <span aria-hidden="true">·</span> <time datetime="2022-01-10">10 Jan 2022</time></small></figcaption></figure>
 <figure><button type="button" class="pic tomb" data-full="2026-travel/nanjing.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Sun Yat-sen Mausoleum, Nanjing" data-place="Sun Yat-sen Mausoleum, Nanjing" data-date="26 Sep 2024"><img src="2026-travel/s/nanjing.avif" srcset="2026-travel/s/nanjing.avif 1280w, 2026-travel/nanjing.avif 4032w" sizes="(orientation: portrait) 34vw, 22vw" width="4032" height="3024" loading="lazy" decoding="async" alt="The blue-tiled sacrificial hall of Sun Yat-sen Mausoleum at the top of the steps in Nanjing"></button><figcaption><span>Mausoleum</span><small>Nanjing <span aria-hidden="true">·</span> <time datetime="2024-09-26">26 Sep 2024</time></small></figcaption></figure>
@@ -1217,7 +1286,26 @@ html:not(.reader) .vintage{display:none}
 <div class="in-may"><figure><button type="button" class="pic headquarters" data-full="2026-travel/headquarters.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Guangzhou, China" data-place="Guangzhou, China" data-date="9 May" data-trip="../20260507CN/#headquarters"><img src="2026-travel/s/headquarters.avif" srcset="2026-travel/s/headquarters.avif 1120w, 2026-travel/headquarters.avif 3759w" sizes="(orientation: portrait) 40vw, 20vw" loading="lazy" decoding="async" alt="Palm trees in front of the arched verandas of Sun Yat-sen’s former headquarters"></button><figcaption><a class="journal" href="../20260507CN/#headquarters"><span class="just-2026">Guangzhou</span><span class="past-copy">Headquarters</span><span aria-hidden="true">↗</span></a><small><span class="past-copy city">Guangzhou</span>9 May<span class="past-copy"> 2026</span></small></figcaption></figure><figure><button type="button" class="pic memorial" data-full="2026-travel/memorial.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Wuzhou, China" data-place="Wuzhou, China" data-date="10 May" data-trip="../20260507CN/#wuzhou-memorial"><img src="2026-travel/s/memorial.avif" srcset="2026-travel/s/memorial.avif 1120w, 2026-travel/memorial.avif 5573w" sizes="(orientation: portrait) 40vw, 20vw" loading="lazy" decoding="async" alt="Rows of empty seats facing the stage in the Sun Yat-sen Memorial Hall"></button><figcaption><a class="journal" href="../20260507CN/#wuzhou-memorial"><span class="just-2026">Wuzhou</span><span class="past-copy">Memorial Hall</span><span aria-hidden="true">↗</span></a><small><span class="past-copy city">Wuzhou</span>10 May<span class="past-copy"> 2026</span></small></figcaption></figure></div>
 <figure><button type="button" class="pic cuiheng" data-full="2026-travel/cuiheng.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Cuiheng, Zhongshan" data-place="Cuiheng, Zhongshan" data-date="23 Dec" data-trip="../20261219CN/#cuiheng"><img src="2026-travel/s/cuiheng.avif" srcset="2026-travel/s/cuiheng.avif 1120w, 2026-travel/cuiheng.avif 3680w" sizes="(orientation: portrait) 82vw, 47vw" loading="lazy" decoding="async" alt="Two storeys of red arches on Sun Yat-sen’s former home in Cuiheng"></button><figcaption><a class="journal" href="../20261219CN/#cuiheng"><span class="just-2026">Cuiheng, Zhongshan</span><span class="past-copy">Family Home</span><span aria-hidden="true">↗</span></a><small><span class="past-copy city">Cuiheng</span>23 Dec<span class="past-copy"> 2026</span></small></figcaption></figure>
 </div></section>
-<section class="page spread mosaic months dark" id="13" aria-label="13 of 14. Twelve months, twelve places" data-name="Twelve months, twelve places">
+<section class="page spread mosaic months dark" id="13" aria-label="13 of 14. Twelve months, twelve places" data-name="Twelve months, twelve places"><div class="sky" aria-hidden="true">
+<svg viewBox="0 0 1600 900" preserveAspectRatio="none">
+<defs>
+<pattern id="stars" width="347" height="257" patternUnits="userSpaceOnUse" fill="#dbedff">
+<circle cx="23" cy="147" r="1"/><circle cx="85" cy="185" r=".8"/><circle cx="227" cy="57" r="1.25"/><circle cx="122" cy="40" r=".7"/><circle cx="281" cy="216" r="1"/><circle cx="168" cy="113" r=".7"/><circle cx="274" cy="133" r=".8"/><circle cx="88" cy="246" r=".8"/><circle cx="341" cy="19" r="1"/>
+</pattern>
+<path id="pole" d="M0-9 1.4-1.6 8 0 1.4 1.6 0 9-1.4 1.6-8 0-1.4-1.6Z" fill="#ffda99"/>
+</defs>
+<rect width="100%" height="100%" fill="url(#stars)" opacity=".42"/>
+<g fill="none" stroke="#90cde6" stroke-width="1">
+<path d="M-50 312Q260 -54 919 -72M788 995Q1394 946 1690 545" opacity=".23"/>
+<path d="M-50 321Q260 -45 919 -63M788 986Q1394 937 1690 536" opacity=".28" stroke-width="5" stroke-dasharray="1 13"/>
+<path d="M-30 143Q161 10 406 -24M1262 940Q1477 875 1620 759" opacity=".25"/>
+<path d="M-100 560Q720 -273 1640 169M-90 719Q758 1152 1660 348" opacity=".12"/>
+<path d="M1080 -40Q1380 6 1695 390M-40 543Q189 873 660 947" opacity=".24"/>
+</g>
+<use href="#pole" x="195" y="106"/><use href="#pole" x="1350" y="75"/>
+<use href="#pole" x="363" y="854"/><use href="#pole" x="1420" y="812"/>
+</svg>
+</div>
 
 <header><div class="eyebrow">Photo index &nbsp; / &nbsp; 2026</div><h2>Twelve months, twelve places</h2><p>Open a photograph for a closer look, or follow a place name to its travel journal.</p></header>
 <div class="tiles"><figure><button type="button" class="pic venice" data-full="2026-travel/venice.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Venice, Italy" data-place="Venice, Italy" data-date="24 Jan" data-trip="../20260121KREU/#accademia"><img src="2026-travel/s/venice.avif" loading="lazy" decoding="async" alt="A boat on a narrow canal between pink and ochre houses in Venice"></button><figcaption><small>Jan</small><a class="journal" href="../20260121KREU/#accademia">Venice<span aria-hidden="true">↗</span></a></figcaption></figure>
@@ -1245,7 +1333,7 @@ html:not(.reader) .vintage{display:none}
 </main>
 <nav class="bottom" aria-label="Turn pages">
 <span class="folio"><b></b> <span>/</span> 14</span>
-<div class="steps" data-previews="preview/2026-travel.webp?v=8"></div>
+<div class="steps" data-previews="preview/2026-travel.webp?v=9"></div>
 <div class="controls">
 <button class="up" aria-label="Previous page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></button>
 <button class="down" aria-label="Next page"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="forward" d="M12 3v18m-7-7 7 7 7-7"/><path class="restart" d="M4 9a8.5 8.5 0 1 1 .7 7.3M4 3.5V9h5.5"/></svg></button>
@@ -1366,6 +1454,33 @@ html:not(.reader) .vintage{display:none}
     orders.forEach((item, k) => item.setAttribute('aria-pressed',String(i===k)));
     dishes.forEach((dish, k) => dish.classList.toggle('served',i===k));
   });
+// The calendar is part of the background. Derive dates from the photographs.
+  const indexPage = one('.months');
+  indexPage.querySelectorAll('figure').forEach((frame, month) => {
+    const shot = parseInt(frame.querySelector('.pic').dataset.date, 10);
+    const start = (new Date(Date.UTC(2026, month, 1)).getUTCDay() + 6) % 7;
+    const days = new Date(Date.UTC(2026, month + 1, 0)).getUTCDate();
+    const calendar = document.createElement('span');
+    calendar.className = 'almanac';
+    calendar.setAttribute('aria-hidden', 'true');
+    const monday = Math.floor((start + shot - 1) / 7) * 7;
+    const cell = (text, style) => {
+      const item = document.createElement('span');
+      item.className = style;
+      item.textContent = text;
+      calendar.append(item);
+    };
+    for (const letter of 'MTWTFSS') cell(letter, 'weekday');
+    for (let i=0; i<42; i++) {
+      const day = i + 1 - start;
+      const week = i >= monday && i < monday + 7 ? 'week' : '';
+      cell(day > 0 && day <= days ? day : '', day === shot ? 'week exposed' : week);
+    }
+    const label = frame.querySelector('small');
+    label.dataset.day = shot;
+    label.after(calendar);
+  });
+
   const last = pages.length - 1;
   let active = -1, photo = 0, group = [], scrollSum = 0, trailing = 0, blockUntil = 0;
   let openFrom, loadId = 0;
