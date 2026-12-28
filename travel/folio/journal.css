@@ -341,8 +341,9 @@ html.in-viewer{overflow:hidden;overscroll-behavior:none}
 }
 /* Keep short illustrated notes beside their photographs on wider pages. */
 .classic .book .aside-row{align-items:center;margin:clamp(26px,3.65vw,38px) auto}
-.classic .book .aside-row.count-1{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(24px,4vw,48px)}
-.classic .book .aside-row.count-2{grid-template-columns:repeat(3,minmax(0,1fr))}
+/* Use the outer tracks of the photo grid for a note and one photograph. */
+.classic .book .aside-row.count-1>.frame,.essay .book .aside-row.enroute.count-1>.frame{grid-column:3}
+.essay .book .aside-row.enroute.count-1>.journey{grid-column:1;margin:0;text-wrap:balance}
 .classic .book .aside-row :is(.legend,.journey){grid-column:auto;min-width:0;margin:0;padding:0;justify-content:center;text-wrap:balance}
 .classic .book .aside-row.count-2 :is(.legend,.journey){padding-right:clamp(6px,1vw,12px)}
 .classic .book .aside-row.count-2 .journey{justify-content:flex-start}
@@ -356,7 +357,9 @@ html.in-viewer{overflow:hidden;overscroll-behavior:none}
 .chapter-label .local-name{font:400 13px/1.45 var(--sans);letter-spacing:.045em}
 @media(max-width:650px){
  .classic .book .aside-row{row-gap:clamp(9px,1.2vw,13px)}
- .classic .book .aside-row.count-1{grid-template-columns:1fr;width:min(72%,400px)}
+ .classic .book .aside-row.count-1,.essay .book .aside-row.enroute.count-1{grid-template-columns:1fr;width:min(72%,400px);margin-inline:auto}
+ .classic .book .aside-row.count-1>.frame,.essay .book .aside-row.enroute.count-1>.frame{grid-column:1}
+ .essay .book .aside-row.enroute.count-1>.journey{justify-content:center}
  .classic .book .aside-row.count-2{grid-template-columns:repeat(2,minmax(0,1fr));width:100%}
  .classic .book .aside-row :is(.legend,.journey),.classic .book .aside-row.count-2 :is(.legend,.journey){grid-column:1/-1;padding-right:0;justify-content:center}
  .classic .book .aside-row.count-1 .journey span{max-width:none}
