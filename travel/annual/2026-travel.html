@@ -223,6 +223,7 @@ header p{margin-top:clamp(9px,1.75vh,24px)}
 .lake figcaption{display:grid;gap:.18em}
 .end header{align-self:flex-end;width:42vw;max-width:830px;text-align:center;margin-bottom:2vh}
 .end p{margin:1.15em auto 0;max-width:41ch;text-wrap:balance}
+@media (min-height:570px){.end p span{display:block;text-wrap:balance;margin-top:.32em}}
 .end>.pic img{object-position:34% 50%}
 .end>.pic:after{background:linear-gradient(90deg,transparent 24%,#09283924 40%,#0723339c 68%,#08233980),linear-gradient(0deg,#061f35a8,transparent 29%,transparent 77%,#0a2b4585)}
 .outlinks{margin-top:4vh;display:flex;justify-content:center;gap:2.4em;font-size:clamp(11px,.86vw,17px);letter-spacing:.06em}
@@ -408,7 +409,8 @@ html:not(.reader) .bottom{display:none}
   .spread .pic{height:36vh}
   .spread .tiles .pic{height:14vh}
   .spread.months .pic{height:9vh}
-  .spread.lake .frames{max-width:115vh}
+  .spread.lake .frames{max-width:120vh}
+  .spread.mosaic:not(.months) .tiles figcaption{font-size:11px;gap:2px}
   .stats{gap:1.55vw;font-size:10px}
 }
 @media(min-width:701px) and (max-aspect-ratio:11/10){
@@ -826,7 +828,7 @@ html:not(.reader) .add-years{display:none}
 @media(max-aspect-ratio:9/10),(orientation:portrait) and (max-width:700px){
  .residence .add-years{font-size:clamp(10px,1.6cqh,13px);min-height:clamp(30px,5.6cqh,45px);margin:1cqh 0 0}
  .residence:not(.with-past) .history-book{width:min(100%,50cqh)}
- .residence.with-past .history-book{--g:min(2.4vw,16px);width:min(100%,47cqh);grid-template-columns:repeat(2,minmax(0,1fr));gap:1.6cqh var(--g)}
+ .residence.with-past .history-book{--g:min(2.4vw,16px);width:min(100%,46cqh);grid-template-columns:repeat(2,minmax(0,1fr));gap:1.6cqh var(--g)}
  .with-past .history-book header{grid-column:1/-1;padding-right:0}
  .residence.with-past h2{font-size:clamp(24px,min(7.7vw,5.3cqh),50px);margin-bottom:1.1cqh}
  .residence.with-past p{display:inline;margin:0;font-size:clamp(13px,min(3.55vw,2.25cqh),20px);line-height:1.35}
@@ -838,6 +840,7 @@ html:not(.reader) .add-years{display:none}
 }
 @media(orientation:portrait) and (min-width:540px) and (max-aspect-ratio:9/10){
  .residence:not(.with-past) .history-book{width:min(100%,47.5cqh)}
+ .residence:not(.with-past) h2{font-size:min(7.7vw,5cqh)}
 }
 @media(orientation:portrait) and (max-height:655px){
  .residence:not(.with-past) .history-book{width:min(100%,45cqh)}
@@ -916,21 +919,21 @@ html:not(.reader) .add-years{display:none}
 <div class="row"><span>Dec</span><span class="dots" aria-hidden="true"><i class="yes"></i><i class="yes"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="yes"></i><i class="yes"></i><i class="yes"></i><i class="yes"></i><i class="yes"></i><i class="yes"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><b>8</b></div>
 </div>
 <div class="legend"><span><i class="yes"></i>With photos</span><span><i class="away"></i>Other trip days</span><span><i></i>Outside trips</span></div>
-<p class="fine">I took 29 trips in China and 9 abroad. My journals cover 188 days, including departure and return dates. I found photos from 163 of those days.</p>
+<p class="fine">I took 29 trips in China and 9 abroad. Counting the days I left and came home, that’s 188 days on the road. My camera remembers 163 of them.</p>
 </div>
 <figure class="aside"><button type="button" class="pic bends" data-full="2026-travel/bends.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Morigele River, China" data-place="Morigele River, China" data-date="17 Jun" data-trip="../20260616CN/#morigele-river"><img src="2026-travel/s/bends.avif" srcset="2026-travel/s/bends.avif 1280w, 2026-travel/bends.avif 2440w" sizes="(max-width: 700px) 100vw, 48vw" loading="lazy" decoding="async" alt="The river looping through the green grasslands of Hulunbuir"></button><figcaption><a class="journal" href="../20260616CN/#morigele-river">Morigele River, China<span aria-hidden="true">↗</span></a><small>17 Jun</small></figcaption></figure>
 </section>
 <section class="page spread pair" id="3" aria-label="3 of 14. Almost exactly a day apart" data-name="Almost exactly a day apart">
 
 <header><div class="eyebrow">25 &amp; 26 January</div><h2>Almost exactly a day apart</h2>
-<p>In Prague, the Vltava was almost the same shade of grey as the sky. A day and four minutes later, I was looking down on Vernazza’s sunlit harbour.</p></header>
+<p>In Prague, the sky had emptied all its grey into the Vltava. A day and four minutes later, above the harbour at Vernazza, I found where all the blue had gone.</p></header>
 <div class="frames"><figure><button type="button" class="pic prague" data-full="2026-travel/prague.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Prague, Czechia" data-place="Prague, Czechia" data-date="25 Jan" data-trip="../20260121KREU/#vltava"><img src="2026-travel/s/prague.avif" srcset="2026-travel/s/prague.avif 920w, 2026-travel/prague.avif 2050w" sizes="(max-width: 700px) 100vw, 50vw" loading="lazy" decoding="async" alt="A curved embankment leads towards the stone arches of Charles Bridge on the Vltava"></button><figcaption><a class="journal" href="../20260121KREU/#vltava">Prague, Czechia<span aria-hidden="true">↗</span></a><small>25 Jan · 14:55:44</small></figcaption></figure><figure><button type="button" class="pic vernazza" data-full="2026-travel/vernazza.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Vernazza, Italy" data-place="Vernazza, Italy" data-date="26 Jan" data-trip="../20260121KREU/#vernazza"><img src="2026-travel/s/vernazza.avif" srcset="2026-travel/s/vernazza.avif 920w, 2026-travel/vernazza.avif 2050w" sizes="(max-width: 700px) 100vw, 50vw" loading="lazy" decoding="async" alt="The tower and sunlit rooftops of Vernazza above the blue Ligurian Sea"></button><figcaption><a class="journal" href="../20260121KREU/#vernazza">Vernazza, Italy<span aria-hidden="true">↗</span></a><small>26 Jan · 15:00:05</small></figcaption></figure></div>
 </section>
 <section class="page doors dark" id="4" aria-label="4 of 14. Doorways within doorways" data-name="Doorways within doorways">
 
 <div class="sequence">
 <header><div class="eyebrow">Angkor, Cambodia &nbsp; / &nbsp; 3–5 April</div><h2>Doorways within doorways</h2>
-<p>I stopped by the pool for a view of Angkor Wat and its reflection. Exactly 39&nbsp;minutes later, I photographed one doorway framing the next.</p></header>
+<p>The pool gave Angkor Wat a second sky. Thirty-nine minutes later, I found the same echo in stone.</p></header>
 <div class="frames"><figure><button type="button" class="pic samre" data-full="2026-travel/samre.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Banteay Samré, Cambodia at 08:36:08" data-place="Banteay Samré, Cambodia" data-date="3 Apr · 08:36:08" data-trip="../20260401KH/#banteay-samre"><img src="2026-travel/s/samre.avif" srcset="2026-travel/s/samre.avif 920w, 2026-travel/samre.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="Stone doorways frame a patch of daylight in the distance"></button><figcaption><a class="journal" href="../20260401KH/#banteay-samre">Banteay Samré<span aria-hidden="true">↗</span></a><small>3 Apr</small></figcaption></figure><figure><button type="button" class="pic preah" data-full="2026-travel/preah.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Preah Khan, Cambodia at 11:16:03" data-place="Preah Khan, Cambodia" data-date="4 Apr · 11:16:03" data-trip="../20260401KH/#preah-khan"><img src="2026-travel/s/preah.avif" srcset="2026-travel/s/preah.avif 920w, 2026-travel/preah.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="Carved lintels recede along a sunlit passage"></button><figcaption><a class="journal" href="../20260401KH/#preah-khan">Preah Khan<span aria-hidden="true">↗</span></a><small>4 Apr</small></figcaption></figure><figure><button type="button" class="pic angkor" data-full="2026-travel/angkor.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Angkor Wat, Cambodia at 11:06:39" data-place="Angkor Wat, Cambodia" data-date="5 Apr · 11:06:39" data-trip="../20260401KH/#angkor-wat-doorway"><img src="2026-travel/s/angkor.avif" srcset="2026-travel/s/angkor.avif 920w, 2026-travel/angkor.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="A wooden walkway leads through a succession of stone doors"></button><figcaption><a class="journal" href="../20260401KH/#angkor-wat-doorway">Angkor Wat<span aria-hidden="true">↗</span></a><small>5 Apr</small></figcaption></figure></div>
 </div>
 <figure class="pool">
@@ -943,8 +946,8 @@ html:not(.reader) .add-years{display:none}
 <header>
 <div><div class="eyebrow"><span class="duo">Two imperial cities · Two days apart</span><span class="trio">Three cities · Three palace gates</span></div>
 <h2>Down the <em>middle</em></h2></div>
-<p class="duo">In Beijing, a bridge led my eye to the gate. In Huế, two days later, it was a path of pale stone.</p>
-<p class="trio">I took the first two photographs two days apart. Then I found the same composition in a photo from Seoul nearly two years earlier.</p>
+<p class="duo">A bridge in Beijing, a ribbon of pale stone in Huế. Two days apart, they led to the same spot in my viewfinder.</p>
+<p class="trio">There it was again, in a photograph I’d taken in Seoul nearly two years earlier. Three cities, three gates, one vanishing point.</p>
 </header>
 <div class="gate-plates">
 <figure>
@@ -980,27 +983,27 @@ html:not(.reader) .add-years{display:none}
 <div class="plates-of-food" aria-live="polite">
 <figure id="plate-0" class="dish"><button type="button" class="pic rome-pasta" data-full="2026-travel/rome-pasta.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Carbonara in Rome, Italy" data-place="Rome, Italy" data-date="28 Jan" data-trip="../20260121KREU/#rome-dinner"><img src="2026-travel/s/rome-pasta.avif" srcset="2026-travel/s/rome-pasta.avif 1120w, 2026-travel/rome-pasta.avif 3896w" sizes="(orientation: portrait) 87vw, 52vw" loading="lazy" decoding="async" alt="Pasta served in a small metal pan with two handles"></button>
 <figcaption><span class="dish-name">Carbonara</span><small><a class="journal" href="../20260121KREU/#rome-dinner">Rome, Italy<span aria-hidden="true">↗</span></a> · 28 Jan</small></figcaption>
-<p>My next photo, about 46 minutes later, was of the Colosseum lit up for the evening.</p></figure>
+<p>Rome served me gold twice that evening. First in a little pan, then in the arches of the Colosseum.</p></figure>
 <figure id="plate-1" class="dish"><button type="button" class="pic guangzhou-noodles" data-full="2026-travel/guangzhou-noodles.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Beef chow fun in Guangzhou, China" data-place="Guangzhou, China" data-date="9 May" data-trip="../20260507CN/#guangzhou-lunch"><img src="2026-travel/s/guangzhou-noodles.avif" srcset="2026-travel/s/guangzhou-noodles.avif 1120w, 2026-travel/guangzhou-noodles.avif 4032w" sizes="(orientation: portrait) 87vw, 52vw" loading="lazy" decoding="async" alt="Wide stir-fried rice noodles with bean sprouts"></button>
 <figcaption><span class="dish-name">Beef chow fun</span><small><a class="journal" href="../20260507CN/#guangzhou-lunch">Guangzhou, China<span aria-hidden="true">↗</span></a> · 9 May</small></figcaption>
-<p>The bean sprouts were almost as long as the ribbons of rice noodles curled around them.</p></figure>
+<p>Soft ribbons of rice noodle, crisp bean sprouts. The trick was to catch both in one bite.</p></figure>
 <figure id="plate-2" class="dish served"><button type="button" class="pic beijing-noodles" data-full="2026-travel/beijing-noodles.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Zhajiangmian in Beijing, China" data-place="Beijing, China" data-date="21 May"><img src="2026-travel/s/beijing-noodles.avif" srcset="2026-travel/s/beijing-noodles.avif 1120w, 2026-travel/beijing-noodles.avif 5712w" sizes="(orientation: portrait) 87vw, 52vw" loading="lazy" decoding="async" alt="A bowl of broad noodles with sauce and neatly separated toppings on a tray"></button>
 <figcaption><span class="dish-name">Zhajiangmian</span><small>Beijing, China · 21 May</small></figcaption>
-<p>On the day between the two gates, my noodles came with dark bean sauce and a neat grid of toppings.</p></figure>
+<p>Between the two palace gates, even my lunch in Beijing had a floor plan.</p></figure>
 <figure id="plate-3" class="dish"><button type="button" class="pic danang-noodles" data-full="2026-travel/danang-noodles.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Phở bò in Da Nang, Vietnam" data-place="Da Nang, Vietnam" data-date="23 May" data-trip="../20260522VN/#da-nang"><img src="2026-travel/s/danang-noodles.avif" srcset="2026-travel/s/danang-noodles.avif 1120w, 2026-travel/danang-noodles.avif 4032w" sizes="(orientation: portrait) 87vw, 52vw" loading="lazy" decoding="async" alt="Sliced beef, chopped spring onions and rice noodles in broth"></button>
 <figcaption><span class="dish-name">Phở bò</span><small><a class="journal" href="../20260522VN/#da-nang">Da Nang, Vietnam<span aria-hidden="true">↗</span></a> · 23 May</small></figcaption>
-<p>The pink cathedral, fresh spring rolls and a bowl of beef noodle soup. Three photos in 22 minutes.</p></figure>
+<p>From a pink cathedral to a little sea of spring onions in 22 minutes, with spring rolls along the way.</p></figure>
 <figure id="plate-4" class="dish"><button type="button" class="pic yanji-noodles" data-full="2026-travel/yanji-noodles.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Yanji cold noodles in Yanji, China" data-place="Yanji, China" data-date="29 Sep" data-trip="../20260927CN/#yanji-dinner"><img src="2026-travel/s/yanji-noodles.avif" srcset="2026-travel/s/yanji-noodles.avif 1120w, 2026-travel/yanji-noodles.avif 5712w" sizes="(orientation: portrait) 87vw, 52vw" loading="lazy" decoding="async" alt="Cold noodles in a metal bowl with strips of cucumber and an egg"></button>
 <figcaption><span class="dish-name">Yanji cold noodles</span><small><a class="journal" href="../20260927CN/#yanji-dinner">Yanji, China<span aria-hidden="true">↗</span></a> · 29 Sep</small></figcaption>
-<p>At 19:22 I photographed the glowing shop signs. At 19:29 I took this photo of my dinner.</p></figure>
+<p>Seven minutes from the glow of Yanji’s shop signs to a tangle of midnight in a silver bowl.</p></figure>
 <figure id="plate-5" class="dish"><button type="button" class="pic kunming-noodles" data-full="2026-travel/kunming-noodles.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Crossing-the-bridge rice noodles in Kunming, China" data-place="Kunming, China" data-date="14 Nov" data-trip="../20261114CN/#rice-noodles"><img src="2026-travel/s/kunming-noodles.avif" srcset="2026-travel/s/kunming-noodles.avif 1120w, 2026-travel/kunming-noodles.avif 4032w" sizes="(orientation: portrait) 87vw, 52vw" loading="lazy" decoding="async" alt="Crossing-the-bridge rice noodles in a dark bowl with a wooden spoon"></button>
 <figcaption><span class="dish-name">Crossing-the-bridge rice noodles</span><small><a class="journal" href="../20261114CN/#rice-noodles">Kunming, China<span aria-hidden="true">↗</span></a> · 14 Nov</small></figcaption>
-<p>At first, the ingredients filled a whole tray. Thirteen minutes later, they all fit in one bowl.</p></figure>
+<p>Thirteen minutes earlier, lunch filled a whole tray. Now a garden was blooming in the broth.</p></figure>
 </div></div></section>
 <section class="page spread mosaic" id="7" aria-label="7 of 14. Ten Saturdays in a row" data-name="Ten Saturdays in a row">
 
 <header><div class="eyebrow">20 June — 22 August</div><h2>Ten Saturdays in a row</h2>
-<p>It started with a mammoth in Inner Mongolia and ended with stone guardians in Gongyi. For ten weeks, every Saturday left a picture in my travel albums.</p></header>
+<p>For ten weeks I could tell my Saturdays apart by their silhouettes, from a mammoth’s curved tusks in Inner Mongolia to the stone sentries of Gongyi.</p></header>
 <div class="tiles"><figure><button type="button" class="pic mammoth" data-full="2026-travel/mammoth.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Zhalainuoer, China" data-place="Zhalainuoer, China" data-date="20 Jun" data-trip="../20260616CN/#zhalainuoer-museum"><img src="2026-travel/s/mammoth.avif"  loading="lazy" decoding="async" alt="The curving tusks of a mammoth skeleton in Zhalainuoer Museum"></button><figcaption><small>20 Jun</small><a class="journal" href="../20260616CN/#zhalainuoer-museum">Zhalainuoer<span aria-hidden="true">↗</span></a></figcaption></figure>
 <figure><button type="button" class="pic carving" data-full="2026-travel/carving.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Dongyang, China" data-place="Dongyang, China" data-date="27 Jun" data-trip="../20260627CN/#luzhai"><img src="2026-travel/s/carving.avif"  loading="lazy" decoding="async" alt="Detail of a carved wooden panel at the Luzhai residential complex"></button><figcaption><small>27 Jun</small><a class="journal" href="../20260627CN/#luzhai">Dongyang<span aria-hidden="true">↗</span></a></figcaption></figure>
 <figure><button type="button" class="pic wudang" data-full="2026-travel/wudang.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Mount Wudang, China" data-place="Mount Wudang, China" data-date="4 Jul" data-trip="../20260703CN/#nanyan-palace"><img src="2026-travel/s/wudang.avif"  loading="lazy" decoding="async" alt="Nanyan Palace tucked into a cliff above the trees"></button><figcaption><small>4 Jul</small><a class="journal" href="../20260703CN/#nanyan-palace">Mount Wudang<span aria-hidden="true">↗</span></a></figcaption></figure>
@@ -1018,13 +1021,13 @@ html:not(.reader) .add-years{display:none}
 <button type="button" class="pic reef" data-full="2026-travel/reef.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Heart Reef, Australia" data-place="Heart Reef, Australia" data-date="6 Sep" data-trip="../20260901AU/#heart-reef"><img src="2026-travel/s/reef.avif" srcset="2026-travel/s/reef.avif 1280w, 2026-travel/reef.avif 2800w" sizes="(max-width: 700px) 100vw, 110vw" loading="lazy" decoding="async" alt="A heart-shaped patch of coral surrounded by bright blue water"></button>
 <header><div class="eyebrow"><span>Great Barrier Reef, Australia</span> <span class="reef-date">6 September</span></div>
 <h2>A heart <br>in the reef</h2>
-<p>I took the cover photograph of Hill Inlet at 08:41. Fourteen minutes later, a tiny heart of coral came into view.</p>
+<p>Fourteen minutes after I took the cover photograph at Hill Inlet, a little patch of coral gave the whole sea a pulse.</p>
 <a class="journal" href="../20260901AU/#heart-reef">The Whitsundays<span aria-hidden="true">↗</span></a></header>
 </section>
 <section class="page waterline dark" id="9" aria-label="9 of 14. At the water’s edge" data-name="At the water’s edge">
 <div class="water-book">
 <header><div><div class="eyebrow">January to October</div><h2>At the water’s <em>edge</em></h2></div>
-<p>In January, a swan skimmed the water in the Ili Valley. In October, I watched one slip off a wooden platform in Bukhara. Two stayed behind.</p></header>
+<p>In the Ili Valley, a swan flew so low it nearly brushed its own reflection. In Bukhara, another slipped into the water before an audience of two.</p></header>
 <div class="shoreline">
 <figure><button type="button" class="pic swan" data-full="2026-travel/swan.avif?v=2" aria-haspopup="dialog" aria-label="Enlarge photograph of Ili Valley, China" data-place="Ili Valley, China" data-date="9 Jan" data-trip="../20260104CN/#swans-in-flight"><img src="2026-travel/s/swan.avif" srcset="2026-travel/s/swan.avif 920w, 2026-travel/swan.avif?v=2 3068w" sizes="(max-aspect-ratio: 6/5) 52vw, 29vw" loading="lazy" decoding="async" alt="A swan flying low above its white reflection"></button><figcaption><a class="journal" href="../20260104CN/#swans-in-flight">Ili Valley, China<span aria-hidden="true">↗</span></a><small>9 Jan</small></figcaption></figure>
 <figure><button type="button" class="pic suizenji" data-full="2026-travel/suizenji.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Kumamoto, Japan" data-place="Kumamoto, Japan" data-date="8 Jun" data-trip="../20260604JP/#suizenji"><img src="2026-travel/s/suizenji.avif" srcset="2026-travel/s/suizenji.avif 1120w, 2026-travel/suizenji.avif 4032w" sizes="(max-aspect-ratio: 6/5) 145vw, 116vw" loading="lazy" decoding="async" alt="A white bird standing on a single rock at Suizenji Garden"></button><figcaption><a class="journal" href="../20260604JP/#suizenji">Kumamoto<span aria-hidden="true">↗</span></a><small>8 Jun</small></figcaption></figure>
@@ -1034,21 +1037,21 @@ html:not(.reader) .add-years{display:none}
 <section class="page spread lake" id="10" aria-label="10 of 14. One lake, three sides" data-name="One lake, three sides">
 
 <header><div class="eyebrow">Changbai Mountain, China &nbsp; / &nbsp; 29 Sep – 12 Oct</div><h2>One lake, three sides</h2>
-<p>Thirteen days after I stood on the north rim of Heaven Lake, I was looking across it from the south. In between, I went to Uzbekistan and came back to snow on the western rim.</p></header>
+<p>Thirteen days from the north rim of Heaven Lake to the south. I took the long way round, past the minarets of Khiva and the snow on the western rim.</p></header>
 <div class="frames"><figure><button type="button" class="pic north" data-full="2026-travel/north.avif?v=2" aria-haspopup="dialog" aria-label="Enlarge photograph of North rim, Changbai Mountain" data-place="North rim, Changbai Mountain" data-date="29 Sep" data-trip="../20260927CN/#north-slope"><img src="2026-travel/s/north.avif?v=2" srcset="2026-travel/s/north.avif?v=2 1000w, 2026-travel/north.avif?v=2 3779w" sizes="(max-aspect-ratio: 11/10) 45vw, 24vw" loading="lazy" decoding="async" alt="Sunlight across Heaven Lake and the broad arc of the crater walls seen from the northern rim"></button><figcaption><a class="journal" href="../20260927CN/#north-slope">North rim<span aria-hidden="true">↗</span></a><small>29 Sep</small></figcaption></figure><figure><button type="button" class="pic khiva" data-full="2026-travel/khiva.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Khiva, Uzbekistan" data-place="Khiva, Uzbekistan" data-date="6 Oct" data-trip="../20261003UZ/#islam-khodja"><img src="2026-travel/s/khiva.avif" srcset="2026-travel/s/khiva.avif 920w, 2026-travel/khiva.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="The Islam Khodja Minaret above a tiled dome at dusk"></button><figcaption><a class="journal" href="../20261003UZ/#islam-khodja">Khiva, Uzbekistan<span aria-hidden="true">↗</span></a><small>6 Oct</small></figcaption></figure><figure><button type="button" class="pic west" data-full="2026-travel/west.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of West rim, Changbai Mountain" data-place="West rim, Changbai Mountain" data-date="11 Oct" data-trip="../20261010CN/#west-slope"><img src="2026-travel/s/west.avif" srcset="2026-travel/s/west.avif 920w, 2026-travel/west.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="Snow in the foreground on the western rim of Heaven Lake"></button><figcaption><a class="journal" href="../20261010CN/#west-slope">West rim<span aria-hidden="true">↗</span></a><small>11 Oct</small></figcaption></figure><figure><button type="button" class="pic south" data-full="2026-travel/south.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of South rim, Changbai Mountain" data-place="South rim, Changbai Mountain" data-date="12 Oct" data-trip="../20261010CN/#south-slope"><img src="2026-travel/s/south.avif" srcset="2026-travel/s/south.avif 920w, 2026-travel/south.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="The oval of Heaven Lake from the south with a broad blue sky"></button><figcaption><a class="journal" href="../20261010CN/#south-slope">South rim<span aria-hidden="true">↗</span></a><small>12 Oct</small></figcaption></figure></div>
 
 </section>
 <section class="page spread autumn" id="11" aria-label="11 of 14. A long autumn" data-name="A long autumn">
 
 <header><div class="eyebrow">21 September — 1 December</div><h2>A long autumn</h2>
-<p>At Moon Bay the trees were just beginning to turn. A month later the poplars in Zepu were gold. December began under red maples in southern Japan.</p></header>
+<p>For once I kept pace with autumn. I caught its first hint of yellow at Moon Bay, its gold in Zepu and, in December, its last blaze of red in Kirishima.</p></header>
 <div class="frames"><figure><button type="button" class="pic kanas" data-full="2026-travel/kanas.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Kanas, China" data-place="Kanas, China" data-date="21 Sep" data-trip="../20260918CN/#moon-bay"><img src="2026-travel/s/kanas.avif" srcset="2026-travel/s/kanas.avif 920w, 2026-travel/kanas.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="A turquoise bend in the river at Moon Bay among the first yellow trees"></button><figcaption><a class="journal" href="../20260918CN/#moon-bay">Kanas, China<span aria-hidden="true">↗</span></a><small>21 Sep</small></figcaption></figure><figure><button type="button" class="pic zepu" data-full="2026-travel/zepu.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Zepu, China" data-place="Zepu, China" data-date="19 Oct" data-trip="../20261018CN/#jinhuyang"><img src="2026-travel/s/zepu.avif" srcset="2026-travel/s/zepu.avif 920w, 2026-travel/zepu.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="Golden poplars mirrored in a narrow channel of water"></button><figcaption><a class="journal" href="../20261018CN/#jinhuyang">Zepu, China<span aria-hidden="true">↗</span></a><small>19 Oct</small></figcaption></figure><figure><button type="button" class="pic kirishima" data-full="2026-travel/kirishima.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Kirishima, Japan" data-place="Kirishima, Japan" data-date="1 Dec" data-trip="../20261126JP/#kirishima-highlands"><img src="2026-travel/s/kirishima.avif" srcset="2026-travel/s/kirishima.avif 920w, 2026-travel/kirishima.avif 1800w" sizes="(max-width: 700px) 85vw, 34vw" loading="lazy" decoding="async" alt="A mountain framed by red maple leaves and dark branches"></button><figcaption><a class="journal" href="../20261126JP/#kirishima-highlands">Kirishima, Japan<span aria-hidden="true">↗</span></a><small>1 Dec</small></figcaption></figure></div>
 </section>
 <section class="page residence" id="12" aria-label="12 of 14. The house came last" data-name="The house came last">
 <div class="history-book">
 <header><div class="eyebrow">Sun Yat-sen · <span class="just-2026">Southern China</span><span class="past-copy">2022–2026</span></div><h2>The house<br> came <em>last</em></h2>
-<p>In May I went from Sun Yat-sen’s 1917 headquarters in Guangzhou to his memorial hall in Wuzhou, completed in 1930.</p>
-<p>December took me further back, to the house his family built in Cuiheng in 1892.</p>
+<p>May took me from Sun Yat-sen’s 1917 headquarters in Guangzhou to Wuzhou’s 1930 memorial hall.</p>
+<p>Only in December did I reach his front door, under the red arches of his family’s 1892 home.</p>
 <button type="button" class="add-years" aria-controls="earlier-visits" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16"/><path class="just-2026" d="M12 4v16"/></svg><span class="just-2026">Add 2022 &amp; 2024</span><span class="past-copy">2026 only</span></button></header>
 <div id="earlier-visits" hidden>
 <figure><button type="button" class="pic hall" data-full="2026-travel/guangzhou-2022.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Sun Yat-sen Memorial Hall, Guangzhou" data-place="Sun Yat-sen Memorial Hall, Guangzhou" data-date="10 Jan 2022"><img src="2026-travel/s/guangzhou-2022.avif" srcset="2026-travel/s/guangzhou-2022.avif 1280w, 2026-travel/guangzhou-2022.avif 4000w" sizes="(orientation: portrait) 56vw, 37vw" width="4000" height="1800" loading="lazy" decoding="async" alt="Sun Yat-sen’s statue framed by the blue roofs of the memorial hall in Guangzhou"></button><figcaption><span>Memorial Hall</span><small>Guangzhou <span aria-hidden="true">·</span> <time datetime="2022-01-10">10 Jan 2022</time></small></figcaption></figure>
@@ -1078,14 +1081,14 @@ html:not(.reader) .add-years{display:none}
 
 <button type="button" class="pic summit" data-full="2026-travel/danxia-10748.avif" aria-haspopup="dialog" aria-label="Enlarge photograph of Mount Danxia, China" data-place="Mount Danxia, China" data-date="21 Dec" data-trip="../20261219CN/#danxia-view"><img src="2026-travel/s/danxia-2560.avif" srcset="2026-travel/s/danxia-2560.avif 2560w, 2026-travel/s/danxia-4608.avif 4608w" sizes="(min-aspect-ratio: 287/100) 100vw, 287vh" loading="lazy" decoding="async" alt="A tall sandstone peak on the left above red cliffs, with the forested ridges of Mount Danxia fading into blue"></button>
 <header><div class="eyebrow">21 December &nbsp; / &nbsp; Guangdong, China</div>
-<h2>One ridge after another</h2><p>I took this panorama at Mount Danxia on my last trip of the year. The sun catches the red cliffs, and each ridge beyond them is a little bluer than the last.</p>
+<h2>One ridge after another</h2><p>I was looking for a single line to close the year. <span>At Mount Danxia, the mountains wrote a hundred across the horizon.</span></p>
 <div class="outlinks"><a href="../#year-2026">All 38 trips ↗</a><a href="2026-air-rail.html">Air &amp; Rail Year in Review ↗</a></div></header>
 <div class="credit"><a class="journal" href="../20261219CN/#danxia-view">Mount Danxia, China<span aria-hidden="true">↗</span></a></div>
 </section>
 </main>
 <nav class="bottom" aria-label="Turn pages">
 <span class="folio"><b></b> <span>/</span> 14</span>
-<div class="steps" data-previews="preview/2026-travel.webp?v=3"></div>
+<div class="steps" data-previews="preview/2026-travel.webp?v=4"></div>
 <div class="controls">
 <button class="up" aria-label="Previous page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></button>
 <button class="down" aria-label="Next page"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="forward" d="M12 3v18m-7-7 7 7 7-7"/><path class="restart" d="M4 9a8.5 8.5 0 1 1 .7 7.3M4 3.5V9h5.5"/></svg></button>

@@ -57,7 +57,7 @@ img{display:block;width:100%;height:auto}
 .frames{display:grid;align-items:start;gap:9px var(--gap);position:relative}
 .set+.set,.frames+.frames{margin-top:clamp(21px,3.05vw,31px)}
 .frames.part{margin-top:var(--gap)}
-.classic .book .set+.set{margin-top:clamp(26px,3.65vw,38px)}
+.book .set+.set{margin-top:clamp(26px,3.65vw,38px)}
 .frames.n1{width:calc((100% - var(--gap) * 2) / 3);margin-inline:auto}
 .frames.n2{width:calc((200% - var(--gap)) / 3);margin-inline:auto}
 .frames.n1:first-child:last-child{width:min(62%,430px)}
@@ -222,7 +222,7 @@ html.in-viewer{overflow:hidden;overscroll-behavior:none}
 .plate{width:var(--wrap);margin-inline:auto;--space-between:clamp(6px,1.1vw,17px)}
 .plate+.plate{margin-top:var(--space)}
 .plate.landscape,.plate.sequence{max-width:1080px}
-.plate figcaption{color:var(--ink);text-wrap:balance;text-align:center;display:flex;align-items:center;justify-content:center;gap:16px;margin:14px auto 0;width:min(100%,830px);font:400 clamp(17px,1.7vw,21px)/1.27 var(--serif)}
+.plate figcaption{color:var(--ink);text-wrap:balance;text-align:center;display:flex;align-items:center;justify-content:center;gap:16px;margin:0 auto 14px;width:min(100%,830px);font:400 clamp(17px,1.7vw,21px)/1.27 var(--serif)}
 .plate figcaption span{max-width:86%}
 .plate figcaption:before,.plate figcaption:after{content:"";height:1px;flex:1;background:var(--hair)}
 .prints,.sidecar,.moments{display:grid;gap:var(--space-between);align-items:start}
@@ -295,7 +295,7 @@ html.in-viewer{overflow:hidden;overscroll-behavior:none}
  .margin-note{display:block}
  .margin-note .prose{margin:14px 0 0;max-width:100%}
  .intro h2{letter-spacing:-.02em}
- .plate figcaption{margin-top:10px;gap:9px}
+ .plate figcaption{margin-bottom:10px;gap:9px}
  .plate figcaption span{max-width:89%}
  .summary-label small{font-size:14px}
  .reel{padding-inline:4.5vw}
@@ -326,18 +326,18 @@ html.in-viewer{overflow:hidden;overscroll-behavior:none}
 @media(max-width:365px){.storynav .middle{letter-spacing:.06em;font-size:8px}.storynav a{gap:4px;letter-spacing:.06em}.storynav .ico{width:15px}.storynav a:last-child .ico{display:none}.contents a{font-size:14px}}
 @media print{.storynav,.contents,.gesture,.endnote{display:none}.plate,.set{break-inside:avoid}.reel{flex-wrap:wrap}.reel .film-shot{height:16vw}.frontispiece.bleed{min-height:75vh}}
 
-/* Group headings precede the first row in ordinary trip albums. */
+/* Group headings precede the first row in full trip albums. */
 .heading h1 .local-name{display:block;color:#f0fffc;margin-top:1em;font:400 clamp(14px,1.3vw,18px)/1.65 var(--sans);letter-spacing:.055em;text-wrap:balance}
 .local-name{word-break:normal;overflow-wrap:anywhere;line-break:strict}
 .local-name:lang(ko){word-break:keep-all}
 .legend .local-name{display:block;letter-spacing:.025em;line-height:1.45;text-wrap:balance}
 .legend small .local-name{margin-top:3px}
-.classic .frames{row-gap:clamp(9px,1.2vw,13px)}
-.classic .frames>.legend{align-self:end}
-.classic .frames.n3.even:has(>.legend:nth-of-type(3))>.legend:not(.span){align-self:end}
+.book .frames{row-gap:clamp(9px,1.2vw,13px)}
+.book .frames>.legend{align-self:end}
+.book .frames.n3.even:has(>.legend:nth-of-type(3))>.legend:not(.span){align-self:end}
 @supports (grid-template-rows:subgrid){
- .classic .frames.n3.even:has(>.legend:nth-of-type(3)):has(small)>.legend:not(.span){align-self:stretch;align-items:end}
- .classic .frames.n3.even:has(>.legend:nth-of-type(3)):has(small)>.legend:not(.span):not(:has(small))>span{display:block;grid-row:1/-1}
+ .book .frames.n3.even:has(>.legend:nth-of-type(3)):has(small)>.legend:not(.span){align-self:stretch;align-items:end}
+ .book .frames.n3.even:has(>.legend:nth-of-type(3)):has(small)>.legend:not(.span):not(:has(small))>span{display:block;grid-row:1/-1}
 }
 /* Keep short illustrated notes beside their photographs on wider pages. */
 .classic .book .aside-row{align-items:center;margin:clamp(26px,3.65vw,38px) auto}
@@ -361,6 +361,15 @@ html.in-viewer{overflow:hidden;overscroll-behavior:none}
  .classic .book .aside-row :is(.legend,.journey),.classic .book .aside-row.count-2 :is(.legend,.journey){grid-column:1/-1;padding-right:0;justify-content:center}
  .classic .book .aside-row.count-1 .journey span{max-width:none}
  .classic .book .aside-row .legend{font-size:clamp(16px,4.2vw,18px)}
- .classic .book .aside-row .legend small,.classic .frames .legend .local-name{font-size:12px}
+ .classic .book .aside-row .legend small,.book .frames .legend .local-name{font-size:12px}
  .chapter-label .local-name{font-size:12px}
 }
+
+/* Keep short, labelled sets centred in the complete photo journal. */
+.essay .book .aside-row.inset{margin-block:clamp(26px,3.65vw,38px);row-gap:clamp(9px,1.2vw,13px)}
+.essay .book .aside-row.inset .legend{grid-column:1/-1;padding-inline:0}
+.essay .book .aside-row.inset .legend:before{content:none}
+.essay .book .aside-row.inset.count-1{grid-template-columns:1fr;width:min(72%,440px);margin-inline:auto}
+.essay .book .aside-row.inset.count-2{grid-template-columns:repeat(2,minmax(0,1fr));width:min(100%,740px);margin-inline:auto}
+.essay .book .aside-row.inset:first-child{margin-top:0}
+.essay .book .aside-row.inset:last-child{margin-bottom:0}

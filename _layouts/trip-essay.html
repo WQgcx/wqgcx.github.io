@@ -88,7 +88,7 @@ h3{font-size:clamp(40px,4vw,75px)}
 .pic>svg{position:absolute;right:16px;bottom:16px;width:34px;height:34px;padding:8px;color:white;background:#142b278a;border-radius:50%;opacity:0;transform:translateY(4px);transition:opacity .25s,transform .25s}
 @media(hover:hover){.pic:hover img{transform:scale(1.026)}.pic:hover>svg{opacity:1;transform:none}}
 .pic:focus-visible>svg{opacity:1;transform:none}
-.caption{margin-top:15px;color:var(--muted);gap:13px;font:italic 17px/1.35 var(--serif)}
+.caption{margin-bottom:15px;color:var(--muted);gap:13px;font:italic 17px/1.35 var(--serif)}
 .caption small{font-size:10px;font-variant-numeric:tabular-nums;letter-spacing:.12em;font-style:normal;color:var(--red)}
 .caption small:after{content:"";display:inline-block;vertical-align:middle;width:27px;height:1px;background:#abb0a8;margin-left:12px}
 .spread,.two,.uneven,.duo,.run,.stack,.mosaic,.pairsmall,.stations,.end,.editorial{display:grid;gap:var(--gap);grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -272,7 +272,7 @@ h1{font-size:min(23.6vw,129px);margin-left:-.03em}.seal{width:.21em;left:calc(10
 .arrival{display:flex;flex-direction:column;gap:28px;align-items:stretch}
 .food .pic{aspect-ratio:1.16}.food .pic:nth-child(2){margin-top:0}.two{gap:var(--gap)}
 .arrival>div:last-child .pic{aspect-ratio:1.33}
-.caption{margin-top:10px;gap:9px}.caption small{font-size:9px}.caption small:after{width:16px;margin-left:9px}
+.caption{margin-bottom:10px;gap:9px}.caption small{font-size:9px}.caption small:after{width:16px;margin-left:9px}
 .wide .pic{aspect-ratio:1.25}
 .wide .pic[data-n="109"]{aspect-ratio:1.66}
 .editorial{width:100%;gap:4%;margin:48px 0;grid-template-columns: .88fr 1.12fr}
@@ -414,7 +414,7 @@ body{--muted:color-mix(in srgb,var(--ink) 77%,var(--paper));--rule:color-mix(in 
 .pano .reel figure{flex:0 0 auto;height:clamp(54vw,76vh,100vw);aspect-ratio:var(--ratio)}
 .pano .reel .pic{height:100%;width:100%}
 .pano .pic:hover img{transform:none}
-.pano .caption{margin-top:17px}
+.pano .caption{margin-block:0 17px}
 .dual{color:var(--paper);padding:clamp(36px,5vw,89px) 0}
 .dual .compare{aspect-ratio:1.55}
 .comparefoot button{max-width:42%}
@@ -570,7 +570,7 @@ body{--muted:color-mix(in srgb,var(--ink) 77%,var(--paper));--rule:color-mix(in 
  .thumbs h4{gap:7px;margin:23px 0 9px}
  .thumbs h4:before,.thumbs h4:after{flex-basis:12px}
  .thumbs .passage{margin:27px 0}
- .journal .caption,main .caption,.plate .caption{font-size:16px;gap:8px;margin-top:10px}
+ .journal .caption,main .caption,.plate .caption{font-size:16px;gap:8px;margin-bottom:10px}
  .caption small{font-size:9px;letter-spacing:.06em}
  .caption small:after{width:15px;margin-left:7px}
 }
