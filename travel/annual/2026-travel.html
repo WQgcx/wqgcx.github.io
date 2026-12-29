@@ -190,9 +190,8 @@ header p{margin-top:clamp(9px,1.75vh,24px)}
 .tiles .pic{height:min(19.2vh,11.8vw)}
 .tiles figcaption{justify-content:flex-start;align-items:baseline;font-size:clamp(16px,1.45vw,26px);gap:clamp(6px,.72vw,12px);padding-top:clamp(5px,.9vh,12px)}
 .tiles figcaption small{font-size:clamp(11px,.88vw,16px);color:#496b69}
-.tiles .journal span{display:none}
-.months .tiles .journal{white-space:nowrap}
-.months .tiles .journal span{display:inline-block;margin-left:.3em}
+.tiles .journal{white-space:nowrap}
+.tiles .journal span{margin-left:.3em}
 @media(max-width:370px) and (orientation:portrait){
   .months .tiles .journal{font-size:min(1em,3.74vw);letter-spacing:-.02em}
 }
@@ -421,7 +420,7 @@ html:not(.reader) .bottom{display:none}
   .spread .pic{height:36vh}
   .spread .tiles .pic{height:14vh}
   .spread.months .pic{height:9vh}
-  .spread.mosaic:not(.months) .tiles figcaption{font-size:11px;gap:2px}
+  .spread.mosaic:not(.months) .tiles figcaption{font-size:11px;gap:2px;padding-top:1px}
   .stats{gap:1.55vw;font-size:10px}
 }
 @media(min-width:701px) and (max-aspect-ratio:11/10){
@@ -910,6 +909,14 @@ html:not(.reader) .add-years{display:none}
 .mosaic:not(.months){--paper:#cee5e4;--ink:#143d47}
 .mosaic:not(.months) :is(.eyebrow,h2 em,figcaption small){color:#1e606b}
 .mosaic:not(.months) figcaption small{font-variant-numeric:tabular-nums;font-weight:600;letter-spacing:0}
+@media (aspect-ratio > 11/10) and (720px < width <= 920px){
+  .mosaic:not(.months) .tiles .journal{font-size:min(1em,1.65vw)}
+}
+@media (aspect-ratio > 11/10) and (max-width:720px){
+  .mosaic:not(.months) .tiles figcaption{flex-direction:column;row-gap:0}
+  .mosaic:not(.months) .tiles figcaption small{line-height:1.1}
+  .mosaic:not(.months) .tiles .journal{font-size:min(1em,2.1vw)}
+}
 @media (min-width:701px) and (max-aspect-ratio:11/10) and (max-height:920px){
   .mosaic:not(.months) .tiles .pic{height:7vh}
   .mosaic:not(.months) .tiles{row-gap:1vh}
@@ -1641,7 +1648,7 @@ html:not(.reader) .vintage{display:none}
 </main>
 <nav class="bottom" aria-label="Turn pages">
 <span class="folio"><b></b> <span>/</span> 14</span>
-<div class="steps" data-previews="preview/2026-travel.webp?v=17"></div>
+<div class="steps" data-previews="preview/2026-travel.webp?v=18"></div>
 <div class="controls">
 <button class="up" aria-label="Previous page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></button>
 <button class="down" aria-label="Next page"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="forward" d="M12 3v18m-7-7 7 7 7-7"/><path class="restart" d="M4 9a8.5 8.5 0 1 1 .7 7.3M4 3.5V9h5.5"/></svg></button>
