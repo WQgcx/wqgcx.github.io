@@ -9,6 +9,7 @@
   const title = $('#v-label');
   const root = document.documentElement;
   let frames = [], index = 0, ticket = 0, returnTo;
+  let lastTurn = -Infinity;
   const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
   function load(url, alt, priority) {
     const im = new Image();
@@ -22,16 +23,20 @@
       im.src = url;
     });
   }
-  function paint(where) {
+  function sources(a) {
+    const tile = a.querySelector('img');
+    const small = tile ? tile.dataset.preview || tile.currentSrc || tile.src : new URL(a.dataset.small,document.baseURI).href;
+    return {small, full:a.href};
+  }
+  function paint(where, direction = where < index ? -1 : 1) {
     index = (where + frames.length) % frames.length;
     if (history.state?.tripIndex && history.state.photo !== index) {
       history.replaceState({tripIndex:true,photo:index},'');
     }
     const here = ++ticket, a = frames[index];
     const tile = a.querySelector('img');
-    const small = tile ? tile.dataset.preview || tile.currentSrc || tile.src : new URL(a.dataset.small,document.baseURI).href;
+    const {small, full:url} = sources(a);
     const alt = tile ? tile.alt : a.dataset.alt;
-    const url = a.href;
     title.textContent = a.dataset.label;
     title.scrollTop = 0;
     $('#v-info').textContent = a.dataset.info;
@@ -41,7 +46,12 @@
     open.textContent = '';
     open.append(document.createTextNode('Full size '), fullIcon.cloneNode(true));
     status.textContent = '';
-    stage.querySelector('img')?.remove();
+    // Swap only when the replacement is ready; avoid a blank frame on cache hits.
+    const old = stage.querySelector('img');
+    if (old) {
+      old.alt = '';
+      setTimeout(() => old.remove(), 100);
+    }
     let shown = 0, failed = 0;
     const attempt = (src, quality, retry = quality === 2) => load(src,alt,'high').then(im => {
       if (ticket !== here || shown >= quality || !viewer.open) return;
@@ -66,7 +76,18 @@
       if (!shown && failed === (small === url ? 1 : 2)) status.textContent = 'Unable to load photograph';
     });
     if (small !== url) attempt(small,1);
-    attempt(url,2);
+    // Let rapid key repeats settle before requesting another multi-MB file.
+    const now = performance.now();
+    if (small !== url && now - lastTurn < 180) {
+      setTimeout(() => {
+        if (ticket === here && viewer.open) attempt(url,2);
+      }, 100);
+    } else attempt(url,2);
+    lastTurn = now;
+    if (frames.length > 1) {
+      const neighbor = d => sources(frames[(index + d + frames.length) % frames.length]);
+      window.travelPhotos?.around(neighbor(direction), neighbor(-direction));
+    }
     window.setTimeout(() => {
       if (ticket === here && viewer.open && !shown && !status.textContent) status.textContent = 'Loading…';
     }, 350);
@@ -174,7 +195,7 @@
     returnTo = a;
     root.classList.add('in-viewer');
     viewer.showModal();
-    paint(frames.indexOf(a));
+    paint(frames.indexOf(a), 1);
   }
   if (typeof viewer.showModal === 'function') {
     const gallery = setupIndex();
@@ -197,6 +218,7 @@
     });
     viewer.addEventListener('close', () => {
       ++ticket;
+      lastTurn = -Infinity;
       root.classList.remove('in-viewer');
       stage.querySelector('img')?.remove();
       frames = [];

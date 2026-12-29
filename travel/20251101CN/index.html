@@ -397,7 +397,7 @@ footer .wrap{display:grid;grid-template-columns:1fr 1fr;row-gap:30px}footer .lin
 .stations .local-name{margin-top:4px;font-size:13px;line-height:19px;letter-spacing:.03em}
 </style>
 <link rel="stylesheet" href="/travel/folio/services.css?v=b300d960">
-<script defer src="/travel/folio/resolution.js?v=7de26d74"></script>
+<script defer src="/travel/folio/resolution.js?v=c3912b1f"></script>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -527,7 +527,7 @@ footer .wrap{display:grid;grid-template-columns:1fr 1fr;row-gap:30px}footer .lin
 const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)],byId=new Map(photos.map((p,i)=>[p.n,i])),pad=v=>String(v).padStart(2,'0');
 const reduce=matchMedia('(prefers-reduced-motion: reduce)'),smooth=()=>reduce.matches?'instant':'smooth';
 const cover=$('.cover'),slides=all('.scene'),gallery=$('#gallery'),viewer=$('#viewer'),full=$('#full'),reel=$('.reel'),chapters=all('.chapter'),days=all('.days a');
-let slide=0,current=0,nonce=0;
+let slide=0,current=0;
 function turn(delta){
  let z=(slide+delta+slides.length)%slides.length;
  slides.forEach((s,i)=>{s.classList.toggle('current',i===z);s.inert=i!==z});
@@ -640,16 +640,20 @@ for(const img of all('.cover .scene img, main .pic img, main .compare img, .shee
  const url=hdByPreview.get(img.closest('a.pic')?.href || img.src);
  if(url)img.dataset.hd=url;
 }
-function show(i){
- current=(i+photos.length)%photos.length;let p=photos[current],id=++nonce;
+function show(i,direction=1){
+ current=(i+photos.length)%photos.length;const p=photos[current];
  full.style.objectFit='scale-down';
  full.alt=p.alt;full.src=p.src;detailAt(current);
  $('#fraction').textContent=pad(current+1)+' / '+photos.length;
  $('#position').textContent=p.title+'   ·   '+pad(p.day)+' Nov   '+p.time;
  $('#description').textContent=p.alt;
- full.decode().then(()=>{if(nonce!==id||!viewer.open)return;for(let j of [-1,1]){let img=new Image();img.src=photos[(current+j+photos.length)%photos.length].src}}).catch(()=>{});
+ const neighbor=d=>{
+  const j=(current+d+photos.length)%photos.length;
+  return {small:photos[j].src,full:originals[j]};
+ };
+ window.travelPhotos?.around(neighbor(direction),neighbor(-direction));
 }
-function move(d){show(current+d)}
+function move(d){show(current+d,d)}
 function stack(){return {sichuan:true,grid:gallery.open,image:viewer.open?current:null}}
 function sync(v){
  const has=v?.sichuan;
