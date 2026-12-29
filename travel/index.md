@@ -1,6 +1,7 @@
 ---
-layout: default
+layout: travel-index
 title: Travel and Transport
+description: Travel journals, photo essays and annual reviews of journeys by air and rail.
 # Add each new year once, with its published reports in reading order.
 annuals:
   - year: "2026"
@@ -26,166 +27,6 @@ essay_photos:
     taken: "2026-10-19"
     alt: "Golden poplars reflected in a quiet channel in Zepu"
 ---
-
-<style>
-/* Keep the theme's banner dimensions and typography. */
-.page-header { background-image:url("/travel/horizon.svg"),linear-gradient(120deg,#155799,#159957); background-size:100% 100%; background-repeat:no-repeat; }
-.page-header .project-name { text-shadow:0 2px 14px #062d4633; }
-body { background:#fbfcfa; }
-body::before { content:""; position:fixed; z-index:-1; inset:0; pointer-events:none; background:url("/travel/relief.svg") left top/100% 100% no-repeat; }
-@media (max-width:22rem) {
-  .page-header .project-name { font-size:clamp(1.45rem,8vw,1.75rem); }
-}
-.main-content { max-width:68rem; padding-inline:clamp(1rem,6vw,4rem); margin-inline:auto; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; }
-.travel-index { --book: Georgia,"Times New Roman","Songti SC",serif; width:100%; min-width:0; margin:.75rem auto 1.25rem; padding-bottom:2.1rem; border-bottom:1px solid #dbe7e6; color: #173c55; }
-.travel-index details { --accent: #155799; --base: #eaf4fc; --rule: #d3e4ef; border: 1px solid var(--rule); border-radius: .85rem; overflow: hidden; background:#fff; }
-.travel-index #trips { --accent: #0e715d; --base: #e9f6f1; --rule: #cfe7de; margin-top: 1.15rem; }
-.travel-index summary { display: flex; position: relative; align-items: center; justify-content: space-between; padding: 0 clamp(1.25rem,4vw,2.1rem); height: clamp(5rem,10vw,6.875rem); background: var(--base); color: var(--accent); list-style: none; cursor: pointer; overflow: hidden; }
-.travel-index summary::-webkit-details-marker { display:none; }
-.travel-index summary strong { font-size: clamp(1.125rem,1rem + .65vw,1.4375rem); line-height: 1.2; letter-spacing: .055em; }
-.travel-index .section-name { display:grid; gap:.3rem; max-width:48%; }
-.travel-index .section-name small { font-size:.91rem; line-height:1.45; color:#45627a; }
-#trips .section-name small { color:#3e665e; }
-.travel-index .dot { padding-inline:.28rem; }
-.travel-index summary svg { position:absolute; width: min(44%,24rem); height:100%; bottom:0; right:9%; pointer-events:none; }
-.travel-index summary::after { content: ''; width: .58rem; height:.58rem; border: solid currentColor; border-width: 0 .125rem .125rem 0; transform: translateY(-20%) rotate(45deg); }
-.travel-index details[open] summary::after { transform: translateY(20%) rotate(225deg); }
-.travel-index summary:hover { background: color-mix(in srgb,var(--base) 94%,var(--accent)); }
-.travel-index :focus-visible { outline: 3px solid #16689c; outline-offset: -4px; }
-.travel-index .entries { padding: .3rem clamp(1rem,3.8vw,2rem); }
-.travel-index .entries h2 { display:flex; align-items:center; gap:1.2rem; color:var(--accent); margin:1.15rem 0 .35rem; scroll-margin:20px; letter-spacing:.01em; font:400 clamp(1.375rem,2.4vw,1.5625rem)/1.15 var(--book); font-variant-numeric:lining-nums; }
-.travel-index .entries h2:not(:first-of-type) { margin-top:2.1rem; }
-.travel-index .entries h2::after { content:''; flex:1; height:1px; background:var(--rule); }
-.travel-index .entries a { display:grid; grid-template-columns: 9rem minmax(0,1fr) 1rem; align-items:baseline; gap: .9rem; padding: 1rem 0; line-height:1.55; font-size:1rem; color:#183e54; }
-.travel-index .entries a+a { border-top: 1px solid #e8efef; }
-.travel-index .entries a::after { content: '→'; color: var(--accent); align-self:center; justify-self:end; }
-.travel-index .entries a:hover { text-decoration:none; }
-.travel-index .entries a:hover b, .travel-index .entries a:focus-visible b { text-decoration:underline; text-underline-offset:.2em; color:var(--accent); }
-.travel-index .dates { color:#536b7b; font-size:.88rem; font-variant-numeric:tabular-nums; white-space:nowrap; }
-#annuals .entries>a { grid-template-columns:minmax(0,1fr) 1rem; }
-#annuals .entries>a b { font:400 1.25rem/1.26 var(--book); }
-.travel-index .places { display:block; font-size:.92rem; color:#516b73; text-wrap:pretty; }
-.travel-home { font-size:.92rem; }
-.travel-home a { color:#175e85; }
-.main-content .site-footer { margin:0; padding:0; border:0; }
-.site-footer .site-footer-credits { color:#627986; font-size:.8rem; }
-.site-footer .site-footer-credits a { color:inherit; }
-@media (max-width:42rem) {
-  #annuals .entries>a { gap:.8rem; padding:.88rem 0; }
-  #annuals .entries>a b { font-size:1.1rem; }
-}
-@media (max-width:38rem) {
-  .travel-index summary { height:clamp(4.5rem,20vw,5.25rem); }
-}
-@media (max-width:23rem) {
-  .travel-index summary { padding-inline:1rem; }
-  .travel-index summary strong { letter-spacing:.04em; }
-  #annuals .entries>a { gap:.45rem; }
-  #annuals .entries>a b { font-size:1rem; }
-}
-.travel-index .essay-toggle:not([hidden]){display:flex;align-items:center;gap:1.55rem;padding:.65rem 0 0;margin-bottom:1.65rem;border-bottom:1px solid var(--rule)}
-.essay-toggle button{font-family:inherit;font-size:.95rem;line-height:1.5;background:none;cursor:pointer;border:none;color:#526b76;border-bottom:2px solid transparent;padding:.65rem 0 .65rem}
-.essay-toggle button[aria-pressed=true]{color:#08634e;border-color:currentColor;font-weight:600}
-.essay-toggle small{font-weight:400;margin-left:.24rem}
-.travel-index .entries a[hidden]{display:none}
-.travel-index .entries a.essay{scroll-margin:20vh}
-.essaytag{font-size:.64rem;letter-spacing:.085em;text-transform:uppercase;white-space:nowrap;margin-left:.36rem;color:#176b5d;font-weight:600;vertical-align:.12em}
-.essaytag:before{content:"";display:inline-block;width:.98rem;height:.68rem;vertical-align:-.04rem;background:currentColor;margin-right:.27rem;clip-path:polygon(0 100%,32% 30%,48% 55%,71% 0,100% 100%)}
-.travel-index #trips .entries:has(.essay-toggle button:last-child[aria-pressed=true]) .essaytag{display:none}
-@media(max-width:380px){.travel-index .essay-toggle:not([hidden]){gap:1rem}.essay-toggle button{font-size:.86rem}.essaytag{font-size:.58rem}}
-
-#trips .entries>a{scroll-margin-block:22vh;padding:1.04rem 0}
-#trips .entries>a[hidden]{display:none}
-#trips .entries>a b{font:400 1.25rem/1.23 var(--book);color:#293e43;text-wrap:pretty}
-#trips .places{margin-top:.22rem;line-height:1.52;color:#52686e;font-size:.92rem}
-#trips .dates{font-size:1rem;line-height:1.4;font-weight:400}
-#trips .dates time:first-child:not(:only-child){margin-right:.08em}
-#trips .dates time+time{margin-left:.08em}
-#trips .entries h2 a{display:inline-flex;font:500 .78rem/1.3 "Open Sans",Arial,sans-serif;color:var(--accent);padding:.5rem 0;white-space:nowrap;gap:.2rem;align-self:center;order:2;align-items:center}
-#trips .entries h2 a:after{content:"↑";margin-left:.1em}
-#trips .entries h2 a:hover{text-decoration:underline}
-#trips .trip-tools{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:0 .9rem;border-bottom:1px solid var(--rule);padding-top:.6rem;scroll-margin-top:.6rem}
-#trips .essay-toggle:not([hidden]){margin:0;padding:0;border-bottom:0;gap:1.25rem}
-#trips .essay-toggle button{padding:.68rem 0}
-.travel-index .year-links{display:flex;flex-wrap:wrap;gap:0 1.25rem}
-.travel-index .entries .year-links a{font:400 1.05rem/1.2 var(--book);padding:.82rem 0 .76rem;display:block;color:var(--accent);border-top:0;font-variant-numeric:lining-nums}
-.travel-index .year-links a:hover{text-decoration:underline;text-underline-offset:.2em}
-.travel-index .year-links a:after{content:none}
-#annuals .year-links{justify-content:flex-end;border-bottom:1px solid var(--rule);padding-top:.6rem}
-#trips .entries>a:target b,#trips .entries>a:hover b{color:var(--accent)}
-#trips .essaytag{display:inline-block;font-size:.6rem;vertical-align:.22em;margin-left:.48rem}
-@media (max-width:42rem){
- #trips .entries>a{grid-template-columns:minmax(0,1fr) 1rem;gap:.15rem .5rem;padding:.96rem 0}
- #trips .entries>a:after{grid-area:1/2/3/3}
- #trips .places{font-size:.87rem}
- #trips .dates{font-size:.92rem}
- .travel-index .entries h2{margin-top:1rem}
- .travel-index .year-links{gap:0 1.7rem}
- .travel-index .entries .year-links a{padding:.57rem 0 .68rem}
-}
-@media(max-width:415px){
- #trips .essay-toggle:not([hidden]){gap:1rem}
- #trips .essay-toggle button{font-size:.85rem}
- #trips .essay-toggle small{margin-left:0}
- #trips .essaytag{font-size:.56rem;letter-spacing:.065em;margin-left:.18rem}
-}
-@media(max-width:355px){#trips .essay-toggle:not([hidden]){gap:.7rem}#trips .essay-toggle button{font-size:.8rem}}
-
-.latest { margin-top:2.1rem; }
-#trips[open] ~ .latest { display:none; }
-.latest .dateline { display:flex; align-items:center; gap:1rem; margin-bottom:1.05rem; }
-.latest .dateline h2 { display:flex; align-items:center; gap:1.1rem; flex:1; margin:0; font:400 1.55rem/1.26 var(--book); color:#233f48; }
-.latest .dateline h2::after { content:""; height:1px; background:#cddfdb; flex:1; }
-.latest .dateline time { font-size:.84rem; color:#52686e; font-variant-numeric:lining-nums; }
-.story-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.15rem; }
-.story-grid a { display:flex; flex-direction:column; color:#233f48; }
-.story-grid .caption { display:flex; flex-direction:column; flex:1; justify-content:space-between; }
-.story-grid a:hover { text-decoration:none; }
-.story-grid a:is(:hover,:focus-visible) .story-title { color:#0e715d; text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:.2em; }
-.story-grid .picture { display:block; overflow:hidden; border-radius:.42rem; }
-.story-grid img { display:block; width:100%; aspect-ratio:1.59; object-fit:cover; }
-.story-grid .story-title { font:400 clamp(1.11rem,1.8vw,1.28rem)/1.22 var(--book); margin:.7rem 0 .24rem; text-wrap:balance; }
-.story-grid .place { color:#52686e; font-size:.87rem; line-height:1.5; text-wrap:balance; }
-.story-grid .place time { white-space:nowrap; }
-.story-grid a:focus-visible { outline-offset:4px; }
-@media(prefers-reduced-motion:no-preference) and (hover:hover) {
-  .story-grid img { transition:transform .35s ease; }
-  .story-grid a:hover img { transform:scale(1.035); }
-}
-@media (max-width:60rem) {
-  .main-content { padding-inline:clamp(1rem,4vw,2.4rem); }
-  .story-grid { gap:.95rem; }
-  .story-grid .place { font-size:.8rem; }
-  .story-grid img { aspect-ratio:1.4; }
-}
-@media(max-width:44rem) {
-  .travel-index { padding-bottom:1.6rem; margin-bottom:1rem; }
-  .travel-index .section-name small { display:none; }
-  .travel-index .section-name { max-width:none; }
-  .travel-index summary svg { right:12%; width:46%; }
-  .latest { margin-top:1.6rem; }
-  .latest .dateline { margin-bottom:.84rem; gap:.65rem; }
-  .latest .dateline h2 { font-size:1.36rem; gap:.65rem; }
-  .latest .dateline time { font-size:.78rem; }
-  .story-grid { grid-template-columns:minmax(0,1fr); gap:.95rem; }
-  .story-grid a { display:grid; grid-template-columns:34% minmax(0,1fr); align-items:center; gap:clamp(.85rem,3.8vw,1.35rem); }
-  .story-grid .story-title { font-size:1.12rem; margin:0 0 .25rem; }
-  .story-grid img { aspect-ratio:1.38; min-height:5rem; }
-  .main-content .site-footer { margin-right:auto; }
-  .travel-home { width:100%; margin-bottom:.5rem; }
-}
-@media(max-width:25rem) {
-  .latest .dateline time span { display:none; }
-}
-@media(max-width:23rem) {
-  .latest .dateline h2 { font-size:1.22rem; }
-  .story-grid .story-title { font-size:1.02rem; }
-  .story-grid .place { font-size:.76rem; }
-}
-@media(max-width:19rem) {
-  .travel-index summary svg, .latest .dateline time { display:none; }
-}
-</style>
 
 <div class="travel-index" id="travel-and-transport">
   <details id="annuals">
@@ -407,7 +248,6 @@ body::before { content:""; position:fixed; z-index:-1; inset:0; pointer-events:n
     </div>
   </section>
 </div>
-<div class="travel-home"><a class="home-link" href="..">← Back to homepage</a></div>
 
 <script>
 (()=>{
