@@ -15,5 +15,42 @@
 <body id="top">
   <a id="skip-to-content" href="#content">Skip to content</a>
   {{ content }}
+  <script>
+    (() => {
+      const link = document.getElementById('travel-and-transport');
+      const network = navigator.connection;
+      if (!link || !navigator.onLine || network?.saveData || ['slow-2g', '2g'].includes(network?.effectiveType)) return;
+
+      function warmImage(url) {
+        const image = new Image();
+        image.fetchPriority = 'low';
+        image.src = url;
+      }
+
+      // Warm the cache without delaying a click or loading any journals.
+      const page = fetch(link.href, { priority: 'low', mode: 'same-origin' })
+        .then(response => response.ok ? response.text() : '')
+        .catch(() => '');
+      warmImage('/travel/horizon.svg');
+
+      // Read the current covers only on intent. The template stays detached.
+      let started = false;
+      async function warmCovers() {
+        if (started) return;
+        started = true;
+        const template = document.createElement('template');
+        template.innerHTML = await page;
+        for (const img of template.content.querySelectorAll('.story-grid img[src]')) {
+          const url = new URL(img.getAttribute('src'), link.href);
+          if (url.origin === location.origin) warmImage(url);
+        }
+      }
+      let timer;
+      link.addEventListener('pointerenter', () => { timer = setTimeout(warmCovers, 90); });
+      link.addEventListener('pointerleave', () => clearTimeout(timer));
+      link.addEventListener('focus', warmCovers);
+      link.addEventListener('pointerdown', warmCovers);
+    })();
+  </script>
 </body>
 </html>
