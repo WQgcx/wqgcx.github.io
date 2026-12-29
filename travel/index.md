@@ -1,6 +1,14 @@
 ---
 layout: default
 title: Travel and Transport
+# Add each new year once, with its published reports in reading order.
+annuals:
+  - year: "2026"
+    reports:
+      - title: Travel Year in Review
+        url: /travel/annual/2026-travel.html
+      - title: Air & Rail Year in Review
+        url: /travel/annual/2026-air-rail.html
 # Optional captions for the cover photographs, independent of trip order.
 latest_updated: "2026-12-27"
 essay_photos:
@@ -20,13 +28,17 @@ essay_photos:
 ---
 
 <style>
-/* The site theme supplies the original Travel and Transport banner. */
+/* Keep the theme's banner dimensions and typography. */
+.page-header { background-image:url("/travel/horizon.svg"),linear-gradient(120deg,#155799,#159957); background-size:100% 100%; background-repeat:no-repeat; }
+.page-header .project-name { text-shadow:0 2px 14px #062d4633; }
+body { background:#fbfcfa; }
+body::before { content:""; position:fixed; z-index:-1; inset:0; pointer-events:none; background:url("/travel/relief.svg") left top/100% 100% no-repeat; }
 @media (max-width:22rem) {
   .page-header .project-name { font-size:clamp(1.45rem,8vw,1.75rem); }
 }
 .main-content { max-width:68rem; padding-inline:clamp(1rem,6vw,4rem); margin-inline:auto; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; }
 .travel-index { --book: Georgia,"Times New Roman","Songti SC",serif; width:100%; min-width:0; margin:.75rem auto 1.25rem; padding-bottom:2.1rem; border-bottom:1px solid #dbe7e6; color: #173c55; }
-.travel-index details { --accent: #155799; --base: #eaf4fc; --rule: #d3e4ef; border: 1px solid var(--rule); border-radius: .85rem; overflow: hidden; }
+.travel-index details { --accent: #155799; --base: #eaf4fc; --rule: #d3e4ef; border: 1px solid var(--rule); border-radius: .85rem; overflow: hidden; background:#fff; }
 .travel-index #trips { --accent: #0e715d; --base: #e9f6f1; --rule: #cfe7de; margin-top: 1.15rem; }
 .travel-index summary { display: flex; position: relative; align-items: center; justify-content: space-between; padding: 0 clamp(1.25rem,4vw,2.1rem); height: clamp(5rem,10vw,6.875rem); background: var(--base); color: var(--accent); list-style: none; cursor: pointer; overflow: hidden; }
 .travel-index summary::-webkit-details-marker { display:none; }
@@ -41,7 +53,8 @@ essay_photos:
 .travel-index summary:hover { background: color-mix(in srgb,var(--base) 94%,var(--accent)); }
 .travel-index :focus-visible { outline: 3px solid #16689c; outline-offset: -4px; }
 .travel-index .entries { padding: .3rem clamp(1rem,3.8vw,2rem); }
-.travel-index .entries h2 { display:flex; align-items:center; gap:1.2rem; font-size:1.14rem; font-weight:700; color:var(--accent); margin:1.15rem 0 .35rem; }
+.travel-index .entries h2 { display:flex; align-items:center; gap:1.2rem; color:var(--accent); margin:1.15rem 0 .35rem; scroll-margin:20px; letter-spacing:.01em; font:400 clamp(1.375rem,2.4vw,1.5625rem)/1.15 var(--book); font-variant-numeric:lining-nums; }
+.travel-index .entries h2:not(:first-of-type) { margin-top:2.1rem; }
 .travel-index .entries h2::after { content:''; flex:1; height:1px; background:var(--rule); }
 .travel-index .entries a { display:grid; grid-template-columns: 9rem minmax(0,1fr) 1rem; align-items:baseline; gap: .9rem; padding: 1rem 0; line-height:1.55; font-size:1rem; color:#183e54; }
 .travel-index .entries a+a { border-top: 1px solid #e8efef; }
@@ -49,8 +62,8 @@ essay_photos:
 .travel-index .entries a:hover { text-decoration:none; }
 .travel-index .entries a:hover b, .travel-index .entries a:focus-visible b { text-decoration:underline; text-underline-offset:.2em; color:var(--accent); }
 .travel-index .dates { color:#536b7b; font-size:.88rem; font-variant-numeric:tabular-nums; white-space:nowrap; }
-#annuals .entries a b, #annuals .dates { font: 400 1.25rem/1.26 var(--book); font-variant-numeric: lining-nums; }
-#annuals .dates { color:var(--accent); }
+#annuals .entries>a { grid-template-columns:minmax(0,1fr) 1rem; }
+#annuals .entries>a b { font:400 1.25rem/1.26 var(--book); }
 .travel-index .places { display:block; font-size:.92rem; color:#516b73; text-wrap:pretty; }
 .travel-home { font-size:.92rem; }
 .travel-home a { color:#175e85; }
@@ -58,8 +71,8 @@ essay_photos:
 .site-footer .site-footer-credits { color:#627986; font-size:.8rem; }
 .site-footer .site-footer-credits a { color:inherit; }
 @media (max-width:42rem) {
-  #annuals .entries a { grid-template-columns:auto minmax(0,1fr) 1rem; gap:.8rem; padding:.88rem 0; }
-  #annuals .entries a b, #annuals .dates { font-size:1.1rem; }
+  #annuals .entries>a { gap:.8rem; padding:.88rem 0; }
+  #annuals .entries>a b { font-size:1.1rem; }
 }
 @media (max-width:38rem) {
   .travel-index summary { height:clamp(4.5rem,20vw,5.25rem); }
@@ -67,8 +80,8 @@ essay_photos:
 @media (max-width:23rem) {
   .travel-index summary { padding-inline:1rem; }
   .travel-index summary strong { letter-spacing:.04em; }
-  #annuals .entries a { gap:.45rem; }
-  #annuals .entries a b, #annuals .dates { font-size:1rem; }
+  #annuals .entries>a { gap:.45rem; }
+  #annuals .entries>a b { font-size:1rem; }
 }
 .travel-index .essay-toggle:not([hidden]){display:flex;align-items:center;gap:1.55rem;padding:.65rem 0 0;margin-bottom:1.65rem;border-bottom:1px solid var(--rule)}
 .essay-toggle button{font-family:inherit;font-size:.95rem;line-height:1.5;background:none;cursor:pointer;border:none;color:#526b76;border-bottom:2px solid transparent;padding:.65rem 0 .65rem}
@@ -88,18 +101,17 @@ essay_photos:
 #trips .dates{font-size:1rem;line-height:1.4;font-weight:400}
 #trips .dates time:first-child:not(:only-child){margin-right:.08em}
 #trips .dates time+time{margin-left:.08em}
-#trips .entries h2{scroll-margin:20px;letter-spacing:.01em;font:400 clamp(1.375rem,2.4vw,1.5625rem)/1.15 var(--book);font-variant-numeric:lining-nums}
-#trips .entries h2:not(:first-of-type){margin-top:2.1rem}
 #trips .entries h2 a{display:inline-flex;font:500 .78rem/1.3 "Open Sans",Arial,sans-serif;color:var(--accent);padding:.5rem 0;white-space:nowrap;gap:.2rem;align-self:center;order:2;align-items:center}
 #trips .entries h2 a:after{content:"↑";margin-left:.1em}
 #trips .entries h2 a:hover{text-decoration:underline}
 #trips .trip-tools{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:0 .9rem;border-bottom:1px solid var(--rule);padding-top:.6rem;scroll-margin-top:.6rem}
 #trips .essay-toggle:not([hidden]){margin:0;padding:0;border-bottom:0;gap:1.25rem}
 #trips .essay-toggle button{padding:.68rem 0}
-#trips .year-links{display:flex;gap:1.25rem}
-#trips .year-links a{font:400 1.05rem/1.2 var(--book);padding:.82rem 0 .76rem;display:block;color:var(--accent);border-top:0;font-variant-numeric:lining-nums}
-#trips .year-links a:hover{text-decoration:underline;text-underline-offset:.2em}
-#trips .year-links a:after{content:none}
+.travel-index .year-links{display:flex;flex-wrap:wrap;gap:0 1.25rem}
+.travel-index .entries .year-links a{font:400 1.05rem/1.2 var(--book);padding:.82rem 0 .76rem;display:block;color:var(--accent);border-top:0;font-variant-numeric:lining-nums}
+.travel-index .year-links a:hover{text-decoration:underline;text-underline-offset:.2em}
+.travel-index .year-links a:after{content:none}
+#annuals .year-links{justify-content:flex-end;border-bottom:1px solid var(--rule);padding-top:.6rem}
 #trips .entries>a:target b,#trips .entries>a:hover b{color:var(--accent)}
 #trips .essaytag{display:inline-block;font-size:.6rem;vertical-align:.22em;margin-left:.48rem}
 @media (max-width:42rem){
@@ -107,9 +119,9 @@ essay_photos:
  #trips .entries>a:after{grid-area:1/2/3/3}
  #trips .places{font-size:.87rem}
  #trips .dates{font-size:.92rem}
- #trips .entries h2{margin-top:1rem}
- #trips .year-links{gap:1.7rem}
- #trips .year-links a{padding:.57rem 0 .68rem}
+ .travel-index .entries h2{margin-top:1rem}
+ .travel-index .year-links{gap:0 1.7rem}
+ .travel-index .entries .year-links a{padding:.57rem 0 .68rem}
 }
 @media(max-width:415px){
  #trips .essay-toggle:not([hidden]){gap:1rem}
@@ -211,8 +223,17 @@ essay_photos:
       </svg>
     </summary>
     <div class="entries">
-      <a href="/travel/annual/2026-travel.html"><span class="dates">2026</span><span><b>Travel Year in Review</b></span></a>
-      <a href="/travel/annual/2026-air-rail.html"><span class="dates">2026</span><span><b>Air &amp; Rail Year in Review</b></span></a>
+      {% if page.annuals.size > 1 %}
+      <nav class="year-links" aria-label="Jump to annual year">
+        {% for edition in page.annuals %}<a href="#annual-{{ edition.year }}">{{ edition.year }}</a>{% endfor %}
+      </nav>
+      {% endif %}
+      {% for edition in page.annuals %}
+      <h2 id="annual-{{ edition.year }}">{{ edition.year }}</h2>
+      {% for report in edition.reports %}
+      <a href="{{ report.url | escape }}" aria-label="{{ edition.year }} {{ report.title | escape }}"><b>{{ report.title | escape }}</b></a>
+      {% endfor %}
+      {% endfor %}
     </div>
   </details>
   <details id="trips">
@@ -404,7 +425,12 @@ essay_photos:
  if(history.state?.essaysOnly)buttons[1].click();
  function reveal(){
   const dest=document.getElementById(location.hash.slice(1));
-  if(dest===document.getElementById('annuals')){dest.open=true;return}
+  const annuals=document.getElementById('annuals');
+  if(dest&&annuals.contains(dest)){
+   annuals.open=true;
+   if(dest!==annuals)requestAnimationFrame(()=>dest.scrollIntoView({block:'start'}));
+   return;
+  }
   if(dest&&trips.contains(dest)){
    trips.open=true;
    if(dest.closest('a[hidden]'))buttons[0].click();

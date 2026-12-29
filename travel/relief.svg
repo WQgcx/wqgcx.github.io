@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="100%" viewBox="0 0 1600 1000" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="wash">
+      <stop stop-color="#dfecf1" stop-opacity=".65"/><stop offset=".27" stop-color="#fff" stop-opacity=".2"/>
+      <stop offset=".73" stop-color="#fff" stop-opacity=".2"/><stop offset="1" stop-color="#dfefea" stop-opacity=".75"/>
+    </linearGradient>
+    <linearGradient id="fade">
+      <stop stop-color="#528f9c" stop-opacity=".14"/><stop offset=".245" stop-color="#528f9c" stop-opacity="0"/>
+      <stop offset=".755" stop-color="#3d907f" stop-opacity="0"/><stop offset="1" stop-color="#3d907f" stop-opacity=".14"/>
+    </linearGradient>
+    <path id="ridge" d="M60-160Q-53-85-25 0C3 85 228 121 230 265S92 405 112 506 90 663-6 715-87 852 7 926 125 1118 80 1213"/>
+    <g id="band">
+      <use xlink:href="#ridge"/><use xlink:href="#ridge" x="16"/>
+      <use xlink:href="#ridge" x="33"/><use xlink:href="#ridge" x="51"/>
+      <use xlink:href="#ridge" x="70"/>
+    </g>
+    <g id="terrain">
+      <use xlink:href="#band" x="-180"/>
+      <use xlink:href="#band" x="-90"/>
+      <use xlink:href="#band"/><use xlink:href="#band" x="90"/>
+      <use xlink:href="#band" x="180"/>
+      <use xlink:href="#band" x="270"/>
+      <use xlink:href="#band" x="360"/>
+    </g>
+    <mask id="lines">
+      <g fill="none" stroke="#fff" stroke-width="1">
+        <use xlink:href="#terrain" transform="translate(-15 120)"/>
+        <use xlink:href="#terrain" transform="translate(1580 1020) rotate(180)"/>
+      </g>
+    </mask>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#wash)"/>
+  <rect width="1600" height="1000" fill="url(#fade)" mask="url(#lines)"/>
+</svg>
