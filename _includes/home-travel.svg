@@ -1,0 +1,23 @@
+<svg class="art" viewBox="0 0 180 128" aria-hidden="true">
+  <defs>
+    <clipPath id="viaduct"><path d="M0 64H165V110H0Z"/></clipPath>
+  </defs>
+  <ellipse cx="92" cy="116" rx="82" ry="4" fill="#c1dfd4"/>
+  <circle cx="122" cy="45" r="26" fill="#ffbf58"/>
+  <path fill="#fff" d="M8 56q0-7 11-7 9-17 22-4 14 0 16 11ZM119 38q3-6 10-6 10-16 21-4 11-2 16 10Z"/>
+  <path d="m11 88 34-32 10 5 31-31 34 31 16-8 39 45H9Z" fill="#9cd5c7"/>
+  <path d="m55 61 31-31 34 31-21-12-5 5-10-10-9 10-4-3Z" fill="white"/>
+  <path d="m3 100 37-29 21 9 23-19 31 13 24-11 38 38Z" fill="#51ad98"/>
+  <path fill="#8ed1dc" d="M34 79H153V115H34Z"/>
+  <path fill="#317e78" d="M23 91h131v24h-10v-6a11 11 0 0 0-22 0v6h-6v-6a11 11 0 0 0-22 0v6h-6v-6a11 11 0 0 0-22 0v6h-6v-6a11 11 0 0 0-22 0v6H23Z"/>
+  <g clip-path="url(#viaduct)">
+    <path fill="#fffdf1" d="M26 76h85q9 0 17 4l21 10H26Z"/>
+    <path d="M26 88h121" stroke="#ec7042" stroke-width="2.3"/>
+    <path d="M26 81H107" stroke="#154d61" stroke-width="5.2" stroke-dasharray="7 3"/>
+    <path fill="#154d61" d="M114 78h8l14 7H122Z"/>
+    <path d="M21 91H154" stroke="#174c53" stroke-width="3.4"/>
+  </g>
+  <path d="m3 115 14-22-6 2 12-21-5 1L30 52l12 23-5-1 12 21-6-2 14 22ZM126 115l15-24-5 2 10-17-5 2 11-22 11 22-4-2 10 17-5-2 13 24Z" fill="#086358"/>
+  <path d="M13 34Q30 21 44 21" stroke="#277695" stroke-linecap="round" stroke-dasharray="2 4" stroke-width="1.9" fill="none"/>
+  <path fill="#175774" d="m45 21 3-1 6 2 6-1-8-10 4-1 15 8 11-3q10-2 7 3l-15 6-11 14-5 1 5-13-9 2-6 3-2-1 3-5Z"/>
+</svg>

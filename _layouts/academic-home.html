@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#124a65">
+  <title>{{ page.title | escape }} | Peking University</title>
+  {% seo title=false %}
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,700&amp;display=swap">
+  <style>
+    {% include academic-home.css %}
+  </style>
+</head>
+<body id="top">
+  <a id="skip-to-content" href="#content">Skip to content</a>
+  {{ content }}
+</body>
+</html>

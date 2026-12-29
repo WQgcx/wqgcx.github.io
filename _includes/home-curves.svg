@@ -1,0 +1,30 @@
+<svg class="curves" aria-hidden="true" focusable="false" viewBox="0 0 1600 400" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="tint">
+      <stop stop-color="#b9e8ff" stop-opacity=".85"/>
+      <stop offset=".26" stop-color="#b9e8ff" stop-opacity=".13"/>
+      <stop offset=".5" stop-color="#b1ece6" stop-opacity=".69"/>
+      <stop offset="1" stop-color="#ceffda"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#eafff8" opacity=".14"/>
+    </pattern>
+  </defs>
+  <rect x="43%" width="57%" height="100%" fill="url(#grid)"/>
+  <g fill="url(#tint)">
+    <path opacity=".13" d="M0 140Q90 165 154 296T405 357C605 309 620 372 768 265S1031 92 1265 231 1483 71 1600 18V167C1490 172 1457 411 1260 332S959 193 760 343 518 399 405 384 215 455 117 339Q74 283 0 285Z"/>
+    <path opacity=".09" d="M0 306Q85 216 160 270C297 372 289 403 430 376S651 418 801 277 1054 174 1246 270 1466 147 1600 128V248C1422 279 1506 417 1254 367S969 209 804 359 595 387 424 396 324 372 147 312Q56 305 0 364Z"/>
+  </g>
+  <g stroke="url(#tint)" stroke-width="1.5" fill="none">
+    <path opacity=".48" d="M0 201C118 201 104 362 250 377S468 315 603 359 839 80 1016 139 1420 510 1500 236Q1539 117 1600 93"/>
+    <path opacity=".34" d="M0 263C126 248 145 277 241 346S482 366 550 388 744 395 850 214 1105 193 1270 289 1471 92 1600 68"/>
+    <path opacity=".32" d="M0 327Q89 249 165 308C256 379 301 401 427 378S605 418 776 292 949 197 1180 268 1414 407 1496 310Q1552 244 1600 239"/>
+    <path opacity=".64" d="M0 307C132 230 142 395 320 372S546 413 737 289 938 162 1229 239 1423 173 1600 148"/>
+    <path opacity=".17" d="M677 400C805 394 839 235 931 145S1218 230 1330 165 1441 36 1600 44"/>
+  </g>
+  <g fill="#e2fff2" opacity=".65">
+    <circle cx="60" cy="290" r="3.2"/><circle cx="140" cy="325" r="3.2"/>
+    <circle cx="320" cy="372" r="3.2"/><circle cx="603" cy="359" r="3.2"/>
+    <circle cx="737" cy="289" r="3.2"/><circle cx="1500" cy="236" r="3.2"/>
+  </g>
+</svg>

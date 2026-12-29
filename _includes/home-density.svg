@@ -1,0 +1,10 @@
+<svg aria-hidden="true" viewBox="0 0 170 90" fill="none">
+  <path d="M5 77H165M5 51H165M5 25H165" stroke="#d0e3de" stroke-dasharray="3 4"/>
+  <path d="M5 76C37 76 41 13 68 13S92 76 132 76Z" fill="#a5dacd" fill-opacity=".72"/>
+  <path d="M35 76C76 76 82 30 106 30S135 76 165 76Z" fill="#f3c27b" fill-opacity=".59"/>
+  <g stroke-width="2.3" stroke-linecap="round">
+    <path d="M5 76C37 76 41 13 68 13S92 76 132 76" stroke="#137868"/>
+    <path d="M35 76C76 76 82 30 106 30S135 76 165 76" stroke="#c07d2e"/>
+  </g>
+  <path d="M68 13V77M106 30V77" stroke="#345765" stroke-dasharray="3 4" opacity=".55"/>
+</svg>

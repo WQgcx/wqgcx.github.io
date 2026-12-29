@@ -1,0 +1,10 @@
+<svg aria-hidden="true" viewBox="0 0 170 90" fill="none">
+  <path d="M5 77H165M5 51H165M5 25H165" stroke="#d4e5e9" stroke-dasharray="3 4"/>
+  <path d="M5 39Q22 34 31 42C51 26 70 0 87 9S104 53 116 56C134 39 150 19 165 19V48C145 46 132 62 116 70 86 77 84 19 67 34S46 69 31 56Q18 57 5 69Z" fill="#cfe8f3"/>
+  <path d="M5 54C18 51 24 54 31 49 47 39 60 17 75 19 97 21 91 67 116 63 130 61 147 30 165 34" stroke="#1b6c99" stroke-width="2.4" stroke-linecap="round"/>
+  <g fill="#19658c" stroke="#fff" stroke-width="1.5">
+    <circle cx="17" cy="51" r="4"/><circle cx="31" cy="49" r="4"/><circle cx="49" cy="36" r="4"/>
+    <circle cx="79" cy="18" r="4"/><circle cx="94" cy="42" r="4"/><circle cx="116" cy="63" r="4"/>
+    <circle cx="147" cy="39" r="4"/>
+  </g>
+</svg>
