@@ -6,9 +6,9 @@
   <meta name="theme-color" content="#124a65">
   <title>{{ page.title | escape }} | Peking University</title>
   {% seo title=false %}
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,700&amp;display=swap">
+  <link rel="preload" href="/assets/fonts/open-sans-latin-v44.woff2" as="font" type="font/woff2" crossorigin>
   <style>
+    {% include index-fonts.css %}
     {% include academic-home.css %}
   </style>
 </head>
@@ -16,49 +16,7 @@
   <a id="skip-to-content" href="#content">Skip to content</a>
   {{ content }}
   <script>
-    (() => {
-      const network = navigator.connection;
-      if (!navigator.onLine || network?.saveData || ['slow-2g', '2g'].includes(network?.effectiveType)) return;
-
-      // Only fetch the two directories. PDFs stay on demand.
-      function warmIndex(link) {
-        return fetch(link.href, { priority: 'low', mode: 'same-origin' })
-          .then(response => response.ok ? response.text() : '')
-          .catch(() => '');
-      }
-      const notes = document.getElementById('courses');
-      if (notes) warmIndex(notes);
-
-      const link = document.getElementById('travel-and-transport');
-      if (!link) return;
-
-      function warmImage(url) {
-        const image = new Image();
-        image.fetchPriority = 'low';
-        image.src = url;
-      }
-
-      const page = warmIndex(link);
-      warmImage('/travel/horizon.svg');
-
-      // Read the current covers only on intent. The template stays detached.
-      let started = false;
-      async function warmCovers() {
-        if (started) return;
-        started = true;
-        const template = document.createElement('template');
-        template.innerHTML = await page;
-        for (const img of template.content.querySelectorAll('.story-grid img[src]')) {
-          const url = new URL(img.getAttribute('src'), link.href);
-          if (url.origin === location.origin) warmImage(url);
-        }
-      }
-      let timer;
-      link.addEventListener('pointerenter', () => { timer = setTimeout(warmCovers, 90); });
-      link.addEventListener('pointerleave', () => clearTimeout(timer));
-      link.addEventListener('focus', warmCovers);
-      link.addEventListener('pointerdown', warmCovers);
-    })();
+    {% include index-warmup.js %}
   </script>
 </body>
 </html>

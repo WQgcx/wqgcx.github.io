@@ -6,9 +6,9 @@
   <meta name="theme-color" content="#126884">
   {% seo %}
   <link rel="preload" href="/travel/horizon.svg" as="image" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,700&amp;display=swap">
+  <link rel="preload" href="/assets/fonts/open-sans-latin-v44.woff2" as="font" type="font/woff2" crossorigin>
   <style>
+    {% include index-fonts.css %}
     {% include travel-index.css %}
   </style>
 </head>
@@ -30,5 +30,8 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg>
     </a>
   </footer>
+  <script>
+    {% include index-warmup.js %}
+  </script>
 </body>
 </html>

@@ -17,14 +17,17 @@ essay_photos:
     place: "Kirishima, Japan"
     taken: "2026-12-01"
     cover: "/travel_static/20261126JP_photos/JP_050.avif"
+    preview: "20261126JP-050"
     alt: "A volcanic peak framed by red maples in the Kirishima Highlands"
   "20261114CN":
     place: "Panzhihua, China"
     taken: "2026-11-16"
+    preview: "20261114CN-32"
     alt: "Blue water winding between steep slopes near Panzhihua"
   "20261018CN":
     place: "Zepu, China"
     taken: "2026-10-19"
+    preview: "20261018CN-14"
     alt: "Golden poplars reflected in a quiet channel in Zepu"
 ---
 
@@ -238,7 +241,15 @@ essay_photos:
         {% assign cover = photo.cover | default: journal.cover | default: journal.first | replace: '../../travel_static/', '/travel_static/' %}
         {% assign taken = photo.taken | default: departure %}
         <a href="./{{ trip }}/" data-departure="{{ departure }}">
-          <span class="picture"><img src="{{ cover | escape }}" alt="{{ photo.alt | escape }}" decoding="async"></span>
+          <span class="picture"><img
+            {% if photo.preview %}
+              src="/travel/folio/covers/{{ photo.preview }}-720.avif"
+              srcset="/travel/folio/covers/{{ photo.preview }}-480.avif 480w, /travel/folio/covers/{{ photo.preview }}-720.avif 720w"
+              sizes="(max-width: 44rem) 32vw, (max-width: 68rem) 30vw, 308px"
+            {% else %}
+              src="{{ cover | escape }}"
+            {% endif %}
+            alt="{{ photo.alt | escape }}" decoding="async"></span>
           <span class="caption">
             <span class="story-title">{{ journal.title | split: " · " | first | escape }}</span>
             <span class="place">{% if photo.place %}{{ photo.place | escape }} · {% endif %}<time datetime="{{ taken }}">{{ taken | date: "%b %Y" }}</time></span>

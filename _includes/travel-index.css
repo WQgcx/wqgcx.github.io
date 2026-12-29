@@ -13,7 +13,7 @@ a:hover { text-decoration:underline; }
 #skip-to-content:focus { transform:none; }
 
 .page-header { text-align:center; color:white; padding:5rem 1rem 7rem; background:url("/travel/horizon.svg") center/100% 100% no-repeat,linear-gradient(120deg,#155799,#159957); }
-.project-name { margin:0; font-size:3.25rem; text-shadow:0 2px 14px #062d4633; }
+.project-name { margin:0; font:400 clamp(3rem,5.1vw,4.55rem)/1.15 Georgia,"Times New Roman",serif; letter-spacing:-.035em; text-shadow:0 2px 14px #062d4633; }
 .main-content, .travel-footer { max-width:68rem; padding-inline:clamp(1rem,6vw,4rem); margin-inline:auto; }
 .main-content { padding-top:2rem; font-size:1.1rem; overflow-wrap:break-word; }
 .travel-footer { display:flex; align-items:center; justify-content:space-between; gap:.5rem; flex-wrap:wrap; padding-block:.65rem 1.55rem; font-size:.92rem; color:#20566b; }
@@ -21,11 +21,10 @@ a:hover { text-decoration:underline; }
 .travel-footer svg { width:1.2em; height:1.2em; fill:none; stroke:currentColor; stroke-width:1.5; stroke-linecap:round; stroke-linejoin:round; }
 @media (max-width:64rem) {
   .page-header { padding-block:3rem 5rem; }
-  .project-name { font-size:2.25rem; }
 }
 @media (max-width:42rem) {
   .page-header { padding-block:2rem 4rem; }
-  .project-name { font-size:clamp(1.45rem,8vw,1.75rem); }
+  .project-name { font-size:clamp(1.75rem,9vw,3rem); }
   .main-content { font-size:1rem; }
   .travel-footer { padding-block:.35rem 1rem; font-size:.85rem; }
 }

@@ -6,10 +6,9 @@
   <meta name="theme-color" content="#124a65">
   <title>{{ page.title | escape }} | Chengxin Gong</title>
   {% seo title=false %}
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,700&amp;display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,700&amp;display=swap"></noscript>
+  <link rel="preload" href="/assets/fonts/open-sans-latin-v44.woff2" as="font" type="font/woff2" crossorigin>
   <style>
+    {% include index-fonts.css %}
     {% include notes-index.css %}
   </style>
 </head>
@@ -22,7 +21,7 @@
   <header id="lecture-notes">
     <div class="wrap banner">
       <div>
-        <a class="home" href="/" aria-label="Chengxin Gong’s homepage"><svg aria-hidden="true"><use href="#arrow"/></svg> Chengxin Gong</a>
+        <a class="home" href="/"><svg aria-hidden="true"><use href="#arrow"/></svg> Homepage</a>
         <h1>{{ page.title | escape }}</h1>
         <p>For research and non-commercial use only.</p>
       </div>
@@ -111,6 +110,9 @@
   </footer>
   <script>
     {% include notes-index.js %}
+  </script>
+  <script>
+    {% include index-warmup.js %}
   </script>
 </body>
 </html>
