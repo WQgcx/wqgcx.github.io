@@ -173,12 +173,7 @@
       else if (e.key === '0' || e.key === 'Escape') fit.click();
       else if (e.key === '1') actual.click();
     });
-    if (matchMedia('(pointer:coarse)').matches) zoom(minimum());
-    else {
-      stage.scrollLeft = (width - stage.clientWidth) / 2;
-      stage.scrollTop = (height - stage.clientHeight) / 2;
-      zoom(1);
-    }
+    zoom(minimum());
     window.addEventListener('resize', () => zoom(stage.classList.contains('large') ? scale : minimum()));
   };
   photo.src = file.href;
