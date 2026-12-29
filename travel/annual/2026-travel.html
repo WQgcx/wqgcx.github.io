@@ -1347,7 +1347,7 @@ html:not(.reader) .vintage{display:none}
   mask-image:radial-gradient(ellipse 35% 64% at 0% 100%,#000,transparent)
 }
 
-/* Heaven Lake. The dot marks the lake, not an individual camera position. */
+/* Heaven Lake contours */
 .lake .backdrop{
   --x:83%;--y:23%;--scale:min(108vw,154vh);
   background:linear-gradient(111deg,#cce2f0,#eff7fc 44%,#d1e8f5);
@@ -1358,11 +1358,6 @@ html:not(.reader) .vintage{display:none}
   mask-image:linear-gradient(90deg,transparent,#0008 5%,#0003 29%,#0002 55%,#000 76%,#000 93%,transparent),
     linear-gradient(transparent,#000 10%,#000 70%,transparent);
   mask-composite:intersect;opacity:.66;filter:blur(.52px)
-}
-.lake .backdrop::after{
-  inset:auto;left:var(--x);top:var(--y);transform:translate(-50%,-50%);
-  width:clamp(7px,.64vw,14px);aspect-ratio:1;border:2px solid #f7fbff;
-  background:#15537b;border-radius:50%;box-shadow:0 0 0 5px #fff5,0 0 0 6px #18496d45
 }
 @media (max-aspect-ratio:3/2){.lake .backdrop{--x:85%;--scale:96vw}}
 @media (max-aspect-ratio:9/10),(orientation:portrait) and (max-width:700px){
@@ -1646,7 +1641,7 @@ html:not(.reader) .vintage{display:none}
 </main>
 <nav class="bottom" aria-label="Turn pages">
 <span class="folio"><b></b> <span>/</span> 14</span>
-<div class="steps" data-previews="preview/2026-travel.webp?v=16"></div>
+<div class="steps" data-previews="preview/2026-travel.webp?v=17"></div>
 <div class="controls">
 <button class="up" aria-label="Previous page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></button>
 <button class="down" aria-label="Next page"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="forward" d="M12 3v18m-7-7 7 7 7-7"/><path class="restart" d="M4 9a8.5 8.5 0 1 1 .7 7.3M4 3.5V9h5.5"/></svg></button>
