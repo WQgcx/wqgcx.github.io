@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="180" viewBox="0 0 1800 180" preserveAspectRatio="none">
+ <title>Ten Saturdays from Zhalainuoer to Gongyi</title>
+ <defs>
+  <linearGradient id="mist" x2="0" y2="1">
+   <stop stop-color="#6ba6aa"/><stop offset="1" stop-color="#a8cfcb" stop-opacity=".18"/>
+  </linearGradient>
+  <linearGradient id="ink" x2="0" y2="1">
+   <stop stop-color="#316f74"/><stop offset=".76" stop-color="#548d8a"/><stop offset="1" stop-color="#79a89d"/>
+  </linearGradient>
+  <linearGradient id="shore" x2="0" y2="1">
+   <stop stop-color="#578e88"/><stop offset=".5" stop-color="#78a8a0"/><stop offset="1" stop-color="#9ec8bc" stop-opacity="0"/>
+  </linearGradient>
+  <g id="tree">
+   <path d="M-1 0V-22L-7-28-1-24V-39H0L1-27 7-34 2-23 2 0Z"/>
+   <path d="M-2-45Q-10-42-9-34Q-16-26-10-23Q-10-18-5-18L0-17 8-20Q14-23 10-29Q13-33 7-37Q6-45-2-45"/>
+  </g>
+  <g id="grove">
+   <use href="#tree" x="-14" transform="scale(.84)"/>
+   <use href="#tree" x="3" transform="scale(1 1.15)"/>
+   <use href="#tree" x="24" transform="scale(.67)"/>
+  </g>
+  <g id="bird">
+   <path d="M-13-7Q-5-6 0-1Q4-8 15-8Q3-5 0 2Q-4-4-13-7Z"/>
+  </g>
+  <path id="roof" d="M-33-16Q-24-9-10-16L-8-19H8L10-16Q24-9 33-16L30-12Q27-8 19-6H-19Q-28-9-33-16Z"/>
+  <g id="eave">
+   <path d="M-9-11H9Q12-8 19-9L14-6H-14L-19-9Q-12-8-9-11M-10-5H10V0H-10Z"/>
+   <path fill="#d2e7dc" d="M-1-4H1V0H-1ZM-7-4H-6V0H-7ZM6-4H7V0H6Z"/>
+  </g>
+  <g id="pagoda">
+   <path d="M-2-83L0-104 2-83M-10-4H10V0H-10Z"/>
+   <circle cy="-91" r="2.2"/>
+   <use href="#eave" transform="translate(0 -3)"/>
+   <use href="#eave" transform="translate(0 -15) scale(.97 1)"/>
+   <use href="#eave" transform="translate(0 -27) scale(.93 1)"/>
+   <use href="#eave" transform="translate(0 -39) scale(.89 1)"/>
+   <use href="#eave" transform="translate(0 -51) scale(.83 1)"/>
+   <use href="#eave" transform="translate(0 -63) scale(.78 1)"/>
+   <use href="#eave" transform="translate(0 -75) scale(.71 1)"/>
+  </g>
+  <g id="guard">
+   <path d="M-31-7V-14L-26-16Q-36-24-30-42L-31-51Q-46-55-39-62L-34-66Q-28-74-17-69Q-10-67-9-54L-6-44C-2-39 17-38 23-31Q30-25 29-10H23L22-7ZM-35-6H32V0H-35Z"/>
+   <path d="M-26-66Q-16-68-15-56Q-14-49-9-50M-24-23Q-21-19-23-14H-12M-39-57L-32-56M4-21Q0-13 12-13H22" stroke="#c6ded0" fill="none" stroke-width="1.6"/>
+   <circle cx="-31" cy="-62" r="1.4" fill="#c6ded0"/>
+  </g>
+  <g id="house" fill-rule="evenodd">
+    <path d="M0 0V-25H39V0ZM6-19V-10H11V-19ZM15-19V-10H20V-19ZM28 0V-16H34V0Z"/>
+    <path d="M-5-26L0-38 19-37 34-40 44-26Z"/>
+  </g>
+ </defs>
+ <!-- Across the foothills -->
+ <path fill="url(#mist)" opacity=".42" d="M0 34L40 17 89 29 126 36 142 32 211 71 277 73 344 52 368 55 407 27 443 42 498 48 548 61 631 52 703 64 768 57 838 40 872 49 931 19 950 27 978 18 1050 47 1080 41 1160 76 1230 67 1311 48 1379 69 1430 62 1472 39 1500 46 1594 13 1681 37 1701 29 1754 48 1800 40V150H0Z"/>
+ <path fill="url(#mist)" opacity=".55" d="M0 56Q69 35 112 57T229 82Q269 76 316 66T440 60Q523 83 610 71T755 80Q822 96 891 71L954 50 997 57 1043 44 1084 62 1130 70 1197 55 1261 77 1319 69 1390 80 1442 70 1512 55 1556 47 1588 56 1625 42 1670 50 1720 73 1800 59V135H0Z"/>
+ <g fill="#72a49b" opacity=".8">
+  <use href="#grove" transform="translate(14 105) scale(1.6)"/>
+  <use href="#grove" transform="translate(201 116) scale(.55)"/>
+  <use href="#grove" transform="translate(519 113) scale(.85)"/>
+  <use href="#grove" transform="translate(664 114) scale(.8)"/>
+  <use href="#grove" transform="translate(881 117) scale(.9)"/>
+  <use href="#grove" transform="translate(1035 115) scale(.78)"/>
+  <use href="#grove" transform="translate(1378 117) scale(.8)"/>
+  <use href="#grove" transform="translate(1590 109) scale(.62)"/>
+  <use href="#grove" transform="translate(1795 105) scale(1.5)"/>
+ </g>
+ <g fill="url(#ink)">
+  <!-- 20 June · a mammoth -->
+  <g transform="translate(124 105)">
+    <path d="M-65-43Q-56-70-33-74Q-16-80 6-70Q18-82 31-76Q44-71 43-57Q43-41 48-30C52-19 57-10 61-16L64-23Q72-25 68-14Q65-3 54-5C42-7 36-25 31-38L24-33 23-9 27-4 26 0H10L6-23 0-20 1-4 4 0H-11L-13-20Q-24-17-33-22L-40-7-36-1H-52L-49-17-53-24-59-10-57 0H-71Q-62-26-65-43Z"/>
+    <path d="M-59-54Q-72-47-72-25L-75-18-76-29Q-74-49-59-54Z"/>
+    <path d="M29-45C56-28 88-36 82-62Q86-53 83-43C75-27 48-23 28-37Z"/>
+    <path d="M27-44Q62-29 69-54Q69-31 34-36Z"/>
+    <path d="M9-60Q-4-67-4-50Q0-35 13-38L19-55M30-42Q56-29 72-37" fill="none" stroke="#bcdacf" stroke-width="2"/>
+    <circle cx="33" cy="-57" r="1.65" fill="#d6e8d9"/>
+  </g>
+  <!-- 27 June · the carved branch and birds of Luzhai -->
+  <g transform="translate(286 115)">
+    <path d="M-16 0C3-18 2-43-4-57L-26-69-41-89-24-73-6-64-4-83 0-69 1-59 8-46Q35-60 39-77L39-65 61-78 46-63 56-60 38-59 11-40 10-29 33-37 39-49 38-37 53-41 42-34 10-24 8-14 17 0Z"/>
+    <path d="M-25-67Q-42-63-50-76Q-37-78-25-67M-34-79Q-34-96-44-99Q-46-86-34-79M33-62Q20-67 17-79Q30-78 33-62M47-70Q48-86 60-87Q58-74 47-70M-3-77Q0-96 11-93Q10-84-3-77M42-34Q48-50 63-53Q59-41 42-34"/>
+    <path d="M-52-43L-36-50Q-28-62-21-54L-15-52-20-50Q-24-40-37-44L-46-35-42-43ZM12-66Q-1-81 19-83Q24-88 30-98L29-85 36-87 27-78 18-77 16-68 14-74Z"/>
+    <use href="#bird" transform="translate(53 -96) scale(.65)"/>
+  </g>
+  <!-- 4 July · cliffside Nanyan Palace -->
+  <g transform="translate(433 116)">
+   <path d="M-92 0L-73-14-68-34-52-39-46-57-32-56-22-81-11-83 5-101 28-92 44-72 47-62 56-57 63-32 84 0Z" fill="#76a39a"/>
+   <path d="M-88 0L-70-10-49-38-37-35-14-47 20-40 58-43 70-26 82 0Z"/>
+   <path d="M-48-36V-55H-22V-44H27V-59H47V-37Z" fill="#d5e7d4"/>
+   <use href="#roof" transform="translate(4 -49) scale(1.2 .9)"/>
+   <use href="#roof" transform="translate(-39 -40) scale(.61 .85)"/>
+   <path d="M-21-43V-54H30V-43ZM-47-39V-46H-28V-39Z" fill="#385e5e"/>
+   <path d="M-17-43V-52M-9-43V-52M0-43V-52M8-43V-52M16-43V-52M24-43V-52M-43-37V-44M-36-37V-44" fill="none" stroke="#d7e5d6" stroke-width="3"/>
+   <use href="#grove" transform="translate(19 -89) scale(.45)"/>
+   <use href="#grove" transform="translate(53 -16) scale(.75)"/>
+  </g>
+  <!-- 11 July · the twin pagodas -->
+  <use href="#pagoda" transform="translate(579 111)"/>
+  <use href="#pagoda" transform="translate(627 111) scale(.97)"/>
+  <use href="#grove" transform="translate(552 113) scale(.7)"/>
+  <use href="#grove" transform="translate(642 110) scale(.62)"/>
+  <!-- 18 July · Pangong Bridge -->
+  <g transform="translate(775 114)">
+   <path d="M-105-10Q-34-24-17-45H17Q36-24 105-10V3H86V-1A23 20 0 0 0 40-1V3H34V-2A34 33 0 0 0-34-2V3H-40V-1A23 20 0 0 0-86-1V3H-105Z"/>
+   <path stroke="#467979" stroke-width="2" fill="none" d="M-101-16Q-44-26-18-50H18Q44-26 101-16M-88-10V-22M-60-16V-29M-36-29V-41M-17-38V-53M0-40V-54M17-38V-53M36-29V-41M60-16V-29M88-10V-22"/>
+   <use href="#bird" transform="translate(-38 -71) scale(.6)"/>
+   <use href="#bird" transform="translate(-7 -84) scale(.9)"/>
+   <use href="#bird" transform="translate(14 -73) scale(.5)"/>
+  </g>
+  <!-- 25 July · Zili Village -->
+  <g transform="translate(951 118)" fill-rule="evenodd">
+   <path d="M-22 0V-62H-27V-67H-24V-85H-28V-89H-24V-92H-21V-89H-13V-94L-10-95V-97H-6V-94H7V-97H10V-93H14V-89H23V-93H26V-88H28V-85H25V-67H27V-62H22V0ZM-18-68V-79Q-13-87-8-79V-68ZM-5-68V-79Q0-88 5-79V-68ZM9-68V-79Q14-87 19-79V-68Z"/>
+   <path fill="#d9e8d7" d="M-16-55H-10V-46H-16ZM-3-55H3V-46H-3ZM10-55H16V-46H10ZM-16-38H-10V-29H-16ZM-3-38H3V-29H-3ZM10-38H16V-29H10ZM-16-21H-10V-12H-16ZM-3-21H3V-12H-3ZM10-21H16V-12H10Z"/>
+   <use href="#grove" transform="translate(-36) scale(.72)"/>
+   <use href="#grove" transform="translate(33) scale(.56)"/>
+  </g>
+  <!-- 1 August · wooden covered bridge -->
+  <g transform="translate(1113 117)">
+   <path d="M-100-55L-23-64-12-67H12L23-64 100-55 86-49 0-55-86-49Z"/>
+   <path d="M-88-39Q0-49 88-39V0H64Q56-25 0-26Q-56-25-64 0H-88Z"/>
+   <path d="M-85-55V-34M-72-55V-34M-59-55V-34M-46-55V-34M-33-55V-34M-20-55V-34M-7-55V-34M7-55V-34M20-55V-34M33-55V-34M46-55V-34M59-55V-34M72-55V-34M85-55V-34" stroke="#548885" stroke-width="4"/>
+  </g>
+  <!-- 8 August · houses on the Luzhi canal -->
+  <use href="#house" transform="translate(1223 114) scale(1.15 1.35)"/>
+  <use href="#house" transform="translate(1272 114) scale(.93 1.05)"/>
+  <use href="#house" transform="translate(1310 114) scale(1.05 1.62)"/>
+  <path d="M1213 114H1365V118H1213Z"/>
+  <use href="#tree" transform="translate(1220 115) scale(1.4 1.9)"/>
+  <!-- 15 August · the sweep of the eaves -->
+  <g transform="translate(1460 112)">
+    <path d="M-83-60Q-48-46-5-83L0-92 5-83Q48-46 83-60L76-51Q54-39 43-32L37-25H-37L-43-32Q-54-39-76-51Z"/>
+    <path d="M-58-34H58V-29H-58ZM-43-25H-36V0H-43ZM-19-25H-15V0H-19ZM-3-25H3V0H-3ZM15-25H19V0H15ZM36-25H43V0H36Z"/>
+    <path d="M-68-52Q-33-52 0-76Q33-52 68-52M-51-42Q-28-44 0-62Q28-44 51-42M-36-37L0-50 36-37" fill="none" stroke="#d0e3ce" stroke-width="2"/>
+  </g>
+  <use href="#grove" transform="translate(1520 115) scale(.62)"/>
+  <!-- 22 August · stone guardians -->
+  <use href="#guard" transform="translate(1557 109) scale(.54)"/>
+  <use href="#guard" transform="translate(1611 108) scale(.75)"/>
+  <use href="#guard" transform="translate(1696 105) scale(1.2)"/>
+ </g>
+ <path fill="url(#shore)" d="M0 91Q130 109 217 107T401 110Q525 112 599 104T699 117H869L928 111 1016 117H1359L1498 110 1599 104 1723 103 1800 95V180H0Z"/>
+ <path stroke="#eef5da" fill="none" opacity=".6" stroke-width="2" d="M74 130H210M164 136H313M670 125H780M747 131H889M1011 122H1242M1085 129H1210M1317 119H1448M1549 133H1758"/>
+</svg>
