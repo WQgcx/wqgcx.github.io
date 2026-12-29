@@ -42,7 +42,7 @@
     $('#v-info').textContent = a.dataset.info;
     $('#v-index').textContent = (index+1) + ' / ' + frames.length;
     prev.hidden = next.hidden = frames.length === 1;
-    open.href = url;
+    open.href = '/travel/folio/full.html#' + encodeURIComponent(url);
     open.textContent = '';
     open.append(document.createTextNode('Full size '), fullIcon.cloneNode(true));
     status.textContent = '';

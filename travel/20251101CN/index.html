@@ -626,7 +626,7 @@ function detailAt(i){
   try{await candidate.decode()}catch{if(!candidate.naturalWidth)return candidate.onerror?.()}
   if(detailRequest!==candidate||!viewer.open||current!==i||!candidate.naturalWidth)return;
   full.src=src;
-  fullLink.href=src;
+  fullLink.href='/travel/folio/full.html#'+encodeURIComponent(new URL(src,document.baseURI).href);
   fullLink.textContent='Full size ↗';
   fullLink.title=candidate.naturalWidth+' × '+candidate.naturalHeight;
   fullLink.hidden=false;

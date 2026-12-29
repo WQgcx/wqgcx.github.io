@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Full size photograph</title>
+<style>
+  :root{color-scheme:dark;font:14px/1.4 system-ui,sans-serif;background:#101314;color:#fff}
+  body{margin:0}
+  [hidden]{display:none!important}
+  main{position:fixed;inset:0;display:flex;overflow:auto;overscroll-behavior:contain;scrollbar-width:none;touch-action:manipulation}
+  main::-webkit-scrollbar{display:none}
+  img{flex:none;margin:auto;user-select:none;-webkit-user-drag:none;cursor:zoom-in}
+  .large img{cursor:grab}
+  .dragging,.dragging img{cursor:grabbing}
+  #status{margin:auto;padding:20px;text-align:center}
+  nav{
+    position:fixed;bottom:max(18px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);
+    display:flex;align-items:center;padding:3px 6px;border:1px solid #ffffff38;border-radius:26px;
+    background:#101719e8;box-shadow:0 2px 12px #0003;transition:opacity .2s;white-space:nowrap
+  }
+  nav.idle:not(:has(:focus-visible)){opacity:0;pointer-events:none}
+  button,a{display:grid;place-items:center;min-width:38px;height:40px;padding:0 4px;border:0;border-radius:22px;
+    color:inherit;background:none;font:inherit;cursor:pointer;text-decoration:none;touch-action:manipulation}
+  button:disabled{opacity:.42;cursor:default}
+  button:enabled:hover,a:hover{background:#ffffff24}
+  :focus-visible{outline:2px solid #9edfd1;outline-offset:-2px}
+  #minus,#plus{font:22px Arial,sans-serif}
+  #actual{font-variant-numeric:tabular-nums;min-width:56px}
+  a{padding:0 10px}
+  nav::after{content:"";height:17px;width:1px;background:#ffffff42;order:1;margin:0 4px}
+  nav.failed::after{display:none}
+  #file{order:2}
+  @media(prefers-reduced-motion:reduce){nav{transition:none}}
+</style>
+</head>
+<body>
+<main id="stage" aria-label="Photograph">
+  <p id="status" role="status">Loading photograph…</p>
+  <img id="photo" hidden draggable="false" alt="Full size photograph">
+</main>
+<nav id="tools" aria-label="Photograph controls" hidden>
+  <button id="minus" aria-label="Zoom out" title="Zoom out (−)">−</button>
+  <button id="actual" aria-label="Actual size" title="Actual size (1)">100%</button>
+  <button id="plus" aria-label="Zoom in" title="Zoom in (+)">+</button>
+  <button id="fit" title="Fit to window (0)">Fit</button>
+  <a id="file" target="_blank" rel="noopener noreferrer" title="Open the original image file">Image file ↗</a>
+</nav>
+<script>
+(() => {
+  'use strict';
+  const byId = id => document.getElementById(id);
+  const stage = byId('stage'), photo = byId('photo'), status = byId('status');
+  const tools = byId('tools'), file = byId('file');
+  const minus = byId('minus'), actual = byId('actual'), plus = byId('plus'), fit = byId('fit');
+
+  // Only accept the two image libraries used by the journals.
+  function source() {
+    try {
+      const url = new URL(decodeURIComponent(location.hash.slice(1)));
+      const local = url.origin === location.origin && url.pathname.startsWith('/travel_static/');
+      const hd = url.origin === 'https://raw.githubusercontent.com' &&
+        url.pathname.startsWith('/WQgcx/wqgcx.github.io/travel-hd/travel_hd/');
+      if ((local || hd) && !url.username && !url.password && !url.hash &&
+          /\.(avif|webp|png|jpe?g)$/i.test(url.pathname)) return url;
+    } catch { /* Missing or malformed fragment. */ }
+  }
+  const url = source();
+  if (!url) {
+    status.textContent = 'Open a photograph using Full size in a travel journal.';
+    return;
+  }
+  file.href = url.href;
+  photo.onerror = () => {
+    status.textContent = 'Unable to load the photograph. Try reloading or open the image file.';
+    for (const button of tools.querySelectorAll('button')) button.hidden = true;
+    tools.classList.add('failed');
+    tools.hidden = false;
+  };
+  photo.onload = () => {
+    const width = photo.naturalWidth, height = photo.naturalHeight, limit = 4;
+    document.title = url.pathname.split('/').pop() + ' · ' + width + ' × ' + height;
+    status.hidden = true;
+    photo.hidden = tools.hidden = false;
+    let scale = 1, drag, timer;
+    const minimum = () => Math.min(1, stage.clientWidth / width, stage.clientHeight / height);
+    function reveal() {
+      clearTimeout(timer);
+      tools.classList.remove('idle');
+      timer = setTimeout(() => {
+        if (!tools.matches(':hover')) tools.classList.add('idle');
+      }, 2200);
+    }
+    // The browser clamps scrolling at the four image edges. Anchor zoom to the pointer.
+    function zoom(value, x = stage.clientWidth/2, y = stage.clientHeight/2) {
+      const rect = photo.getBoundingClientRect();
+      const u = (x - rect.left) / rect.width, v = (y - rect.top) / rect.height;
+      const min = minimum();
+      scale = Math.max(min, Math.min(limit, value));
+      photo.style.width = width * scale + 'px';
+      stage.scrollLeft = u * width * scale - x;
+      stage.scrollTop = v * height * scale - y;
+      stage.classList.toggle('large', scale > min);
+      minus.disabled = scale === min;
+      plus.disabled = scale === limit;
+      actual.textContent = Math.round(scale * 100) + '%';
+      reveal();
+    }
+    function toggle(x, y) {
+      zoom(scale > minimum() ? minimum() : scale < 1 ? 1 : 2, x, y);
+    }
+    minus.onclick = () => zoom(scale / 1.25);
+    plus.onclick = () => zoom(scale * 1.25);
+    fit.onclick = () => zoom(minimum());
+    actual.onclick = () => zoom(1);
+    stage.addEventListener('wheel', e => {
+      if (e.ctrlKey || e.metaKey || e.altKey || !e.deltaY || drag) return;
+      e.preventDefault();
+      const delta = e.deltaY * (e.deltaMode ? 30 : 1);
+      zoom(scale * Math.exp(-Math.max(-200, Math.min(200, delta)) / 450), e.clientX, e.clientY);
+    }, {passive:false});
+
+    // Keep native touch scrolling and pinch zoom. Capture mouse drags even outside the image.
+    stage.onpointerdown = e => {
+      if (e.pointerType === 'touch' || e.button !== 0 || !e.isPrimary || e.target !== photo) return;
+      e.preventDefault();
+      stage.setPointerCapture(e.pointerId);
+      drag = {id:e.pointerId, x:e.clientX, y:e.clientY, left:stage.scrollLeft, top:stage.scrollTop};
+    };
+    stage.onpointermove = e => {
+      if (!drag || drag.id !== e.pointerId) return;
+      const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+      if (!drag.moved && Math.hypot(dx,dy) < 4) return;
+      drag.moved = true;
+      stage.classList.add('dragging');
+      tools.classList.add('idle');
+      stage.scrollLeft = drag.left - dx;
+      stage.scrollTop = drag.top - dy;
+    };
+    function release() {
+      drag = null;
+      stage.classList.remove('dragging');
+    }
+    stage.onpointerup = e => {
+      if (!drag || drag.id !== e.pointerId) return;
+      if (!drag.moved) toggle(e.clientX, e.clientY);
+      release();
+    };
+    stage.onpointercancel = stage.onlostpointercapture = release;
+    window.addEventListener('blur', release);
+    window.addEventListener('pointermove', () => { if (!drag) reveal(); });
+    window.addEventListener('pointerdown', reveal);
+    window.addEventListener('keydown', e => {
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      if (e.key === '+' || e.key === '=') plus.click();
+      else if (e.key === '-') minus.click();
+      else if (e.key === '0' || e.key === 'Escape') fit.click();
+      else if (e.key === '1') actual.click();
+    });
+    if (matchMedia('(pointer:coarse)').matches) zoom(minimum());
+    else {
+      stage.scrollLeft = (width - stage.clientWidth) / 2;
+      stage.scrollTop = (height - stage.clientHeight) / 2;
+      zoom(1);
+    }
+    window.addEventListener('resize', () => zoom(stage.classList.contains('large') ? scale : minimum()));
+  };
+  photo.src = file.href;
+})();
+</script>
+</body>
+</html>
