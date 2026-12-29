@@ -42,7 +42,7 @@
     $('#v-info').textContent = a.dataset.info;
     $('#v-index').textContent = (index+1) + ' / ' + frames.length;
     prev.hidden = next.hidden = frames.length === 1;
-    open.href = '/travel/folio/full.html#' + encodeURIComponent(url);
+    open.href = '/travel/folio/full.html?v=dbbd6153#' + encodeURIComponent(url);
     open.textContent = '';
     open.append(document.createTextNode('Full size '), fullIcon.cloneNode(true));
     status.textContent = '';
@@ -70,7 +70,7 @@
       }
       failed++;
       if (quality === 2 && small !== url) {
-        open.href = '/travel/folio/full.html#' + encodeURIComponent(small);
+        open.href = '/travel/folio/full.html?v=dbbd6153#' + encodeURIComponent(small);
         open.firstChild.textContent = 'Open preview ';
       }
       if (!shown && failed === (small === url ? 1 : 2)) status.textContent = 'Unable to load photograph';

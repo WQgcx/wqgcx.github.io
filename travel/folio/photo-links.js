@@ -1,7 +1,7 @@
 /* Native links for new tabs. The existing dialogs still handle ordinary clicks. */
 (() => {
   'use strict';
-  const page = '/travel/folio/full.html#';
+  const page = '/travel/folio/full.html?v=dbbd6153#';
   const tab = src => page + encodeURIComponent(new URL(src, document.baseURI).href);
 
   // The essay and resolution scripts have already indexed preview URLs. Keep the

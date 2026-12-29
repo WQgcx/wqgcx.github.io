@@ -398,7 +398,7 @@ footer .wrap{display:grid;grid-template-columns:1fr 1fr;row-gap:30px}footer .lin
 </style>
 <link rel="stylesheet" href="/travel/folio/services.css?v=b300d960">
 <script defer src="/travel/folio/resolution.js?v=c3912b1f"></script>
-<script defer src="/travel/folio/photo-links.js?v=df4b65c2"></script>
+<script defer src="/travel/folio/photo-links.js?v=89e74101"></script>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -631,7 +631,7 @@ function detailAt(i){
   try{await candidate.decode()}catch{if(!candidate.naturalWidth)return candidate.onerror?.()}
   if(detailRequest!==candidate||!viewer.open||current!==i||!candidate.naturalWidth)return;
   full.src=src;
-  fullLink.href='/travel/folio/full.html#'+encodeURIComponent(new URL(src,document.baseURI).href);
+  fullLink.href='/travel/folio/full.html?v=dbbd6153#'+encodeURIComponent(new URL(src,document.baseURI).href);
   fullLink.textContent='Full size ↗';
   fullLink.title=candidate.naturalWidth+' × '+candidate.naturalHeight;
   fullLink.hidden=false;

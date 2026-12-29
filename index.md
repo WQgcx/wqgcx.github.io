@@ -25,7 +25,7 @@ description: PhD candidate at the Center for Statistical Science, Peking Univers
         </a>
       </nav>
     </div>
-    <a href="/travel/folio/full.html#/self/self.jpeg" target="_blank" rel="noopener noreferrer" aria-label="View portrait in a new tab">
+    <a href="/travel/folio/full.html?v=dbbd6153#/self/self.jpeg" target="_blank" rel="noopener noreferrer" aria-label="View portrait in a new tab">
       <img class="portrait" src="/self/self.jpeg" width="640" height="480" fetchpriority="high" alt="Chengxin Gong in an aircraft cockpit">
     </a>
   </div>
