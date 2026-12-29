@@ -1109,6 +1109,9 @@ html:not(.reader) .vintage{display:none}
 .backdrop{position:absolute;inset:0;pointer-events:none;z-index:-1;overflow:hidden}
 .backdrop::before,.backdrop::after{content:"";position:absolute;inset:0}
 .backdrop>svg{width:100%;height:100%;stroke:none;fill:none;display:block}
+/* Slides overlap in the viewport. Keep offscreen lazy photos out of the
+   download queue until the reader promotes them or shows their page. */
+.reader .page:not(.active) img[loading="lazy"],
 .reader .page:not(.active) .backdrop{display:none}
 
 /* The year in days. Keep the 365-day ledger available behind the monthly totals. */
@@ -1846,9 +1849,49 @@ html:not(.reader) .vintage{display:none}
     const n = Number(location.hash.slice(1)) - 1;
     return Number.isInteger(n) && pages[n] ? n : 0;
   };
+  // Hidden slides don't request CSS images. Read the actual layers, including
+  // variables and both sides of the spread, and keep each resource only once.
+  const backgrounds = new Map();
+  const prepared = new Set();
+  function prepareBackground(page) {
+    if (!page || prepared.has(page) || navigator.connection?.saveData) return;
+    prepared.add(page);
+    const layer = page.querySelector('.backdrop');
+    if (layer) {
+      for (const part of [null, '::before', '::after']) {
+        const css = getComputedStyle(layer, part).backgroundImage;
+        for (const [, url] of css.matchAll(/url\(["']?([^"')]+)["']?\)/g)) {
+          if (backgrounds.has(url)) continue;
+          const image = new Image();
+          backgrounds.set(url, image);
+          image.fetchPriority = 'low';
+          image.src = url;
+          image.decode().catch(() => {
+            backgrounds.delete(url);
+            prepared.delete(page);
+          });
+        }
+      }
+    }
+    // Let the browser select the right size for full-bleed photographs.
+    for (const img of page.querySelectorAll('.reef img, .summit img, .vintage img')) {
+      if (img.loading !== 'lazy') continue;
+      img.fetchPriority = 'low';
+      img.loading = 'eager';
+    }
+  }
+  steps.forEach((step, i) => {
+    const anticipate = () => prepareBackground(pages[i]);
+    step.addEventListener('pointerenter', anticipate);
+    step.addEventListener('focus', anticipate);
+  });
   function warm(n) {
     if (!pages[n]) return;
-    pages[n].querySelectorAll('img').forEach(img => { if (!img.closest('[hidden]')) img.loading = 'eager'; });
+    pages[n].querySelectorAll('img').forEach(img => {
+      if (img.closest('[hidden]')) return;
+      if (img.fetchPriority === 'low') img.fetchPriority = 'auto';
+      img.loading = 'eager';
+    });
   }
   function show(n) {
     if (!pages[n] || n === active || viewer.open || comparison.open) return;
@@ -1878,6 +1921,8 @@ html:not(.reader) .vintage{display:none}
     if (hadFocus) steps[n].focus({preventScroll:true});
     if (n !== fromHash()) history.replaceState(null, '', '#' + (n + 1));
     scrollSum = 0;
+    prepareBackground(pages[n + 1]);
+    prepareBackground(pages[n - 1]);
     setTimeout(() => {
       if (active !== n || navigator.connection?.saveData) return;
       warm(n + 1);
@@ -2008,6 +2053,13 @@ html:not(.reader) .vintage{display:none}
     if (dir && !canScroll(dir)) {e.preventDefault();if (!e.repeat) show(active + dir)}
   });
   show(fromHash());
+  // Leave the opening spread first in line. No navigation waits for a download.
+  window.addEventListener('load', () => {
+    if (navigator.connection?.saveData) return;
+    const rest = () => pages.forEach(prepareBackground);
+    if (window.requestIdleCallback) requestIdleCallback(rest, {timeout: 1000});
+    else setTimeout(rest, 0);
+  }, {once:true});
 })();
 
 </script>
