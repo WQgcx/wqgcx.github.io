@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#124a65">
+  <title>{{ page.title | escape }} | Chengxin Gong</title>
+  {% seo title=false %}
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,700&amp;display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,700&amp;display=swap"></noscript>
+  <style>
+    {% include notes-index.css %}
+  </style>
+</head>
+<body id="top">
+  <a id="skip-to-content" href="#content">Skip to notes</a>
+  <svg width="0" height="0" class="icons" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  </svg>
+  <header id="lecture-notes">
+    <div class="wrap banner">
+      <div>
+        <a class="home" href="/" aria-label="Chengxin Gong’s homepage"><svg aria-hidden="true"><use href="#arrow"/></svg> Chengxin Gong</a>
+        <h1>{{ page.title | escape }}</h1>
+        <p>For research and non-commercial use only.</p>
+      </div>
+      {% include notes-surface.svg %}
+    </div>
+  </header>
+  {% assign course_count = 0 %}
+  {% for semester in page.semesters %}{% assign course_count = course_count | plus: semester.courses.size %}{% endfor %}
+  {% assign teaching_count = 0 %}
+  {% for subject in page.teaching %}{% assign teaching_count = teaching_count | plus: subject.versions.size %}{% endfor %}
+  <main class="wrap" id="content" tabindex="-1">
+    <nav aria-label="Notes by semester and teaching materials">
+      <a class="collection" href="#courses">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1Zm0 0v14"/></svg>
+        Course notes <span>{{ course_count }}</span>
+      </a>
+      <div class="terms">
+        {% for semester in page.semesters %}
+          <a href="#{{ semester.term | downcase | replace: ' ', '-' }}">{{ semester.term }}</a>
+        {% endfor %}
+      </div>
+      <a class="collection" href="#teaching">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 4h20v13H2zM12 17v4m-4 0h8M6 13l4-4 3 3 5-5"/></svg>
+        Teaching notes <span>{{ teaching_count }}</span>
+      </a>
+    </nav>
+    <div class="catalog">
+      <div class="search" role="search" hidden>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg>
+        <input id="query" type="search" placeholder="Search courses, lecturers or books" aria-label="Search courses, lecturers or books" autocomplete="off">
+        <button type="button" aria-label="Clear search" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+      </div>
+      <p class="status" role="status"></p>
+      <div id="courses">
+        {% for semester in page.semesters %}
+          <section id="{{ semester.term | downcase | replace: ' ', '-' }}">
+            <h2>{{ semester.term }}</h2>
+            <ul>
+              {% for course in semester.courses %}
+                <li>
+                  <h3>
+                    <a class="paper" href="/notes_static/{{ course.file | escape }}" type="application/pdf">
+                      {{ course.title | escape }}
+                      <span class="file"><span>PDF <svg aria-hidden="true"><use href="#out"/></svg></span><small>{{ course.size }}</small></span>
+                    </a>
+                  </h3>
+                  <p class="credit">
+                    {% if course.lecturer %}
+                      Lectured by <a href="{{ course.url | escape }}">{{ course.lecturer | escape }}</a>
+                    {% elsif course.supervisors %}
+                      Supervised by
+                      {% for person in course.supervisors %}{% unless forloop.first %}{% if forloop.last %} and {% else %}, {% endif %}{% endunless %}<a href="{{ person.url | escape }}">{{ person.name | escape }}</a>{% endfor %}
+                    {% else %}
+                      Based on <a href="{{ course.url | escape }}">{{ course.reference | escape }}</a>, {{ course.publisher | escape }}
+                    {% endif %}
+                  </p>
+                </li>
+              {% endfor %}
+            </ul>
+          </section>
+        {% endfor %}
+      </div>
+      <section id="teaching">
+        <h2>Teaching notes</h2>
+        <ul>
+          {% for subject in page.teaching %}
+            <li>
+              <h3>{{ subject.title | escape }}</h3>
+              <div class="versions">
+                {% for pdf in subject.versions %}
+                  <a class="file" href="/notes_static/{{ pdf.file | escape }}" type="application/pdf" aria-label="{{ subject.title | escape }}, {{ pdf.version | default: 'PDF' }}, {{ pdf.size }}">
+                    <span>{{ pdf.version | default: 'PDF' }} <svg aria-hidden="true"><use href="#out"/></svg></span>
+                    <small>{{ pdf.size }}</small>
+                  </a>
+                {% endfor %}
+              </div>
+            </li>
+          {% endfor %}
+        </ul>
+      </section>
+    </div>
+  </main>
+  <footer class="wrap">
+    <a class="home" href="/"><svg aria-hidden="true"><use href="#arrow"/></svg>Back to homepage</a>
+    <a href="#top">Back to top <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  </footer>
+  <script>
+    {% include notes-index.js %}
+  </script>
+</body>
+</html>

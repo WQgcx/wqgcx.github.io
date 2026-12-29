@@ -17,9 +17,20 @@
   {{ content }}
   <script>
     (() => {
-      const link = document.getElementById('travel-and-transport');
       const network = navigator.connection;
-      if (!link || !navigator.onLine || network?.saveData || ['slow-2g', '2g'].includes(network?.effectiveType)) return;
+      if (!navigator.onLine || network?.saveData || ['slow-2g', '2g'].includes(network?.effectiveType)) return;
+
+      // Only fetch the two directories. PDFs stay on demand.
+      function warmIndex(link) {
+        return fetch(link.href, { priority: 'low', mode: 'same-origin' })
+          .then(response => response.ok ? response.text() : '')
+          .catch(() => '');
+      }
+      const notes = document.getElementById('courses');
+      if (notes) warmIndex(notes);
+
+      const link = document.getElementById('travel-and-transport');
+      if (!link) return;
 
       function warmImage(url) {
         const image = new Image();
@@ -27,10 +38,7 @@
         image.src = url;
       }
 
-      // Warm the cache without delaying a click or loading any journals.
-      const page = fetch(link.href, { priority: 'low', mode: 'same-origin' })
-        .then(response => response.ok ? response.text() : '')
-        .catch(() => '');
+      const page = warmIndex(link);
       warmImage('/travel/horizon.svg');
 
       // Read the current covers only on intent. The template stays detached.

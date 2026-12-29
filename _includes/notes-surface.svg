@@ -1,0 +1,73 @@
+<svg class="surface" viewBox="0 0 480 244" fill="none" aria-hidden="true" focusable="false">
+  <defs>
+    <!-- Two perpendicular families of normal curves form the wireframe. -->
+    <path id="bell" vector-effect="non-scaling-stroke" d="M-150 -1.22 C-141.67 -1.83 -133.33 -2.82 -125 -4.83 C-116.67 -6.85 -108.33 -9.92 -100 -14.89 C-91.67 -19.85 -83.33 -26.78 -75 -35.71 C-66.67 -44.64 -58.33 -55.6 -50 -66.72 C-41.67 -77.84 -33.33 -88.99 -25 -97.07 C-16.67 -105.16 -8.33 -110 0 -110 C8.33 -110 16.67 -105.16 25 -97.07 C33.33 -88.99 41.67 -77.84 50 -66.72 C58.33 -55.6 66.67 -44.64 75 -35.71 C83.33 -26.78 91.67 -19.85 100 -14.89 C108.33 -9.92 116.67 -6.85 125 -4.83 C133.33 -2.82 141.67 -1.83 150 -1.22"/>
+    <linearGradient id="mesh" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#f0fffd"/>
+      <stop offset="1" stop-color="#68d9dd"/>
+    </linearGradient>
+    <radialGradient id="haze">
+      <stop stop-color="#76e4ec" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#76e4ec" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="240" cy="127" rx="238" ry="104" fill="url(#haze)"/>
+  <g stroke="#c6f7f6" opacity=".54" stroke-width="1.25" stroke-dasharray="4 5">
+    <path d="M240 141V31M69 106.5L411 175.5M134 203L346 79"/>
+  </g>
+  <g stroke="url(#mesh)" stroke-width=".92" opacity=".86">
+    <use href="#bell" transform="matrix(0.94 0.19 0 0.011 327 90)"/>
+    <use href="#bell" transform="matrix(0.94 0.19 0 0.023 319.75 94.25)"/>
+    <use href="#bell" transform="matrix(0.94 0.19 0 0.044 312.5 98.5)"/>
+    <use href="#bell" transform="matrix(0.94 0.19 0 0.08 305.25 102.75)"/>
+    <use href="#bell" transform="matrix(0.94 0.19 0 0.135 298 107)"/>
+    <use href="#bell" transform="matrix(0.94 0.19 0 0.216 290.75 111.25)"/>
+    <use href="#bell" transform="matrix(0.94 0.19 0 0.325 283.5 115.5)"/>
+    <use href="#bell" transform="matrix(0.94 0.19 0 0.458 276.25 119.75)"/>
+    <use href="#bell" transform="matrix(0.94 0.19 0 0.607 269 124)"/>
+    <use href="#bell" transform="matrix(0.94 0.19 0 0.755 261.75 128.25)"/>
+    <use href="#bell" transform="matrix(0.94 0.19 0 0.882 254.5 132.5)"/>
+    <use href="#bell" transform="matrix(0.94 0.19 0 0.969 247.25 136.75)"/>
+    <use href="#bell" transform="matrix(0.94 0.19 0 0.969 232.75 145.25)"/>
+    <use href="#bell" transform="matrix(0.94 0.19 0 0.882 225.5 149.5)"/>
+    <use href="#bell" transform="matrix(0.94 0.19 0 0.755 218.25 153.75)"/>
+    <use href="#bell" transform="matrix(0.94 0.19 0 0.607 211 158)"/>
+    <use href="#bell" transform="matrix(0.94 0.19 0 0.458 203.75 162.25)"/>
+    <use href="#bell" transform="matrix(0.94 0.19 0 0.325 196.5 166.5)"/>
+    <use href="#bell" transform="matrix(0.94 0.19 0 0.216 189.25 170.75)"/>
+    <use href="#bell" transform="matrix(0.94 0.19 0 0.135 182 175)"/>
+    <use href="#bell" transform="matrix(0.94 0.19 0 0.08 174.75 179.25)"/>
+    <use href="#bell" transform="matrix(0.94 0.19 0 0.044 167.5 183.5)"/>
+    <use href="#bell" transform="matrix(0.94 0.19 0 0.023 160.25 187.75)"/>
+    <use href="#bell" transform="matrix(0.94 0.19 0 0.011 153 192)"/>
+    <use href="#bell" transform="matrix(-0.58 0.34 0 0.011 99 112.5)"/>
+    <use href="#bell" transform="matrix(-0.58 0.34 0 0.023 110.75 114.875)"/>
+    <use href="#bell" transform="matrix(-0.58 0.34 0 0.044 122.5 117.25)"/>
+    <use href="#bell" transform="matrix(-0.58 0.34 0 0.08 134.25 119.625)"/>
+    <use href="#bell" transform="matrix(-0.58 0.34 0 0.135 146 122)"/>
+    <use href="#bell" transform="matrix(-0.58 0.34 0 0.216 157.75 124.375)"/>
+    <use href="#bell" transform="matrix(-0.58 0.34 0 0.325 169.5 126.75)"/>
+    <use href="#bell" transform="matrix(-0.58 0.34 0 0.458 181.25 129.125)"/>
+    <use href="#bell" transform="matrix(-0.58 0.34 0 0.607 193 131.5)"/>
+    <use href="#bell" transform="matrix(-0.58 0.34 0 0.755 204.75 133.875)"/>
+    <use href="#bell" transform="matrix(-0.58 0.34 0 0.882 216.5 136.25)"/>
+    <use href="#bell" transform="matrix(-0.58 0.34 0 0.969 228.25 138.625)"/>
+    <use href="#bell" transform="matrix(-0.58 0.34 0 1 240 141)"/>
+    <use href="#bell" transform="matrix(-0.58 0.34 0 0.969 251.75 143.375)"/>
+    <use href="#bell" transform="matrix(-0.58 0.34 0 0.882 263.5 145.75)"/>
+    <use href="#bell" transform="matrix(-0.58 0.34 0 0.755 275.25 148.125)"/>
+    <use href="#bell" transform="matrix(-0.58 0.34 0 0.607 287 150.5)"/>
+    <use href="#bell" transform="matrix(-0.58 0.34 0 0.458 298.75 152.875)"/>
+    <use href="#bell" transform="matrix(-0.58 0.34 0 0.325 310.5 155.25)"/>
+    <use href="#bell" transform="matrix(-0.58 0.34 0 0.216 322.25 157.625)"/>
+    <use href="#bell" transform="matrix(-0.58 0.34 0 0.135 334 160)"/>
+    <use href="#bell" transform="matrix(-0.58 0.34 0 0.08 345.75 162.375)"/>
+    <use href="#bell" transform="matrix(-0.58 0.34 0 0.044 357.5 164.75)"/>
+    <use href="#bell" transform="matrix(-0.58 0.34 0 0.023 369.25 167.125)"/>
+    <use href="#bell" transform="matrix(-0.58 0.34 0 0.011 381 169.5)"/>
+  </g>
+  <use href="#bell" transform="matrix(.94 .19 0 1 240 141)" stroke="#ffcd84" stroke-width="2.3"/>
+  <g fill="#ffd28c" stroke="#154c60" stroke-width="1.6">
+    <circle cx="240" cy="31" r="5.6"/><circle cx="99" cy="111.3" r="3.7"/><circle cx="381" cy="168.3" r="3.7"/>
+  </g>
+</svg>

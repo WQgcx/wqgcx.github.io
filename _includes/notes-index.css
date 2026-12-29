@@ -1,0 +1,136 @@
+/* Lecture notes */
+:root {
+  --ink:#163c50;
+  --blue:#145f89;
+  --green:#0b7268;
+  --muted:#526b78;
+  --line:#dae6e8;
+  --book:Georgia,"Times New Roman",serif;
+  --space:clamp(1.25rem,5vw,4rem);
+}
+*,*::before,*::after { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; scroll-padding-top:1.75rem; }
+body,h1,h2,h3,p,ul { margin:0; }
+body { color:var(--ink); background:#fbfcfa; font:400 1rem/1.5 "Open Sans","Helvetica Neue",Arial,sans-serif; }
+[hidden] { display:none !important; }
+.wrap { max-width:calc(65rem + 2 * var(--space)); margin-inline:auto; padding-inline:var(--space); }
+a { color:inherit; text-decoration:none; text-decoration-thickness:1px; text-underline-offset:.2em; }
+a:hover { text-decoration-line:underline; }
+:focus-visible { outline:3px solid var(--blue); outline-offset:4px; }
+#content:focus { outline:none; }
+#skip-to-content { position:fixed; z-index:4; left:1rem; top:1rem; padding:.6rem 1rem; background:white; transform:translateY(-160%); }
+#skip-to-content:focus { transform:none; }
+.icons { position:absolute; }
+a svg,.search svg { flex:none; width:1.2em; height:1.2em; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; fill:none; }
+h1,h2 { font:400 1.1rem/1.15 var(--book); letter-spacing:-.02em; }
+header { position:relative; isolation:isolate; overflow:hidden; background:linear-gradient(112deg,#123d66,#115872 54%,#127969); color:white; }
+header::before {
+  content:""; position:absolute; z-index:-1; inset:0;
+  background:radial-gradient(circle,#d2faf72b 1px,transparent 1.4px) center/24px 24px;
+  mask-image:linear-gradient(90deg,transparent 20%,black 80%);
+}
+.banner { display:flex; align-items:center; justify-content:space-between; padding-block:clamp(1.6rem,3vw,2.4rem); }
+.home,footer a { display:inline-flex; gap:.52rem; align-items:center; min-height:2.5rem; }
+.home svg { transform:rotate(180deg); }
+header .home { color:#e0f3f6; font-size:.96rem; }
+header :focus-visible { outline-color:#ffcf80; }
+h1 { margin:.74rem 0 .66rem; font-size:clamp(3rem,5.1vw,4.55rem); letter-spacing:-.035em; }
+.banner p { color:#d5eeef; font-size:clamp(.95rem,1.3vw,1.1rem); }
+.surface { width:42%; margin-block:-1.55rem; }
+
+/* Semester navigation */
+main { display:grid; grid-template-columns:14.5rem minmax(0,1fr); align-items:start; gap:clamp(2rem,6vw,5.8rem); padding-block:2.3rem 3.2rem; }
+nav { position:sticky; top:1.75rem; }
+.collection { display:flex; gap:.6rem; align-items:center; font:400 1.36rem/1.2 var(--book); padding-block:.62rem; }
+.collection svg { color:var(--blue); width:1em; height:1em; }
+.collection span { font:400 .9rem/1.4 "Open Sans",Arial,sans-serif; color:var(--muted); margin-left:auto; }
+.terms { margin:.5rem 0 1.1rem .66rem; border-left:1px solid #c8dce2; }
+.terms a { margin-left:-1px; display:block; font-size:.96rem; color:var(--muted); padding:.59rem 1.18rem; border-left:3px solid transparent; }
+.terms [aria-current] { color:var(--blue); font-weight:700; border-color:#2482a3; background:linear-gradient(90deg,#e1f1f8,transparent); }
+.collection:last-child { padding-top:1.2rem; border-top:1px solid var(--line); }
+.collection:last-child svg,.collection:last-child[aria-current] { color:var(--green); }
+@media(max-height:36rem) { nav { position:static; } }
+
+/* Course list */
+.search { display:flex; align-items:center; gap:.75rem; background:white; border:1px solid #c2d7df; border-radius:.52rem; color:#537383; padding-left:.92rem; }
+.search:focus-within { border-color:#247395; box-shadow:0 0 0 2px #24739525; }
+.search input,.search button { font:inherit; outline:none; border:none; background:none; color:var(--ink); }
+.search input { flex:1; min-width:0; padding:.68rem .25rem .68rem 0; }
+.search input::-webkit-search-cancel-button { display:none; }
+.search input::placeholder { color:#58717f; opacity:1; }
+.search button { display:grid; place-items:center; cursor:pointer; padding:0; width:2.85rem; height:2.85rem; }
+.search button:focus-visible { outline:2px solid var(--blue); outline-offset:-4px; }
+.status:not(:empty) { color:var(--muted); font-size:.92rem; margin-top:1rem; }
+section { margin-top:2.25rem; }
+.search:not([hidden]) ~ #courses section:first-child { margin-top:1.85rem; }
+.search[hidden] ~ #courses section:first-child { margin-top:.26rem; }
+h2 { display:flex; gap:1.1rem; align-items:center; color:var(--blue); font-size:clamp(1.65rem,2.4vw,2rem); margin-bottom:.42rem; }
+h2::after { content:""; height:1px; background:#bdd8e2; flex:1; }
+ul { padding:0; list-style:none; }
+li { position:relative; padding:1.02rem 5.25rem 1.02rem 0; }
+li:not([hidden]) ~ li { border-top:1px solid var(--line); }
+h3 { font:400 clamp(1.2rem,1.65vw,1.4rem)/1.28 var(--book); letter-spacing:-.012em; text-wrap:pretty; }
+.paper::after { content:""; position:absolute; inset:0; }
+.paper:hover,.paper:focus-visible { color:var(--blue); }
+.credit { color:var(--muted); font-size:.91rem; line-height:1.55; margin-top:.25rem; }
+.credit a { position:relative; color:#235f77; text-decoration:underline 1px #a0beca; }
+.credit a:hover { text-decoration-color:currentColor; }
+.file { display:grid; justify-items:end; gap:.18rem; font:700 .83rem/1.4 "Open Sans",Arial,sans-serif; color:var(--blue); letter-spacing:.02em; }
+.file span { display:inline-flex; align-items:center; gap:.3rem; }
+.file small { color:var(--muted); font-size:.78rem; font-weight:400; letter-spacing:0; }
+.paper .file { position:absolute; top:50%; right:0; transform:translateY(-50%); }
+#teaching h2,#teaching .file { color:var(--green); }
+#teaching h2::after { background:#badbd3; }
+#teaching li { display:flex; gap:1rem; align-items:center; justify-content:space-between; padding-right:0; }
+.versions { display:flex; gap:clamp(.75rem,2.25vw,1.8rem); }
+.versions .file { justify-items:center; min-width:3rem; min-height:2.75rem; align-content:center; white-space:nowrap; }
+footer { display:flex; justify-content:space-between; position:relative; padding-block:1.2rem 1.65rem; font-size:.94rem; color:#25576c; }
+footer::before { content:""; position:absolute; inset:0 var(--space) auto; border-top:1px solid #c5dadd; }
+footer a:last-child svg { transform:rotate(-90deg); }
+
+@media(max-width:50rem) {
+  main { display:flex; flex-direction:column; align-items:stretch; gap:0; padding-block:1.25rem 2rem; }
+  .catalog { display:contents; }
+  .search { order:-1; margin-bottom:.65rem; }
+  nav { position:static; display:grid; grid-template-columns:auto auto; justify-content:space-between; gap:.25rem; }
+  .collection[hidden] + .terms { display:none; }
+  .search:not([hidden]) ~ #courses section:first-child { margin-top:1.25rem; }
+  .collection { font-size:1.17rem; gap:.43rem; }
+  .collection:last-child { border:0; padding-top:.62rem; }
+  .collection span { margin-left:.15rem; font-size:.82rem; }
+  .terms { grid-area:2/1/3/-1; margin:0; border:0; display:grid; grid-template-columns:repeat(4,1fr); }
+  .terms a { font-size:.88rem; border:0; margin:0; text-align:center; padding:.55rem 0; }
+  .terms [aria-current] { font-weight:400; color:var(--muted); background:none; }
+  .surface { width:40%; }
+  .banner { padding-block:1.2rem 1.75rem; }
+}
+@media(max-width:39rem) {
+  .surface { position:absolute; right:-8%; width:52%; bottom:0; opacity:.34; z-index:-1; margin:0; mask-image:linear-gradient(90deg,transparent,black); }
+  h1 { font-size:clamp(2.42rem,10vw,3rem); margin-top:.35rem; }
+  .banner p,.credit,footer { font-size:.85rem; }
+  .search { gap:.52rem; padding-left:.65rem; }
+  .search input { font-size:1rem; }
+  .search input::placeholder { font-size:.87rem; }
+  section { margin-top:1.75rem; }
+  .collection { font-size:1.09rem; }
+  .terms a { font-size:.78rem; }
+  li { padding-right:4rem; }
+  h3 { font-size:1.2rem; }
+  #teaching li:has(a+a) { display:block; }
+  .versions:has(a+a) { margin-top:.75rem; gap:1.4rem; }
+  .versions:has(a+a) .file { justify-items:start; }
+}
+@media(max-width:25rem) {
+  :root { --space:1rem; }
+  .collection svg { display:none; }
+  .terms a { font-size:.8rem; }
+  .search input::placeholder { font-size:.81rem; }
+  footer { font-size:.8rem; }
+}
+@media(max-width:22rem) {
+  .collection { font-size:1rem; gap:.2rem; }
+  .terms a { font-size:.72rem; }
+  .banner p { font-size:.8rem; }
+  .search input::placeholder { font-size:.75rem; }
+  footer a { gap:.2rem; }
+}
