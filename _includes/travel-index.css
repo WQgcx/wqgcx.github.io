@@ -12,18 +12,24 @@ a:hover { text-decoration:underline; }
 #skip-to-content { position:fixed; z-index:1; top:.75rem; left:.75rem; transform:translateY(-160%); padding:.6rem 1rem; color:#173c55; background:white; }
 #skip-to-content:focus { transform:none; }
 
-.page-header { text-align:center; color:white; padding:5rem 1rem 7rem; background:url("/travel/horizon.svg") center/100% 100% no-repeat,linear-gradient(120deg,#155799,#159957); }
-.project-name { margin:0; font:400 clamp(3rem,5.1vw,4.55rem)/1.15 Georgia,"Times New Roman",serif; letter-spacing:-.035em; text-shadow:0 2px 14px #062d4633; }
-.main-content, .travel-footer { max-width:68rem; padding-inline:clamp(1rem,6vw,4rem); margin-inline:auto; }
+.page-header { text-align:center; color:white; padding-bottom:7rem; background:url("/travel/horizon.svg?v=66206378") center/100% 100% no-repeat,linear-gradient(120deg,#155799,#159957); }
+.header-nav { display:flex; align-items:center; height:5rem; }
+.header-nav a { display:inline-flex; align-items:center; gap:.52rem; min-height:2.5rem; color:#e0f3f6; font-size:.96rem; text-underline-offset:.2em; }
+.header-nav a:focus-visible { outline-color:white; }
+.header-nav svg { width:1.2em; height:1.2em; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; }
+.project-name { margin:0 1rem; font:400 clamp(3rem,5.1vw,4.55rem)/1.15 Georgia,"Times New Roman",serif; letter-spacing:-.035em; text-shadow:0 2px 14px #062d4633; }
+.header-nav, .main-content, .travel-footer { max-width:68rem; padding-inline:clamp(1rem,6vw,4rem); margin-inline:auto; }
 .main-content { padding-top:2rem; font-size:1.1rem; overflow-wrap:break-word; }
 .travel-footer { display:flex; align-items:center; justify-content:space-between; gap:.5rem; flex-wrap:wrap; padding-block:.65rem 1.55rem; font-size:.92rem; color:#20566b; }
 .travel-footer a { display:inline-flex; align-items:center; gap:.5rem; min-height:44px; text-underline-offset:.2em; }
 .travel-footer svg { width:1.2em; height:1.2em; fill:none; stroke:currentColor; stroke-width:1.5; stroke-linecap:round; stroke-linejoin:round; }
 @media (max-width:64rem) {
-  .page-header { padding-block:3rem 5rem; }
+  .page-header { padding-bottom:5rem; }
+  .header-nav { height:3.5rem; }
 }
 @media (max-width:42rem) {
-  .page-header { padding-block:2rem 4rem; }
+  .page-header { padding-bottom:4rem; }
+  .header-nav { height:3rem; }
   .project-name { font-size:clamp(1.75rem,9vw,3rem); }
   .main-content { font-size:1rem; }
   .travel-footer { padding-block:.35rem 1rem; font-size:.85rem; }
@@ -147,7 +153,7 @@ a:hover { text-decoration:underline; }
   .story-grid a:hover img { transform:scale(1.035); }
 }
 @media (max-width:60rem) {
-  .main-content, .travel-footer { padding-inline:clamp(1rem,4vw,2.4rem); }
+  .header-nav, .main-content, .travel-footer { padding-inline:clamp(1rem,4vw,2.4rem); }
   .story-grid { gap:.95rem; }
   .story-grid .place { font-size:.8rem; }
   .story-grid img { aspect-ratio:1.4; }

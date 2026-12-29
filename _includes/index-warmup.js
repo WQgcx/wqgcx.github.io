@@ -29,7 +29,7 @@
         .catch(() => {}); // A visit still works if a speculative request fails.
     }
     if (!home) warmImage('/self/self.jpeg');
-    if (!travel) warmImage('/travel/horizon.svg');
+    if (!travel) warmImage('/travel/horizon.svg?v=66206378');
     if (!home && !travel) warmImage('/travel/relief.svg');
   }
 

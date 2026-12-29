@@ -1,5 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="100%">
   <style>
+    /* Keep the left side of the sky clear for the Homepage link. */
+    #flight { transform:translateX(100%) scaleX(-1) }
     /* On narrow banners, move the skyline down to clear the title. */
     @media (max-aspect-ratio: 11/2) {
       #land { transform:translateY(10%) scaleY(.9) }
@@ -12,7 +14,7 @@
       #sun { transform-origin:79% 61.5%; transform:scaleX(.82) }
       #light-haze { transform:translateY(15%); opacity:.7 }
       #evening { opacity:1 }
-      #flight { transform:translateY(-3%) }
+      #flight { transform:translate(100%, -3%) scaleX(-1) }
     }
     @media (max-aspect-ratio: 7/2) {
       #clouds { display:none }

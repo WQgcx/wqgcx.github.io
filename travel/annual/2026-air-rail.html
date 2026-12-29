@@ -1077,6 +1077,7 @@ p,.lead,.mapcontent p,.letter p,.tbody p,.wk .lead,.wk #wkStory p{line-height:1.
 </style>
 <link rel="stylesheet" href="preview/pages.css?v=1">
 <script defer src="preview/pages.js?v=1"></script>
+<script defer src="../folio/photo-links.js?v=df4b65c2"></script>
 </head>
 <body data-page="1" class="dark">
 <header>
@@ -1421,6 +1422,7 @@ function postcard(index){
  shown=(index+cards.length)%cards.length;
  const [,date,loc,,,symbol,alt,,address]=cards[shown];
  $('#pcImage').className='postPhoto q'+shown;
+ $('#pcImage').dataset.card=shown;
  $('#pcImage').setAttribute('aria-label','Enlarge photo from '+address+'. '+alt);
  $('#stamp').innerHTML=icon(symbol)+loc;
  $('#pcdate').textContent=date+' 2026';
@@ -1451,6 +1453,7 @@ function viewPostcard(){
  stampDate.textContent=date+' 2026';
  $('#modtitle').replaceChildren(address,stampDate);
  $('.photoViewer .fullPhoto').className='fullPhoto q'+shown;
+ $('.photoViewer .fullPhoto').dataset.card=shown;
  $('.photoViewer .fullPhoto').setAttribute('aria-label',alt);
  $('.pcViewerNav span').textContent=$('#pcIndex').textContent;
 }

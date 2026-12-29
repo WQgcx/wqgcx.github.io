@@ -1391,6 +1391,7 @@ html:not(.reader) .vintage{display:none}
 <script>document.documentElement.classList.add('reader')</script>
 <link rel="stylesheet" href="preview/pages.css?v=1">
 <script defer src="../folio/resolution.js?v=c3912b1f"></script>
+<script defer src="../folio/photo-links.js?v=df4b65c2"></script>
 <script defer src="preview/pages.js?v=1"></script>
 </head>
 <body class="night">
@@ -2066,6 +2067,7 @@ html:not(.reader) .vintage{display:none}
     const direction = viewer.open && view.firstChild && raw < photo ? -1 : 1;
     photo = (raw + group.length) % group.length;
     const link = group[photo], image = link.querySelector('img');
+    view.dataset.full = link.dataset.full || image.src;
     const small = new Image();
     small.alt = image.alt;
     small.src = image.currentSrc || image.src;
@@ -2116,10 +2118,7 @@ html:not(.reader) .vintage{display:none}
     one('.prev').style.visibility = one('.next').style.visibility = group.length < 2 ? 'hidden' : 'visible';
   }
   document.querySelectorAll('.pic, .vintage').forEach(button => {
-    const openOriginal = () => window.open(button.dataset.full || button.querySelector('img').src, '_blank', 'noopener');
-    button.onauxclick = e => { if (e.button === 1) openOriginal(); };
     button.onclick = e => {
-      if (e.metaKey || e.ctrlKey || e.shiftKey) return openOriginal();
       openFrom = button;
       group = button.dataset.source ? [button] : Array.from(pages[active].querySelectorAll('.pic')).filter(pic => !pic.closest('[hidden]'));
       viewer.showModal();

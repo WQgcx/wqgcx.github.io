@@ -48,27 +48,41 @@
   <a id="file" target="_blank" rel="noopener noreferrer" title="Open the original image file">Image file ↗</a>
 </nav>
 <script>
-(() => {
+(async () => {
   'use strict';
   const byId = id => document.getElementById(id);
   const stage = byId('stage'), photo = byId('photo'), status = byId('status');
   const tools = byId('tools'), file = byId('file');
   const minus = byId('minus'), actual = byId('actual'), plus = byId('plus'), fit = byId('fit');
 
-  // Only accept the two image libraries used by the journals.
-  function source() {
+  // The ten Air & Rail postcards are embedded WebPs. Reuse the cached report
+  // for a durable link without adding another copy of each photo to the site.
+  const card = /^#postcard=(\d)$/.exec(location.hash);
+  async function source() {
+    if (card) {
+      const response = await fetch('../annual/2026-air-rail.html', {cache:'force-cache'});
+      if (!response.ok) throw new Error('Report unavailable');
+      const html = await response.text();
+      const encoded = html.split('--pcFull' + card[1] + '","url(data:image/webp;base64,')[1]?.split(')')[0];
+      if (!encoded) throw new Error('Postcard unavailable');
+      const bytes = Uint8Array.from(atob(encoded), c => c.charCodeAt(0));
+      return new URL(URL.createObjectURL(new Blob([bytes], {type:'image/webp'})));
+    }
     try {
-      const url = new URL(decodeURIComponent(location.hash.slice(1)));
-      const local = url.origin === location.origin && url.pathname.startsWith('/travel_static/');
+      const url = new URL(decodeURIComponent(location.hash.slice(1)), location.origin);
+      const local = url.origin === location.origin && (
+        url.pathname === '/self/self.jpeg' || url.pathname.startsWith('/travel_static/') ||
+        url.pathname.startsWith('/travel/folio/covers/') ||
+        url.pathname.startsWith('/travel/annual/2026-travel/'));
       const hd = url.origin === 'https://raw.githubusercontent.com' &&
         url.pathname.startsWith('/WQgcx/wqgcx.github.io/travel-hd/travel_hd/');
       if ((local || hd) && !url.username && !url.password && !url.hash &&
           /\.(avif|webp|png|jpe?g)$/i.test(url.pathname)) return url;
     } catch { /* Missing or malformed fragment. */ }
   }
-  const url = source();
+  const url = await source().catch(() => null);
   if (!url) {
-    status.textContent = 'Open a photograph using Full size in a travel journal.';
+    status.textContent = card ? 'Unable to load the postcard. Try reloading.' : 'Open a photograph from the website.';
     return;
   }
   file.href = url.href;
@@ -80,7 +94,8 @@
   };
   photo.onload = () => {
     const width = photo.naturalWidth, height = photo.naturalHeight, limit = 4;
-    document.title = url.pathname.split('/').pop() + ' · ' + width + ' × ' + height;
+    const name = card ? 'Postcard ' + (Number(card[1]) + 1) : url.pathname.split('/').pop();
+    document.title = name + ' · ' + width + ' × ' + height;
     status.hidden = true;
     photo.hidden = tools.hidden = false;
     let scale = 1, drag, timer;

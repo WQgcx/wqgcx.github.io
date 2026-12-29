@@ -26,7 +26,7 @@
   function sources(a) {
     const tile = a.querySelector('img');
     const small = tile ? tile.dataset.preview || tile.currentSrc || tile.src : new URL(a.dataset.small,document.baseURI).href;
-    return {small, full:a.href};
+    return {small, full:a.dataset.full || a.href};
   }
   function paint(where, direction = where < index ? -1 : 1) {
     index = (where + frames.length) % frames.length;
@@ -70,7 +70,7 @@
       }
       failed++;
       if (quality === 2 && small !== url) {
-        open.href = small;
+        open.href = '/travel/folio/full.html#' + encodeURIComponent(small);
         open.firstChild.textContent = 'Open preview ';
       }
       if (!shown && failed === (small === url ? 1 : 2)) status.textContent = 'Unable to load photograph';
@@ -235,7 +235,7 @@
     });
     let point;
     stage.addEventListener('pointerdown', e => {
-      point = e.isPrimary && e.button === 0 ? [e.clientX,e.clientY] : undefined;
+      point = e.isPrimary && e.button === 0 && !e.ctrlKey && !e.metaKey && !e.shiftKey ? [e.clientX,e.clientY] : undefined;
     });
     stage.addEventListener('pointercancel', () => {point = undefined});
     stage.addEventListener('pointerup', e => {
