@@ -93,6 +93,40 @@
     }, 350);
   }
   const fullIcon = open.querySelector('svg').cloneNode(true);
+
+  function setupChapters() {
+    const rail = $('.contents .days');
+    if (!rail) return;
+    const links = Array.from(rail.querySelectorAll('a'));
+    const sections = links.map(a => document.getElementById(a.hash.slice(1)));
+    let active = -1, pending = false;
+    function update() {
+      pending = false;
+      const line = Math.max(rail.offsetHeight + 30, Math.min(190, innerHeight * .32));
+      let next = 0;
+      for (let i=1; i<sections.length; i++) {
+        if (sections[i].getBoundingClientRect().top <= line) next = i;
+        else break;
+      }
+      // Short final chapters can reach the end of the page before the bar.
+      if (scrollY + innerHeight >= root.scrollHeight - 2) next = sections.length - 1;
+      if (next === active) return;
+      active = next;
+      const current = links[active];
+      rail.querySelector('[aria-current]')?.removeAttribute('aria-current');
+      current.setAttribute('aria-current', 'location');
+      if (rail.scrollWidth > rail.clientWidth) {
+        rail.scrollTo({left:current.offsetLeft - (rail.clientWidth-current.offsetWidth)/2,
+          behavior:reduced() ? 'instant' : 'smooth'});
+      }
+    }
+    window.addEventListener('scroll', () => {
+      if (!pending) {pending = true; requestAnimationFrame(update)}
+    }, {passive:true});
+    window.addEventListener('resize', () => {active = -1; update()});
+    update();
+  }
+  setupChapters();
 // Enhance the existing journal in place. Without dialog support the
   // original <details>, date links and full-size anchors still work.
   function setupIndex() {
@@ -117,7 +151,7 @@
       if (dialog.open) scroll.scrollTop = resumeAt;
     });
     $('#galleryTitle sup').textContent = pictures.length;
-    const rootLink = $('a[href="#journal"]');
+    const indexLinks = document.querySelectorAll('a[href="#journal"]');
     const target = () => {
       const t = document.getElementById(location.hash.slice(1));
       return t === dialog || book.contains(t) ? t : null;
@@ -131,11 +165,11 @@
       if (!dialog.open) dialog.showModal();
       position(t);
     }
-    for (const entry of [rootLink,launch]) {
+    for (const entry of [...indexLinks,launch]) {
       entry.setAttribute('aria-haspopup','dialog');
       entry.setAttribute('aria-controls',dialog.id);
       entry.addEventListener('click', e => {
-        if (entry === rootLink && (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey)) return;
+        if (entry !== launch && (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey)) return;
         e.preventDefault();
         history.pushState({tripIndex:true},'');
         display();

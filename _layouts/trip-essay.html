@@ -213,13 +213,14 @@ sup{font:500 14px/1 var(--sans);color:var(--red);margin-left:.5em;letter-spacing
 @media(max-width:1050px){
 :root{--edge:5.2vw;--wrap:89vw;--rail:75px}
 .cover{height:83svh}
-.minimark{font-size:24px}.minimark svg{display:none}.miniall span{display:none}.miniall{padding:12px}
+.minimark{font-size:24px}.miniall span{display:none}.miniall{padding:12px}
 .days{gap:2.5vw}.days a{font-size:13px}.days b{font-size:15px}
 .chaphead p,.comparehead p,.trainheading p{width:45%}.chaphead h2{font-size:7vw}
 .stations figcaption:before{bottom:33px;top:auto}
 }
 @media(max-width:800px){
-.minimark{display:none}
+.minimark{font-size:0;gap:0;min-height:44px}
+.minimark svg{width:36px}
 .days{flex:1;justify-content:space-between}
 .cover{height:84svh;min-height:560px}
 .headline{left:6.5%}
@@ -317,7 +318,7 @@ footer .wrap{display:grid;grid-template-columns:1fr 1fr;row-gap:30px}footer .lin
 .stage{padding-inline:0}
 }
 @media(max-width:365px){
-.miniall{display:none}.days a{font-size:10.5px}#where{display:none}.mast .all svg{display:none}
+.days a{font-size:10.5px}#where{display:none}.mast .all svg{display:none}
 .reelhead h3{font-size:8vw}
 }
 @media(max-height:520px) and (orientation:landscape){
@@ -452,8 +453,8 @@ body{--muted:color-mix(in srgb,var(--ink) 77%,var(--paper));--rule:color-mix(in 
 [data-trip="20250825ME"] .mosaic [data-n="104"]{grid-column:1;grid-row:1/3}
 [data-trip="20250825ME"] .mosaic [data-n="104"] img{object-position:50% 40%}
 [data-trip="20261010CN"] .compare{aspect-ratio:4/3}
-@media(max-width:1400px){.miniall span{display:none}.minimark svg{display:none}.miniall{padding:10px}}
-@media(max-width:1150px){.minimark{display:none}.days{flex:1;justify-content:space-between}.days a{font-size:14px}.rail{gap:1.8vw;padding-inline:4%}.days b{font-size:14px}.folio .headline h1{font-size:calc(var(--title)*.72)}}
+@media(max-width:1400px){.miniall span{display:none}.miniall{padding:10px}}
+@media(max-width:1150px){.minimark{font-size:0;gap:0;min-height:44px}.minimark svg{width:36px}.days{flex:1;justify-content:space-between}.days a{font-size:14px}.rail{gap:1.8vw;padding-inline:4%}.days b{font-size:14px}.folio .headline h1{font-size:calc(var(--title)*.72)}}
 @media(max-width:800px){
  .cover,.folio .cover{min-height:560px;height:85svh;max-height:890px}
  .mast{height:82px}.mast .link{font-size:10px}
@@ -533,6 +534,11 @@ body{--muted:color-mix(in srgb,var(--ink) 77%,var(--paper));--rule:color-mix(in 
  .days:not(:has([aria-current])) a:first-child b{color:var(--red)}
 }
 @media(max-width:360px){.days a{min-width:28px}.days a b{font-size:14px}}
+@media(max-width:410px){
+ .rail{padding-inline:2vw;gap:1vw}
+ .rail .days:has(a:nth-child(6)) a{min-width:24px}
+ .rail .days a span{overflow-wrap:anywhere}
+}
 .passage>svg,.railways>svg.train{flex:none;width:22px;height:22px;margin:0;padding:0;background:none}
 .thumbs .passage{align-items:center}
 .viewerbar .full-size{margin-left:auto;margin-right:clamp(12px,2vw,24px);padding:10px 0;color:#e0e5e3;font:500 13px/1.3 var(--sans);letter-spacing:.015em}

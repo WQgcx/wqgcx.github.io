@@ -63,7 +63,10 @@ h1{display:inline-block;position:relative;font-size:clamp(128px,13.2vw,245px);li
 .rail{height:var(--rail);background:var(--paper);border-bottom:1px solid var(--rule);position:sticky;top:0;z-index:10;padding:0 var(--edge);justify-content:space-between;gap:2vw;box-shadow:0 3px 16px #30362304}
 .minimark{font:italic 27px/1 var(--serif);letter-spacing:-.035em;gap:11px}
 .minimark svg{width:45px;height:28px}
-.days{display:flex;align-items:stretch;height:100%;gap:clamp(24px,3vw,63px)}
+.days{display:flex;align-items:stretch;height:100%;gap:clamp(24px,3vw,63px);position:relative;min-width:0;overflow:auto hidden;scrollbar-width:none;overscroll-behavior-x:contain}
+.days::-webkit-scrollbar{display:none}
+.rail .days a,.minimark,.miniall{flex:none;white-space:nowrap;outline-offset:-4px}
+.rail .days{column-gap:clamp(15px,3vw,63px)}
 .days a{display:flex;align-items:center;gap:.72em;white-space:nowrap;position:relative;font-size:14px;font-weight:500;line-height:1}
 .days b{font:italic 17px/1 var(--serif);color:var(--red)}
 .days a:after{content:"";position:absolute;bottom:0;left:0;right:0;height:2px;transform:scaleX(0);transition:transform .28s;background:var(--red)}
@@ -214,13 +217,14 @@ sup{font:500 14px/1 var(--sans);color:var(--red);margin-left:.5em;letter-spacing
 @media(max-width:1050px){
 :root{--edge:5.2vw;--wrap:89vw;--rail:75px}
 .cover{height:83svh}
-.minimark{font-size:24px}.minimark svg{display:none}.miniall span{display:none}.miniall{padding:12px}
+.minimark{font-size:24px}.miniall span{display:none}.miniall{padding:12px}
 .days{gap:2.5vw}.days a{font-size:13px}.days b{font-size:15px}
 .chaphead p,.comparehead p,.trainheading p{width:45%}.chaphead h2{font-size:7vw}
 .stations figcaption:before{bottom:33px;top:auto}
 }
 @media(max-width:800px){
-.minimark{display:none}
+.minimark{font-size:0;gap:0;min-height:44px}
+.minimark svg{width:36px}
 .days{flex:1;justify-content:space-between}
 .cover{height:84svh;min-height:560px}
 .headline{left:6.5%}
@@ -263,6 +267,12 @@ h1{font-size:min(23.6vw,129px);margin-left:-.03em}.seal{width:.21em;left:calc(10
 .changer{gap:8px}#where{font-size:16px;margin-right:8px}.count{font-size:10px;letter-spacing:.045em;gap:7px;margin-right:6px}.bar{width:28px}
 .rail{padding:0 4vw;gap:2vw}.days{gap:0;flex:1}.days a{flex-direction:column;justify-content:center;gap:7px;font-size:clamp(11px,3vw,14px);line-height:1.08;letter-spacing:-.02em}.days b{font-size:14px}.miniall{padding:9px 0 9px 5px}
 .miniall svg{width:16px}.over{font-size:10px;gap:10px}
+.rail .days{column-gap:0}
+.rail .days a{min-width:30px;flex-direction:row;gap:6px;justify-content:center}
+.days a span{display:none}
+.days a[aria-current] span,.days:not(:has([aria-current])) a:first-child span{display:inline;white-space:normal;line-height:1.16;max-width:25vw;text-wrap:balance}
+.days a:not([aria-current]) b{color:var(--ink)}
+.days:not(:has([aria-current])) a:first-child b{color:var(--red)}
 .chaphead h2,.comparehead h2{font-size:14vw}
 #day4 h2{font-size:10.3vw}
 .chaphead p,.comparehead p,.trainheading p,.note p,.asidecopy,.end p{font-size:17px;line-height:1.5}
@@ -318,7 +328,7 @@ footer .wrap{display:grid;grid-template-columns:1fr 1fr;row-gap:30px}footer .lin
 .stage{padding-inline:0}
 }
 @media(max-width:365px){
-.miniall{display:none}.days a{font-size:10.5px}#where{display:none}.mast .all svg{display:none}
+.days a{font-size:10.5px}#where{display:none}.mast .all svg{display:none}
 .reelhead h3{font-size:8vw}
 }
 @media(max-height:520px) and (orientation:landscape){
@@ -585,14 +595,22 @@ reel.addEventListener('click',e=>{
 },true);
 $('.compare input').oninput=e=>{let v=e.target.value;$('.compare').style.setProperty('--cut',v+'%');e.target.setAttribute('aria-valuetext',v+'% autumn, '+(100-v)+'% snow')};
 let raf=0;
+const rail=$('.days');
+let active=-2;
 function update(){
  raf=0;
  let i=chapters.findLastIndex(c=>c.getBoundingClientRect().top<=Math.min(190,innerHeight*.32));
- days.forEach((a,j)=>{if(j===i)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});
+ if(i!==active){
+  days.forEach((a,j)=>{if(j===i)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});
+  const a=days[i];active=i;
+  if(a&&rail.scrollWidth>rail.clientWidth){
+   rail.scrollTo({left:a.offsetLeft-(rail.clientWidth-a.offsetWidth)/2,behavior:smooth()});
+  }
+ }
  $('.reading').style.transform='scaleX('+Math.min(1,Math.max(0,(scrollY-cover.offsetHeight)/(document.documentElement.scrollHeight-innerHeight-cover.offsetHeight)))+')';
 }
 window.addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(update)},{passive:true});
-window.addEventListener('resize',update);update();
+window.addEventListener('resize',()=>{active=-2;update()});update();
 // The published dimensions of a thumbnail do not determine the size in the viewer.
 const albumID=document.body.dataset.trip||'20251101CN';
 const keepLandscape=new Set(['20240930EU-218','20240930EU-275','20240930EU-309','20250101JP-19','20250825ME-258']);
