@@ -27,10 +27,11 @@ p{font:400 var(--body)/1.51 Arial,Helvetica,sans-serif;max-width:68ch;text-wrap:
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .top,.bottom{position:fixed;z-index:5;left:var(--edge);right:var(--edge);display:flex;align-items:center;justify-content:space-between;pointer-events:none}
 .top{top:0;height:var(--top);padding-top:env(safe-area-inset-top)}
-.top a,.begin,.outlinks a{min-height:44px;display:inline-flex;align-items:center;gap:12px}
-.top .index svg{width:18px;height:18px}
+.top>*,.begin,.outlinks a{min-height:44px;display:inline-flex;align-items:center;gap:12px}
+#contents{letter-spacing:inherit;text-transform:inherit;text-shadow:inherit}
+#contents svg{width:18px;height:18px}
 .bottom{bottom:0;height:var(--foot);padding-bottom:env(safe-area-inset-bottom)}
-.top a,.bottom>*{pointer-events:auto}
+.top>*,.bottom>*{pointer-events:auto}
 body.night nav{color:white;text-shadow:0 1px 5px #0005}
 .folio{font-weight:400;letter-spacing:.07em;font-size:clamp(13px,1vw,17px);font-variant-numeric:tabular-nums}
 .folio b{font-weight:600}.folio span{opacity:.55;margin:0 6px}
@@ -62,7 +63,7 @@ figcaption small{color:#496260}
 .dark figcaption small{color:#ded9cc}
 .journal span{font:400 .72em Arial,sans-serif;margin-left:.38em;opacity:.75;display:inline-block}
 @media (hover:hover){
-  .top a:hover,.begin:hover,.outlinks a:hover,.info a:hover{opacity:.72}
+  .top>*:hover,.begin:hover,.outlinks a:hover,.info a:hover{opacity:.72}
   .journal:hover{text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px}
   .controls button:enabled:hover{background:#163a3d;color:#fff}
   .night .controls button:enabled:hover{background:var(--paper);color:var(--ink)}
@@ -230,6 +231,24 @@ header p{margin-top:clamp(9px,1.75vh,24px)}
 .outlinks a{border-bottom:1px solid #fff9}
 dialog{background:#0d181b;color:#fff;border:0;padding:0;margin:0;max-width:none;max-height:none;width:100%;height:100%}
 dialog::backdrop{background:#0d181b}
+.toc{position:fixed;inset:0;margin:auto;width:min(92vw,580px);height:fit-content;max-height:88vh;max-height:88dvh;overflow:hidden;padding:26px 30px 28px;border-radius:14px;box-shadow:0 40px 130px #0005;background:var(--paper);color:var(--ink);font:600 16px/1.35 "Segoe UI","Helvetica Neue",Arial,sans-serif;--rule:1px solid #163a3d30}
+.toc[open]{display:flex;flex-direction:column}
+.toc::backdrop{background:#06242ba8;backdrop-filter:blur(5px)}
+.toc-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-bottom:18px;border-bottom:var(--rule)}
+#toc-title{margin:0;font:700 22px/1.25 "Segoe UI","Helvetica Neue",Arial,sans-serif;letter-spacing:normal}
+.toc-head button{display:grid;place-items:center;width:38px;height:38px;border:var(--rule);border-radius:50%}
+.toc-list{min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.toc-list button{display:flex;align-items:center;gap:18px;text-align:left;width:100%;min-height:clamp(40px,calc((88dvh - 116px)/14),56px);padding:7px 6px;border-bottom:var(--rule)}
+.toc-list button:focus-visible{outline-offset:-3px}
+.toc-list b{font:600 1em Consolas,monospace;color:#196959}
+.toc-list svg{margin-left:auto;flex:none;width:1.22em;height:1.22em}
+.toc-list [aria-current]{background:#dfebe4;color:#125a4a}
+@media(hover:hover){.toc button:hover{background:#163a3d12;color:#10554b}}
+@media(max-width:600px),(max-height:600px){
+  .toc{padding:18px 15px;font-size:15px}
+  .toc-head{padding-bottom:12px}
+  .toc-list button{min-height:44px;gap:11px;padding-inline:4px}
+}
 .countries{position:fixed;inset:0;margin:auto;background:var(--paper);color:var(--ink);width:min(90vw,780px);height:fit-content;max-height:90dvh;overscroll-behavior:contain}
 .countries::backdrop{background:#092227b8}
 .atlas{padding:clamp(21px,4vw,48px)}
@@ -294,7 +313,7 @@ html:not(.reader) .bottom{display:none}
   .folio{font-size:12px}
   .folio span{margin:0 2px}
   .top,.eyebrow{font-size:10px}
-  .top a{gap:7px}
+  .top>*{gap:7px}
   .opening h1{font-size:29vw}
   .opening p{font-size:7.85vw}
   .opening .eyebrow{font-size:11px}
@@ -1387,7 +1406,7 @@ html:not(.reader) .vintage{display:none}
 </svg>
 <nav class="top" aria-label="Travel">
 <a href="../#annuals"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3m7-7-7 7 7 7"/></svg> Annuals</a>
-<a class="index" href="#3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>Photo index</a>
+<button id="contents" type="button" aria-haspopup="dialog" aria-controls="toc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>Contents</button>
 </nav>
 <main>
 <section class="page hero dark" id="1" aria-label="1 of 14. A year in photographs" data-name="A year in photographs">
@@ -1634,6 +1653,13 @@ html:not(.reader) .vintage{display:none}
 </div>
 </nav>
 <div class="sr" aria-live="polite" id="status"></div>
+<dialog class="toc" id="toc" aria-labelledby="toc-title">
+<div class="toc-head">
+<h2 id="toc-title">Travel 2026</h2>
+<form method="dialog"><button aria-label="Close contents" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20"/></svg></button></form>
+</div>
+<div class="toc-list"></div>
+</dialog>
 <dialog class="viewer" aria-label="Photograph viewer">
 <div class="stage">
 <button class="close" aria-label="Close photograph" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20"/></svg></button>
@@ -1909,10 +1935,41 @@ html:not(.reader) .vintage{display:none}
     target.addEventListener('blur', cancel);
   }
   steps.forEach(anticipate);
-  const photoIndex = pages.indexOf(one('.months'));
-  anticipate(one('.index'), photoIndex);
+  const toc = one('#toc'), list = one('.toc-list');
+  const chapters = pages.map((page, i) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.innerHTML = '<b></b><span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>';
+    button.querySelector('b').textContent = String(i + 1).padStart(2, '0');
+    button.querySelector('span').textContent = page.dataset.name;
+    button.onclick = () => {
+      toc.close();
+      show(i);
+    };
+    anticipate(button, i);
+    list.append(button);
+    return button;
+  });
+  one('#contents').onclick = () => {
+    toc.showModal();
+    list.scrollTop = 0;
+    chapters[active].scrollIntoView({block:'nearest'});
+  };
+  toc.onclick = e => {
+    if (e.target !== toc) return;
+    const r = toc.getBoundingClientRect();
+    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) toc.close();
+  };
+  toc.addEventListener('keydown', e => {
+    if (e.ctrlKey || e.altKey || e.metaKey) return;
+    const i = chapters.indexOf(document.activeElement);
+    const target = {Home:0, End:last, ArrowDown:Math.min(i + 1, last), ArrowUp:i < 0 ? last : Math.max(i - 1, 0)}[e.key];
+    if (target === undefined) return;
+    e.preventDefault();
+    chapters[target].focus();
+  });
   function show(n) {
-    if (!pages[n] || n === active || viewer.open || comparison.open) return;
+    if (!pages[n] || n === active || toc.open || viewer.open || comparison.open) return;
     const prev = active, page = pages[n];
     const hadFocus = pages[prev]?.contains(document.activeElement);
     active = n;
@@ -1921,8 +1978,10 @@ html:not(.reader) .vintage{display:none}
       s.classList.toggle('active', i === n);
       s.classList.toggle('enter', i === n && prev !== -1);
       s.inert = i !== n;
-      if (i === n) steps[i].setAttribute('aria-current', 'page');
-      else steps[i].removeAttribute('aria-current');
+      for (const control of [steps[i], chapters[i]]) {
+        if (i === n) control.setAttribute('aria-current', 'page');
+        else control.removeAttribute('aria-current');
+      }
     });
     page.style.setProperty('--shift', n > prev ? '12px' : '-12px');
     page.scrollTop = 0;
@@ -1932,9 +1991,6 @@ html:not(.reader) .vintage{display:none}
     one('.down').setAttribute('aria-label', n === last ? 'Back to cover' : 'Next page');
     one('.down').title = n === last ? 'Back to cover' : 'Next page';
     one('.folio b').textContent = String(n + 1).padStart(2, '0');
-    const index = one('.months');
-    one('.index').href = page === index ? '#1' : '#' + index.id;
-    one('.index').lastChild.textContent = page === index ? 'Cover' : 'Photo index';
     one('#status').textContent = page.getAttribute('aria-label');
     if (hadFocus) steps[n].focus({preventScroll:true});
     if (n !== fromHash()) history.replaceState(null, '', '#' + (n + 1));
@@ -1950,6 +2006,7 @@ html:not(.reader) .vintage{display:none}
     nearby(2, 850);
   }
   window.addEventListener('hashchange', () => {
+    if (toc.open) toc.close();
     if (comparison.open) comparison.close();
     if (viewer.open) viewer.close();
     if (countries.open) countries.close();
@@ -1967,7 +2024,7 @@ html:not(.reader) .vintage{display:none}
     return dir > 0 ? p.scrollHeight - p.clientHeight - p.scrollTop > 2 : p.scrollTop > 2;
   }
   window.addEventListener('wheel', e => {
-    if (viewer.open || countries.open || comparison.open || e.ctrlKey || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
+    if (toc.open || viewer.open || countries.open || comparison.open || e.ctrlKey || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
     const dir = Math.sign(e.deltaY);
     if (!dir || canScroll(dir)) return;
     e.preventDefault();
@@ -1985,7 +2042,7 @@ html:not(.reader) .vintage{display:none}
   let start;
   document.addEventListener('touchstart', e => {
     start = null;
-    if (e.target.closest('.steps') || countries.open || comparison.open || e.touches.length !== 1 || window.visualViewport?.scale > 1.01) return;
+    if (toc.open || e.target.closest('.steps') || countries.open || comparison.open || e.touches.length !== 1 || window.visualViewport?.scale > 1.01) return;
     const t = e.touches[0];
     start = {x:t.clientX,y:t.clientY,before:canScroll(-1),after:canScroll(1),modal:viewer.open};
   }, {passive:true});
@@ -1993,7 +2050,7 @@ html:not(.reader) .vintage{display:none}
   document.addEventListener('touchend', e => {
     const p = start;
     start = null;
-    if (!p || e.touches.length || p.modal !== viewer.open) return;
+    if (!p || toc.open || e.touches.length || p.modal !== viewer.open) return;
     const t = e.changedTouches[0], dx = p.x - t.clientX, dy = p.y - t.clientY;
     if (viewer.open) {
       if (Math.abs(dx) > 46 && Math.abs(dx) > Math.abs(dy)*1.3) enlarge(photo + Math.sign(dx));
@@ -2078,7 +2135,7 @@ html:not(.reader) .vintage{display:none}
   one('.next').onclick = () => enlarge(photo + 1);
   one('.close').onclick = view.onclick = () => viewer.close();
   document.addEventListener('keydown', e => {
-    if (countries.open || comparison.open || e.ctrlKey || e.altKey || e.metaKey) return;
+    if (toc.open || countries.open || comparison.open || e.ctrlKey || e.altKey || e.metaKey) return;
     if (viewer.open) {
       if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
         e.preventDefault();
