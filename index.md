@@ -8,8 +8,8 @@ description: PhD candidate at the Center for Statistical Science, Peking Univers
   {% include home-curves.svg %}
   <div class="wrap profile-inner">
     <div class="intro">
-      <p class="role">PhD Candidate</p>
       <h1>{{ page.title | escape }}</h1>
+      <p class="role">PhD Candidate</p>
       <p class="affiliation">
         <a href="https://www.stat-center.pku.edu.cn">Center for Statistical Science</a>
         <span aria-hidden="true">·</span>
