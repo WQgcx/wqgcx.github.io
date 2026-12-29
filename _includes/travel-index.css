@@ -39,7 +39,8 @@ a:hover { text-decoration:underline; }
 .travel-index #trips { --accent: #0e715d; --base: #e9f6f1; --rule: #cfe7de; margin-top: 1.15rem; }
 .travel-index summary { display: flex; position: relative; align-items: center; justify-content: space-between; padding: 0 clamp(1.25rem,4vw,2.1rem); height: clamp(5rem,10vw,6.875rem); background: var(--base); color: var(--accent); list-style: none; cursor: pointer; overflow: hidden; }
 .travel-index summary::-webkit-details-marker { display:none; }
-.travel-index summary strong { font:italic 400 clamp(1.125rem,1rem + .86vw,1.6875rem)/1.16 var(--book); letter-spacing:.045em; }
+.travel-index summary strong { font:400 clamp(1.125rem,1rem + .65vw,1.5rem)/1.16 var(--book); letter-spacing:.048em; }
+.travel-index summary strong::first-letter { font-size:1.22em; line-height:1; }
 .travel-index .section-name { display:grid; gap:.3rem; max-width:48%; }
 .travel-index .section-name small { font-size:.91rem; line-height:1.45; color:#45627a; }
 #trips .section-name small { color:#3e665e; }
