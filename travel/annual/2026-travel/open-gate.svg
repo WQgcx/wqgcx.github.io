@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1000" viewBox="0 0 720 1000" preserveAspectRatio="none">
+ <style>
+  .pull{transform:translate(645px,500px) scale(.54,.79) translateY(-28px)}
+  @media(max-aspect-ratio:3/5){
+   .pull{transform:translate(645px,500px) scale(.54,.57) translateY(-28px)}
+   #boss{transform:scale(1,.74)}
+  }
+  @media(max-aspect-ratio:2/5){
+   .pull{transform:translate(645px,500px) scale(.56,.36) translateY(-28px)}
+   #boss{transform:scale(1,.5)}
+  }
+  @media(max-aspect-ratio:1/4){
+   .pull{transform:translate(645px,500px) scale(.56,.26) translateY(-28px)}
+   #boss{transform:scale(1,.33)}
+  }
+ </style>
+ <defs>
+  <linearGradient id="red">
+   <stop stop-color="#330707"/><stop offset=".48" stop-color="#63120d"/><stop offset=".88" stop-color="#a22b19"/><stop offset=".97" stop-color="#b53a20"/><stop offset="1" stop-color="#8f2315"/>
+  </linearGradient>
+  <linearGradient id="shadow" x2="0" y2="1">
+   <stop stop-color="#230908" stop-opacity=".58"/><stop offset=".46" stop-color="#56130a" stop-opacity=".07"/><stop offset="1" stop-color="#290506" stop-opacity=".66"/>
+  </linearGradient>
+  <linearGradient id="metal" x1=".2" y1="0" x2=".8" y2="1">
+   <stop stop-color="#ffce77"/><stop offset=".22" stop-color="#b57332"/><stop offset=".35" stop-color="#894016"/><stop offset=".58" stop-color="#ce8c3d"/><stop offset=".9" stop-color="#5a220b"/><stop offset="1" stop-color="#bd762b"/>
+  </linearGradient>
+  <radialGradient id="dome" cx=".59" cy=".29" r=".7">
+   <stop stop-color="#ffe2a2"/><stop offset=".18" stop-color="#e7ac55"/><stop offset=".43" stop-color="#bd7931"/><stop offset=".81" stop-color="#733011"/><stop offset=".94" stop-color="#54210e"/><stop offset="1" stop-color="#a55819"/>
+  </radialGradient>
+  <linearGradient id="edge">
+   <stop stop-color="#41130d"/><stop offset=".2" stop-color="#591810"/><stop offset=".84" stop-color="#732210"/><stop offset="1" stop-color="#b9562d"/>
+  </linearGradient>
+  <g id="boss">
+   <ellipse cx="-2" cy="5" rx="9" ry="15" fill="#260704" opacity=".58"/>
+   <ellipse rx="9.5" ry="14.8" fill="#3c0c06" stroke="#cf5e2e" stroke-width="1"/>
+   <ellipse cx="1" rx="9" ry="14" fill="url(#dome)"/>
+  </g>
+  <g id="row">
+   <use href="#boss" y="-336"/><use href="#boss" y="-252"/><use href="#boss" y="-168"/><use href="#boss" y="-84"/>
+   <use href="#boss" y="84"/><use href="#boss" y="168"/><use href="#boss" y="252"/><use href="#boss" y="336"/>
+  </g>
+  <g id="studs"><use href="#row"/><use href="#boss"/></g>
+  <g id="petal">
+    <path d="M-11-29Q-10-43 0-48Q10-43 11-29" fill="url(#metal)" stroke="#61230e" stroke-width="2"/>
+    <path d="M0-41V-33" stroke="#ffce77" stroke-width="2"/>
+  </g>
+  <g id="lobe"><use href="#petal"/><use href="#petal" transform="rotate(30)"/><use href="#petal" transform="rotate(60)"/></g>
+  <g id="rosette"><use href="#lobe"/><use href="#lobe" transform="rotate(90)"/><use href="#lobe" transform="rotate(180)"/><use href="#lobe" transform="rotate(270)"/></g>
+  <path id="ring" d="M-8 9A41 45 0 1 0 8 9" fill="none" stroke-linecap="round"/>
+  <path id="panel" d="M-8-285 699 98V902L-8 1285Z"/>
+ </defs>
+ <path d="M0-250 720 97V903L0 1250Z" fill="#390d0a"/>
+ <path d="M696 98H719V902H696Z" fill="url(#edge)"/>
+ <use href="#panel" fill="url(#red)"/>
+ <path d="M0-251 681 114V886L0 1251" fill="none" stroke="#5d100a" stroke-width="5"/>
+ <path d="M0-248 679 116V884L0 1248" fill="none" stroke="#e46532" stroke-width="2" opacity=".72"/>
+ <path d="M698 98V902M719 98V902" stroke="#ee9c54" opacity=".7" stroke-width="2"/>
+ <g opacity=".87">
+  <use href="#studs" transform="translate(55 500) scale(2 1.79)"/>
+  <use href="#studs" transform="translate(203 500) scale(1.82 1.59)"/>
+  <use href="#studs" transform="translate(327 500) scale(1.6 1.44)"/>
+  <use href="#studs" transform="translate(428 500) scale(1.41 1.3)"/>
+  <use href="#studs" transform="translate(512 500) scale(1.25 1.19)"/>
+  <use href="#studs" transform="translate(584 500) scale(1.1 1.09)"/>
+  <use href="#row" transform="translate(646 500)"/>
+ </g>
+ <g class="pull">
+  <circle cy="3" r="48" fill="#3c0f0b" opacity=".7"/>
+  <use href="#rosette"/>
+  <circle r="34" fill="#65270e" stroke="url(#metal)" stroke-width="5"/>
+  <circle r="26" fill="url(#dome)" stroke="#ce8b3a" stroke-width="2"/>
+  <use href="#ring" transform="translate(-6 8)" stroke="#320907" stroke-width="16" opacity=".68"/>
+  <use href="#ring" stroke="#4d1503" stroke-width="16"/>
+  <use href="#ring" stroke="url(#metal)" stroke-width="13"/>
+  <use href="#ring" stroke="#ffcd74" stroke-width="2" opacity=".58"/>
+  <rect x="-10" y="-11" width="20" height="35" rx="8" fill="url(#metal)" stroke="#69280d" stroke-width="2"/>
+ </g>
+ <use href="#panel" fill="url(#shadow)"/>
+</svg>

@@ -190,6 +190,11 @@ header p{margin-top:clamp(9px,1.75vh,24px)}
 .tiles figcaption{justify-content:flex-start;align-items:baseline;font-size:clamp(16px,1.45vw,26px);gap:clamp(6px,.72vw,12px);padding-top:clamp(5px,.9vh,12px)}
 .tiles figcaption small{font-size:clamp(11px,.88vw,16px);color:#496b69}
 .tiles .journal span{display:none}
+.months .tiles .journal{white-space:nowrap}
+.months .tiles .journal span{display:inline-block;margin-left:.3em}
+@media(max-width:370px) and (orientation:portrait){
+  .months .tiles .journal{font-size:min(1em,3.74vw);letter-spacing:-.02em}
+}
 .months .tiles{grid-template-columns:repeat(4,minmax(0,1fr))}
 .months .pic{height:min(14.2vh,12vw)}
 .months .tiles{row-gap:clamp(9px,1.45vh,22px)}
@@ -1172,18 +1177,42 @@ html:not(.reader) .vintage{display:none}
 }
 .doors .backdrop::after{background:linear-gradient(110deg,#161b18ae 0%,#15191566 42%,#171c1794 100%)}
 
-/* Vermilion lacquer and the brass bosses on a pair of palace doors. */
+/* Open vermilion doors. Leave the line of sight between the photographs clear. */
 .gates .backdrop{
-  background:radial-gradient(ellipse at 50% 34%,#b04226,#902d1c 54%,#631813 95%)
+  --book-width:min(165cqh,1800px);
+  --wing:clamp(0px,max(var(--side) - 1.65vw,48vw - var(--book-width)*.5),34vw);
+  background:
+    linear-gradient(180deg,#240b1180,transparent 28%,transparent 68%,#1805066e),
+    radial-gradient(ellipse at 50% 42%,#9f3c21,#791e14 58%,#431012 94%)
 }
-.gates .backdrop::before{
-  --stud:clamp(58px,7.3vw,157px);
-  background:radial-gradient(circle at 48.5% 48.5%,#ffe4a8 0%,#c18740 4%,#552010 7%,#3b110e 8%,transparent 9%) center/var(--stud) var(--stud);
-  mask-image:linear-gradient(to right,#000,transparent 22%,transparent 78%,#000);opacity:.43
+.gates.archive .backdrop{--book-width:min(218cqh,1940px)}
+.gates .backdrop::before,.gates .backdrop::after{
+  right:auto;width:var(--wing);
+  background:url("2026-travel/open-gate.svg") right center / max(100%,clamp(21vh,525%,72vh)) 100% no-repeat;
+  mask-image:linear-gradient(to bottom,#0005,#0009 7%,#000 20%,#000 78%,#0008 93%,#0005);
+  filter:drop-shadow(.6vw 0 .75vw #24080a55)
 }
-.gates .backdrop::after{
-  background:linear-gradient(90deg,transparent 49.74%,#42140a3b 49.94%,#f1bc701f 50.06%,transparent 50.28%);
-  mask-image:linear-gradient(black,transparent 21%,transparent 77%,black)
+.gates .backdrop::after{left:auto;right:0;transform:scaleX(-1)}
+@media(min-aspect-ratio:1/1) and (max-height:740px){
+ .gates .backdrop{--book-width:154cqh}
+}
+@media(orientation:portrait),(max-aspect-ratio:6/5){
+ .gates .backdrop{--book-width:94cqh}
+ .gates.archive .backdrop{--book-width:116cqh}
+}
+@media(max-aspect-ratio:4/5),(orientation:portrait) and (max-width:690px){
+ .gates .backdrop,.gates.archive .backdrop{--book-width:77cqh}
+}
+@container (max-aspect-ratio:3/5) and (min-height:680px){
+ .reader .gates:not(.archive) .backdrop{--book-width:calc(59cqh - 135px)}
+}
+@media(orientation:landscape) and (max-height:590px){
+ .gates .backdrop{--book-width:171cqh}
+ .gates.archive .backdrop{--book-width:220cqh}
+}
+@media(orientation:landscape) and (max-height:410px){
+ .gates .backdrop{--book-width:146cqh}
+ .gates.archive .backdrop{--book-width:207cqh}
 }
 
 /* On the table. */
@@ -1503,7 +1532,7 @@ html:not(.reader) .vintage{display:none}
 </main>
 <nav class="bottom" aria-label="Turn pages">
 <span class="folio"><b></b> <span>/</span> 14</span>
-<div class="steps" data-previews="preview/2026-travel.webp?v=10"></div>
+<div class="steps" data-previews="preview/2026-travel.webp?v=11"></div>
 <div class="controls">
 <button class="up" aria-label="Previous page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></button>
 <button class="down" aria-label="Next page"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="forward" d="M12 3v18m-7-7 7 7 7-7"/><path class="restart" d="M4 9a8.5 8.5 0 1 1 .7 7.3M4 3.5V9h5.5"/></svg></button>
