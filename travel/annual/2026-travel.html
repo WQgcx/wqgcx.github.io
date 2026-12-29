@@ -995,20 +995,41 @@ html:not(.reader) .add-years{display:none}
   background:var(--gold);z-index:-1;box-shadow:0 0 .82em #ffbf663d
 }
 .months .tiles figcaption small{font-weight:600;letter-spacing:.07em;text-transform:uppercase}
+.months .month-end{display:none}
 @media (min-width:1000px) and (min-height:685px) and (min-aspect-ratio:11/10),
        (min-width:900px) and (min-height:1000px) and (max-aspect-ratio:11/10){
-  .months figure{--cal-width:min(43%,16.6vh,225px)}
+  /* The photograph and place form the left column. Keep all six weeks under the month. */
+  .months .tiles{
+    --track:clamp(7px,.65vw,16px);
+    column-gap:clamp(18px,2vw,48px);row-gap:1.75vh
+  }
+  .months figure{
+    --cal-width:min(43%,16.6vh,225px);
+    --month-type:clamp(10.5px,min(1vw,1.78vh),19px);
+    --trim:min(.9vh,13px);
+    border-bottom:1px solid #adcede40
+  }
   .months .pic{width:calc(100% - var(--cal-width) - var(--track))}
-  .almanac{width:var(--cal-width);height:min(14.2vh,12vw);font-size:clamp(9px,min(.82vw,1.34vh),18px)}
-  .months figcaption{border-bottom:1px solid #adcede40;padding-bottom:.6vh}
-  .months .tiles{row-gap:1.15vh}
+  .months .tiles figcaption{padding:.69vh 0 var(--trim);font-size:clamp(14px,1.43vw,26px)}
+  .months .tiles figcaption small{
+    position:absolute;inset:0 0 auto auto;width:var(--cal-width);text-align:center;
+    font-size:var(--month-type);line-height:1.25;letter-spacing:.085em
+  }
+  .months .month-end{display:inline}
+  .months .almanac{
+    inset:calc(1.25 * var(--month-type) + .52vh) 0 var(--trim) auto;
+    width:var(--cal-width);font-size:clamp(9px,min(.85vw,1.35vh),18px)
+  }
+  .months .almanac .exposed::before{width:1.45em}
 }
 @media (max-aspect-ratio:11/10) and (min-width:900px) and (min-height:1000px){
-  .almanac{height:10.1vh;font-size:min(1vw,1vh)}
+  .months figure{--month-type:min(1.38vw,19px)}
+  .months .tiles figcaption{font-size:min(1.8vw,26px)}
+  .months .almanac{font-size:min(1.14vw,1.07vh)}
 }
 @media (max-height:720px) and (orientation:landscape) and (min-height:685px){
-  .almanac{height:13vh}
-  .months figcaption{padding-bottom:.25vh}
+  .months figure{--trim:.45vh}
+  .months .tiles{row-gap:1.25vh}
 }
 @media (width < 900px), (height < 685px), (max-aspect-ratio:11/10) and (height < 1000px),
        (min-aspect-ratio:11/10) and (width < 1000px){
@@ -1532,7 +1553,7 @@ html:not(.reader) .vintage{display:none}
 </main>
 <nav class="bottom" aria-label="Turn pages">
 <span class="folio"><b></b> <span>/</span> 14</span>
-<div class="steps" data-previews="preview/2026-travel.webp?v=11"></div>
+<div class="steps" data-previews="preview/2026-travel.webp?v=12"></div>
 <div class="controls">
 <button class="up" aria-label="Previous page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></button>
 <button class="down" aria-label="Next page"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="forward" d="M12 3v18m-7-7 7 7 7-7"/><path class="restart" d="M4 9a8.5 8.5 0 1 1 .7 7.3M4 3.5V9h5.5"/></svg></button>
@@ -1704,6 +1725,7 @@ html:not(.reader) .vintage{display:none}
 
   // The calendar is part of the background. Derive dates from the photographs.
   const indexPage = one('.months');
+  const monthFormat = new Intl.DateTimeFormat('en-GB', {month:'long', timeZone:'UTC'});
   indexPage.querySelectorAll('figure').forEach((frame, month) => {
     const shot = parseInt(frame.querySelector('.pic').dataset.date, 10);
     const start = (new Date(Date.UTC(2026, month, 1)).getUTCDay() + 6) % 7;
@@ -1725,6 +1747,16 @@ html:not(.reader) .vintage{display:none}
       cell(day > 0 && day <= days ? day : '', day === shot ? 'week exposed' : week);
     }
     const label = frame.querySelector('small');
+    const date = new Date(Date.UTC(2026, month, shot));
+    const name = monthFormat.format(date);
+    const stamp = document.createElement('time');
+    stamp.dateTime = date.toISOString().slice(0,10);
+    stamp.setAttribute('aria-label', shot + ' ' + name + ' 2026');
+    const end = document.createElement('span');
+    end.className = 'month-end';
+    end.textContent = name.slice(3);
+    stamp.append(name.slice(0,3), end);
+    label.replaceChildren(stamp);
     label.dataset.day = shot;
     label.after(calendar);
   });
