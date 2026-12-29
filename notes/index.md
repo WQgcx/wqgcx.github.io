@@ -9,24 +9,24 @@ semesters:
         file: algebra1.pdf
         size: 391 KB
         lecturer: Fuzheng Wang
-        url: https://www.math.pku.edu.cn/jsdw/js_20180628175159671361/w_20180628175159671361/69968.htm
+        url: https://math.pku.edu.cn/jsdw/js_20180628175159671361/w_20180628175159671361/1081math69968.htm
       - title: Geometry
         file: geometry.pdf
         size: 2.0 MB
         lecturer: Zhiqiang Bao
-        url: https://www.math.pku.edu.cn/jsdw/js_20180628175159671361/b_20180628175159671361/69877.htm
+        url: https://math.pku.edu.cn/jsdw/js_20180628175159671361/b_20180628175159671361/1081math69877.htm
       - title: Mathematical Analysis (I)
         file: analysis1.pdf
         size: 409 KB
         lecturer: Guanxiang Wang
-        url: https://www.math.pku.edu.cn/jsdw/js_20180628175159671361/w_20180628175159671361/69969.htm
+        url: https://math.pku.edu.cn/jsdw/js_20180628175159671361/w_20180628175159671361/1081math69969.htm
   - term: Spring 2020
     courses:
       - title: Advanced Algebra (II)
         file: algebra2.pdf
         size: 452 KB
         lecturer: Qingchun Tian
-        url: https://www.math.pku.edu.cn/jsdw/js_20180628175159671361/t_20180628175159671361/69962.htm
+        url: https://math.pku.edu.cn/jsdw/ltx/1081math171617.htm
       - title: General Physics (I)
         file: General_Physics_1.pdf
         size: 219 KB
@@ -36,14 +36,14 @@ semesters:
         file: analysis2.pdf
         size: 418 KB
         lecturer: Guanxiang Wang
-        url: https://www.math.pku.edu.cn/jsdw/js_20180628175159671361/w_20180628175159671361/69969.htm
+        url: https://math.pku.edu.cn/jsdw/js_20180628175159671361/w_20180628175159671361/1081math69969.htm
   - term: Fall 2020
     courses:
       - title: Abstract Algebra
         file: Abstract_Algebra.pdf
         size: 301 KB
         lecturer: Maozhi Xu
-        url: https://www.math.pku.edu.cn/jsdw/js_20180628175159671361/x_20180628175159671361/69981.htm
+        url: https://math.pku.edu.cn/jsdw/ltx/1081math171998.htm
       - title: Functions of Real Variables (Real Analysis)
         file: Functions_of_Real_Variables.pdf
         size: 468 KB
@@ -58,24 +58,24 @@ semesters:
         file: analysis3.pdf
         size: 343 KB
         lecturer: Guanxiang Wang
-        url: https://www.math.pku.edu.cn/jsdw/js_20180628175159671361/w_20180628175159671361/69969.htm
+        url: https://math.pku.edu.cn/jsdw/js_20180628175159671361/w_20180628175159671361/1081math69969.htm
   - term: Spring 2021
     courses:
       - title: Functional Analysis
         file: Functional_Analysis.pdf
         size: 341 KB
         lecturer: Bin Zhou
-        url: https://www.math.pku.edu.cn/teachers/bzhou/index.htm
+        url: https://math.pku.edu.cn/jsdw/js_20180628175159671361/z_20180628175159671361/1081math70482.htm
       - title: Functions of Complex Variables (Complex Analysis)
         file: complex_analysis.pdf
         size: 406 KB
         lecturer: Meiyue Jiang
-        url: https://www.math.pku.edu.cn/jsdw/js_20180628175159671361/j_20180628175159671361/69929.htm
+        url: https://math.pku.edu.cn/jsdw/js_20180628175159671361/j_20180628175159671361/1081math69929.htm
       - title: Machine Learning
         file: ml.pdf
         size: 2.1 MB
         reference: Machine Learning (Zhihua Zhou)
-        url: https://baike.baidu.com/item/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/23613024?fr=aladdin
+        url: https://www.amazon.com/dp/9811519668?th=1
         publisher: Tsinghua University Press
       - title: Mathematical Modeling
         file: mathematical_modelling.pdf
@@ -86,7 +86,7 @@ semesters:
         file: ode.pdf
         size: 425 KB
         lecturer: Wei Wang
-        url: https://www.math.pku.edu.cn/jsdw/js_20180628175159671361/w_20180628175159671361/69973.htm
+        url: https://math.pku.edu.cn/jsdw/js_20180628175159671361/w_20180628175159671361/1081math69973.htm
       - title: Probability Theory
         file: probability_theory.pdf
         size: 311 KB
@@ -103,12 +103,12 @@ semesters:
         file: Applied_Stochastic_Processes.pdf
         size: 325 KB
         lecturer: Daquan Jiang
-        url: https://www.math.pku.edu.cn/jsdw/js_20180628175159671361/j_20180628175159671361/69928.htm
+        url: https://math.pku.edu.cn/jsdw/js_20180628175159671361/j_20180628175159671361/1081math69928.htm
       - title: Mathematical Statistics
         file: mathematical_statistics.pdf
         size: 342 KB
         lecturer: Liping Liu
-        url: https://www.math.pku.edu.cn/jsdw/js_20180628175159671361/l_20180628175159671361/69938.htm
+        url: https://www.math.pku.edu.cn/jsdw/js_20180628175159671361/l_20180628175159671361/1081math69938.htm
       - title: Statistical Learning
         file: statistical_learning.pdf
         size: 452 KB
@@ -141,7 +141,7 @@ semesters:
         file: measure_theory.pdf
         size: 173 KB
         reference: Foundations of Measure Theory and Probability Theory (Shihong Cheng)
-        url: https://baike.baidu.com/item/%E6%B5%8B%E5%BA%A6%E8%AE%BA%E4%B8%8E%E6%A6%82%E7%8E%87%E8%AE%BA%E5%9F%BA%E7%A1%80/3785139?fr=aladdin
+        url: https://www.amazon.com/dp/7301063458?th=1
         publisher: Peking University Press
   - term: Fall 2022
     courses:
@@ -171,7 +171,7 @@ semesters:
         file: Stochastic_Processes.pdf
         size: 232 KB
         lecturer: Weijun Xu
-        url: https://bicmr.pku.edu.cn/cn/content/lists/11_catid74_zmx.html
+        url: https://its.westlake.edu.cn/info/1105/3315.htm
       - title: Theoretical Machine Learning
         file: TML.pdf
         size: 300 KB
