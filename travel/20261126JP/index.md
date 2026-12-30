@@ -6,7 +6,7 @@ first: "../../travel_static/20261126JP_photos/JP_025.avif"
 ink: "#313d32"
 variant: "sun"
 idcode: "20261126JP"
-paint: "--paper:#fbf6ec;--ink:#313d32;--red:#a63d22;--title:11.6vw;--chaptercount:6"
+paint: "--paper:#fbf6ec;--ink:#313d32;--red:#a63d22;--title:min(9.8vw,195px);--chaptercount:6"
 ---
 
 <div class="journal"><style>
@@ -19,10 +19,10 @@ paint: "--paper:#fbf6ec;--ink:#313d32;--red:#a63d22;--title:11.6vw;--chaptercoun
 .scene:first-child img{width:60%;margin-left:auto;mask-image:linear-gradient(to right,transparent,#000 32%);object-position:31% center}
 @media(min-width:801px) and (min-height:521px){
   .cover{min-height:max(44vw,540px)}
-  .headline p{max-width:min(42ch,52vw);margin-top:1em;font-size:clamp(20px,2.4vw,39px)}
+  .headline p{max-width:min(42ch,52vw);margin-top:1em;font-size:clamp(20px,1.95vw,39px)}
 }
 @media(max-width:800px) and (orientation:landscape){
-  .sun .headline h1{font-size:min(var(--title),18svh)}
+  .sun .headline h1{font-size:min(11.6vw,18svh)}
   .headline p{font-size:clamp(16px,min(3.2vw,5svh),24px);max-width:51vw}
 }
 @media(orientation:portrait){
