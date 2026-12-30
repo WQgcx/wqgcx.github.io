@@ -123,9 +123,10 @@ essay_photos:
       </svg>
     </summary>
     <div class="entries">
-      <div class="trip-tools" id="trip-filters"><div class="essay-toggle" aria-label="Filter trips" role="group" hidden><button type="button" aria-pressed="true">All trips <small>80</small></button><button type="button" aria-pressed="false">Photo essays <small>32</small></button></div><nav class="year-links" aria-label="Jump to year"><a href="#year-2024">2024</a><a href="#year-2025">2025</a><a href="#year-2026">2026</a></nav></div>
+      <div class="trip-tools" id="trip-filters"><div class="essay-toggle" aria-label="Filter trips" role="group" hidden><button type="button" aria-pressed="true">All trips <small>80</small></button><button type="button" aria-pressed="false">Photo essays <small>32</small></button></div></div>
       {% capture trip_rows %}
-      <h2 id="year-2024">2024</h2>
+      <details class="trip-year" id="year-2024" name="trip-years">
+        <summary><h2>2024<small></small></h2></summary>
       <a href="./20240114JP/" class="essay" id="trip-20240114JP"><span class="dates"><time datetime="2024-01-14">14 Jan</time> – <time datetime="2024-01-22">22 Jan</time></span><span><b>Japan</b> <span class="essaytag">Photo essay</span> <span class="places">Kyoto, Nara, Shiga, Osaka, Wakayama, Tokyo, Shizuoka, Kanagawa and Hyogo</span></span></a>
       <a href="./20240123CN/" class="essay" id="trip-20240123CN"><span class="dates"><time datetime="2024-01-23">23 Jan</time> – <time datetime="2024-01-29">29 Jan</time></span><span><b>China</b> <span class="essaytag">Photo essay</span> <span class="places">Quanzhou, Zhangzhou, Longyan and Ganzhou</span></span></a>
       <a href="./20240217CN/" id="trip-20240217CN"><span class="dates"><time datetime="2024-02-17">17 Feb</time> – <time datetime="2024-02-21">21 Feb</time></span><span><b>China</b> <span class="places">Shanghai</span></span></a>
@@ -141,7 +142,9 @@ essay_photos:
       <a href="./20240930EU/" class="essay" id="trip-20240930EU"><span class="dates"><time datetime="2024-09-30">30 Sep</time> – <time datetime="2024-10-08">08 Oct</time></span><span><b>Schengen Area</b> <span class="essaytag">Photo essay</span> <span class="places">France (Paris, Vincennes and Versailles) · Switzerland (Geneva, Lausanne, Bern, Zurich, Lucerne, Thun, Schaffhausen and Basel) · Belgium (Brussels, Antwerp and Ghent) · Denmark (Copenhagen)</span></span></a>
       <a href="./20241125JP/" id="trip-20241125JP"><span class="dates"><time datetime="2024-11-25">25 Nov</time> – <time datetime="2024-11-27">27 Nov</time></span><span><b>Japan</b> <span class="places">Hiroshima, Okayama and Fukuoka</span></span></a>
       <a href="./20241202KR/" id="trip-20241202KR"><span class="dates"><time datetime="2024-12-02">02 Dec</time> – <time datetime="2024-12-05">05 Dec</time></span><span><b>Republic of Korea</b> <span class="places">Jeju Island · Seogwipo and Jeju City</span></span></a>
-      <h2 id="year-2025">2025<a href="#trip-filters" aria-label="Back to trip filters">Filters</a></h2>
+      </details>
+      <details class="trip-year" id="year-2025" name="trip-years">
+        <summary><h2>2025<small></small></h2></summary>
       <a href="./20250101JP/" class="essay" id="trip-20250101JP"><span class="dates"><time datetime="2025-01-01">01 Jan</time> – <time datetime="2025-01-08">08 Jan</time></span><span><b>Japan</b> <span class="essaytag">Photo essay</span> <span class="places">Tokyo and Hokkaido</span></span></a>
       <a href="./20250114ASIA/" class="essay" id="trip-20250114ASIA"><span class="dates"><time datetime="2025-01-14">14 Jan</time> – <time datetime="2025-01-26">26 Jan</time></span><span><b>Republic of Korea, China, Laos and Thailand</b> <span class="essaytag">Photo essay</span> <span class="places">Seoul, Xishuangbanna, Luang Prabang, Vientiane, Bangkok, Chiang Mai and Nanchang</span></span></a>
       <a href="./20250227CN/" id="trip-20250227CN"><span class="dates"><time datetime="2025-02-27">27 Feb</time> – <time datetime="2025-03-02">02 Mar</time></span><span><b>China</b> <span class="places">Wenzhou and Taizhou</span></span></a>
@@ -169,7 +172,9 @@ essay_photos:
       <a href="./20251114CN/" id="trip-20251114CN"><span class="dates"><time datetime="2025-11-14">14 Nov</time> – <time datetime="2025-11-19">19 Nov</time></span><span><b>China</b> <span class="places">Tiemenguan, Bayingolin, Hotan and Kashgar</span></span></a>
       <a href="./20251127JP/" class="essay" id="trip-20251127JP"><span class="dates"><time datetime="2025-11-27">27 Nov</time> – <time datetime="2025-12-02">02 Dec</time></span><span><b>Japan</b> <span class="essaytag">Photo essay</span> <span class="places">Tochigi, Kyoto and Fukui</span></span></a>
       <a href="./20251219CN/" class="essay" id="trip-20251219CN"><span class="dates"><time datetime="2025-12-19">19 Dec</time> – <time datetime="2025-12-22">22 Dec</time></span><span><b>China</b> <span class="essaytag">Photo essay</span> <span class="places">Hohhot and Mount Hua</span></span></a>
-      <h2 id="year-2026">2026<a href="#trip-filters" aria-label="Back to trip filters">Filters</a></h2>
+      </details>
+      <details class="trip-year" id="year-2026" name="trip-years">
+        <summary><h2>2026<small></small></h2></summary>
       <a href="./20260104CN/" id="trip-20260104CN"><span class="dates"><time datetime="2026-01-04">04 Jan</time> – <time datetime="2026-01-20">20 Jan</time></span><span><b>China</b> <span class="places">Dali, Baoshan, Dehong, Ili, Bole, Korla, Tongchuan, Dazhou, Guang’an and Chongqing</span></span></a>
       <a href="./20260121KREU/" class="essay" id="trip-20260121KREU"><span class="dates"><time datetime="2026-01-21">21 Jan</time> – <time datetime="2026-01-30">30 Jan</time></span><span><b>Republic of Korea, Italy, Czechia and Vatican City</b> <span class="essaytag">Photo essay</span> <span class="places">Seoul, Milan, Venice, Prague, Pisa, Vernazza, Manarola, Florence, Vatican City and Rome</span></span></a>
       <a href="./20260201CN/" id="trip-20260201CN"><span class="dates"><time datetime="2026-02-01">01 Feb</time> – <time datetime="2026-02-02">02 Feb</time></span><span><b>China</b> <span class="places">Nanchang, Jinxian, Yingtan and Leping</span></span></a>
@@ -208,6 +213,7 @@ essay_photos:
       <a href="./20261114CN/" class="essay" id="trip-20261114CN"><span class="dates"><time datetime="2026-11-14">14 Nov</time> – <time datetime="2026-11-18">18 Nov</time></span><span><b>China</b> <span class="essaytag">Photo essay</span> <span class="places">Kunming, Yuanmou, Panzhihua, Guancunba and Chengdu</span></span></a>
       <a href="./20261126JP/" class="essay" id="trip-20261126JP"><span class="dates"><time datetime="2026-11-26">26 Nov</time> – <time datetime="2026-12-02">02 Dec</time></span><span><b>Japan</b> <span class="essaytag">Photo essay</span> <span class="places">Tokyo, Miyazaki and Kagoshima</span></span></a>
       <a href="./20261219CN/" id="trip-20261219CN"><span class="dates"><time datetime="2026-12-19">19 Dec</time> – <time datetime="2026-12-24">24 Dec</time></span><span><b>China</b> <span class="places">Guangzhou, Shaoguan, Qingyuan and Zhongshan</span></span></a>
+      </details>
       {% endcapture %}
       {{ trip_rows }}
     </div>
@@ -262,33 +268,91 @@ essay_photos:
 
 <script>
 (()=>{
- const trips=document.querySelector('#trips'),tabs=trips.querySelector('.essay-toggle'),buttons=[...tabs.querySelectorAll('button')];
- const links=[...trips.querySelectorAll('.entries > a')];
+ const trips=document.getElementById('trips'), tools=document.getElementById('trip-filters');
+ const tabs=tools.querySelector('.essay-toggle'), buttons=[...tabs.querySelectorAll('button')];
+ const years=[...trips.querySelectorAll('.trip-year')];
+ const links=[...trips.querySelectorAll('.trip-year > a')];
  const essays=links.filter(link=>link.classList.contains('essay'));
  document.getElementById('trip-count').textContent=buttons[0].querySelector('small').textContent=links.length;
  document.getElementById('essay-count').textContent=buttons[1].querySelector('small').textContent=essays.length;
  tabs.hidden=false;
- buttons.forEach((b,i)=>b.onclick=()=>{
-   buttons.forEach((el,j)=>el.setAttribute('aria-pressed',String(j===i)));
-   links.forEach(l=>{l.hidden=i===1&&!l.classList.contains('essay')});
-   history.replaceState({...history.state,essaysOnly:i===1},'');
- });
- if(history.state?.essaysOnly)buttons[1].click();
- function reveal(){
-  const dest=document.getElementById(location.hash.slice(1));
-  const annuals=document.getElementById('annuals');
-  if(dest&&annuals.contains(dest)){
-   annuals.open=true;
-   if(dest!==annuals)requestAnimationFrame(()=>dest.scrollIntoView({block:'start'}));
-   return;
-  }
-  if(dest&&trips.contains(dest)){
-   trips.open=true;
-   if(dest.closest('a[hidden]'))buttons[0].click();
-   requestAnimationFrame(()=>dest.scrollIntoView({block:dest.closest('.entries > a')?'center':'start'}));
-  }
+
+ function filter(essaysOnly){
+   buttons.forEach((button,i)=>button.setAttribute('aria-pressed',String(i===Number(essaysOnly))));
+   links.forEach(link=>{link.hidden=essaysOnly&&!link.classList.contains('essay')});
+   for(const year of years){
+     const count=year.querySelectorAll('a:not([hidden])').length;
+     const label=essaysOnly?'photo essay':'trip';
+     year.querySelector('summary small').textContent=count+' '+label+(count===1?'':'s');
+     year.hidden=!count;
+   }
  }
- window.addEventListener('hashchange',reveal);reveal();
+ function remember(){
+   const open=years.find(year=>year.open)||null;
+   // Keep incoming deep links valid when the reader switches or closes a year.
+   const target=document.getElementById(location.hash.slice(1));
+   const linkedYear=target?.closest('.trip-year');
+   let url=location.href;
+   if(target&&trips.contains(target)){
+     if(!trips.open)url=location.pathname+location.search;
+     else if(linkedYear!==open||target.hidden)url='#'+(open||trips).id;
+   }
+   history.replaceState({...history.state, tripsOpen:trips.open, tripYear:open?.id,
+     essaysOnly:buttons[1].getAttribute('aria-pressed')==='true'},'',url);
+ }
+ buttons.forEach((button,i)=>button.onclick=()=>{filter(i===1);remember()});
+ for(const year of years){
+   const summary=year.querySelector('summary');
+   summary.addEventListener('click',()=>{
+     if(year.open)return;
+     // Closing a long list above can move the newly opened year out of view.
+     requestAnimationFrame(()=>{
+       const rect=summary.getBoundingClientRect();
+       if(rect.top<0||rect.bottom>innerHeight-140)summary.scrollIntoView({block:'start'});
+     });
+   });
+   const back=document.createElement('button');
+   back.type='button';
+   back.className='back-to-years';
+   back.textContent='Back to years';
+   back.onclick=()=>{
+     year.open=false;
+     summary.focus({preventScroll:true});
+     tools.scrollIntoView({block:'start'});
+   };
+   year.append(back);
+   year.addEventListener('toggle',remember);
+ }
+ trips.addEventListener('toggle',()=>{
+   if(!trips.open)years.forEach(year=>{year.open=false});
+   remember();
+ });
+
+ function reveal(){
+   const dest=document.getElementById(location.hash.slice(1));
+   const annuals=document.getElementById('annuals');
+   if(dest&&annuals.contains(dest)){
+     annuals.open=true;
+     if(dest!==annuals)requestAnimationFrame(()=>dest.scrollIntoView({block:'start'}));
+     return;
+   }
+   if(dest&&trips.contains(dest)){
+     trips.open=true;
+     const year=dest.closest('.trip-year');
+     const row=dest.closest('.trip-year > a');
+     if(row?.hidden||year?.hidden)filter(false);
+     if(year)year.open=true;
+     requestAnimationFrame(()=>dest.scrollIntoView({block:row?'center':'start'}));
+   }
+ }
+ filter(history.state?.essaysOnly===true);
+ if(history.state?.tripsOpen){
+   trips.open=true;
+   const saved=years.find(year=>year.id===history.state.tripYear);
+   if(saved)saved.open=true;
+ }
+ window.addEventListener('hashchange',reveal);
+ reveal();
 })();
 
 </script>
