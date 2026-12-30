@@ -304,11 +304,13 @@ essay_photos:
  for(const year of years){
    const summary=year.querySelector('summary');
    summary.addEventListener('click',()=>{
-     if(year.open)return;
-     // Closing a long list above can move the newly opened year out of view.
+     // Only compensate when opening this year collapses a long list above it.
+     if(year.open||!year.matches('.trip-year[open] ~ .trip-year'))return;
+     const top=summary.getBoundingClientRect().top;
      requestAnimationFrame(()=>{
-       const rect=summary.getBoundingClientRect();
-       if(rect.top<0||rect.bottom>innerHeight-140)summary.scrollIntoView({block:'start'});
+       if(!year.open)return;
+       const shift=summary.getBoundingClientRect().top-top;
+       if(shift<0)window.scrollBy(0,shift);
      });
    });
    const back=document.createElement('button');
