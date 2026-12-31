@@ -14,7 +14,7 @@ description: Research software by Chengxin Gong. Explore Chinese railway timetab
       <a class="source" href="https://github.com/WQgcx/RailTimetable">View source on GitHub <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
       <a href="https://github.com/WQgcx/RailTimetable#编译与运行">Build instructions</a>
     </div>
-    <p class="license">Source code for <a href="https://github.com/WQgcx/RailTimetable/blob/main/LICENSE">non-commercial research only</a>. Redistribution is prohibited except as permitted by GitHub’s terms. <a href="https://github.com/WQgcx/RailTimetable/blob/main/THIRD_PARTY_NOTICES.md">Data licenses</a> apply separately.</p>
+    <p class="license">You may use, modify and share the source code and compiled versions for <a href="https://github.com/WQgcx/RailTimetable/blob/main/LICENSE">any non-commercial purpose</a>. Keep the copyright notice and license with each copy. <a href="https://github.com/WQgcx/RailTimetable/blob/main/THIRD_PARTY_NOTICES.md">Data licenses</a> apply separately.</p>
   </div>
   <figure>
     <a class="map" href="https://github.com/WQgcx/RailTimetable/blob/main/docs/shanghai-lhasa.png" aria-label="View the full Shanghai–Lhasa route map on GitHub">
