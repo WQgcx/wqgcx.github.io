@@ -173,11 +173,11 @@ Sapie Rice Noodles
 Xishuangbanna Primitive Forest Park
 
 <img src="../../travel_static/20250114ASIA_photos/IMG_6601.avif" width="32%">
+<img src="../../travel_static/20250114ASIA_photos/forest-walk.avif" width="32%">
 <img src="../../travel_static/20250114ASIA_photos/IMG_6609.avif" width="32%">
 <img src="../../travel_static/20250114ASIA_photos/IMG_6610.avif" width="32%">
 <img src="../../travel_static/20250114ASIA_photos/IMG_6612.avif" width="32%">
 <img src="../../travel_static/20250114ASIA_photos/IMG_6614.avif" width="32%">
-<img src="../../travel_static/20250114ASIA_photos/IMG_6631.avif" width="32%">
 <img src="../../travel_static/20250114ASIA_photos/IMG_6640.avif" width="32%">
 <img src="../../travel_static/20250114ASIA_photos/IMG_6643.avif" width="32%">
 <img src="../../travel_static/20250114ASIA_photos/IMG_6647.avif" width="32%">
@@ -271,8 +271,6 @@ Night Market, Luang Prabang
 
 Dāna
 
-<img src="../../travel_static/20250114ASIA_photos/IMG_6804.avif" width="32%">
-<img src="../../travel_static/20250114ASIA_photos/IMG_6805.avif" width="32%">
 <img src="../../travel_static/20250114ASIA_photos/IMG_6809.avif" width="32%">
 
 Kuang Si Falls
@@ -283,7 +281,7 @@ Kuang Si Falls
 <img src="../../travel_static/20250114ASIA_photos/IMG_6822.avif" width="32%">
 <img src="../../travel_static/20250114ASIA_photos/IMG_6823.avif" width="32%">
 <img src="../../travel_static/20250114ASIA_photos/IMG_6824.avif" width="32%">
-<img src="../../travel_static/20250114ASIA_photos/IMG_6826.avif" width="32%">
+<img src="../../travel_static/20250114ASIA_photos/kuang-si-pool.avif" width="32%">
 <img src="../../travel_static/20250114ASIA_photos/IMG_6832.avif" width="32%">
 <img src="../../travel_static/20250114ASIA_photos/IMG_6834.avif" width="32%">
 

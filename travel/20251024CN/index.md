@@ -148,7 +148,7 @@
 <img src="../../travel_static/20251024CN_photos/IMG_5160.avif" width="32%">
 
 <img src="../../travel_static/20251024CN_photos/IMG_5163.avif" width="32%">
-<img src="../../travel_static/20251024CN_photos/IMG_5164.avif" width="32%">
+<img src="../../travel_static/20251024CN_photos/langde-gate.avif" width="32%">
 
 **Take Train K876 to Zhenyuan Railway Station**
 

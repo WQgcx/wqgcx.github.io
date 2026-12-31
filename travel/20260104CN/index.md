@@ -111,7 +111,7 @@ Kurduning
 <a href="../../travel_static/20260104CN_photos/CN_125.avif"><img src="../../travel_static/20260104CN_photos/CN_125.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A sunlit stand of spruce below the snow line"></a>
 <a href="../../travel_static/20260104CN_photos/CN_126.avif"><img src="../../travel_static/20260104CN_photos/CN_126.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A dark forest at the far end of the meadow"></a>
 <a href="../../travel_static/20260104CN_photos/CN_033.avif"><img src="../../travel_static/20260104CN_photos/CN_033.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="A clearing at the foot of the mountains"></a>
-<a href="../../travel_static/20260104CN_photos/CN_127.avif"><img src="../../travel_static/20260104CN_photos/CN_127.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Horses in a snowfield backed by the mountains"></a>
+<a href="../../travel_static/20260104CN_photos/kurduning-spruce.avif"><img src="../../travel_static/20260104CN_photos/kurduning-spruce.avif" width="32%" style="aspect-ratio:4/3" loading="lazy" decoding="async" alt="Snow peaks above the spruce forest at Kurduning"></a>
 
 Sunset in the Hills
 
