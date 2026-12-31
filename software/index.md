@@ -7,14 +7,14 @@ description: Research software by Chengxin Gong. Explore Chinese railway timetab
 <article id="railtimetable" aria-labelledby="rail-title">
   <div class="details">
     <h2 id="rail-title">RailTimetable</h2>
-    <p class="platform">Windows &nbsp;·&nbsp; C# &nbsp;·&nbsp; .NET Framework 4.8</p>
-    <p>Where can you go without changing trains? Look up a station in China’s railway timetable, or combine a city’s stations to see all its direct connections on one map.</p>
-    <p>Trace a single train or compare the stops on an outbound and return journey. You can adjust the route inferred from the timetable and export the map as a PNG or SVG.</p>
+    <p class="platform">Windows with .NET Framework 4.8 &nbsp;·&nbsp; Android 6.0+</p>
+    <p>Where can you go without changing trains? Look up a station in China’s railway timetable and see its direct connections on a map. Both versions work offline and let you update the timetable manually.</p>
+    <p>On Windows, you can also combine a city’s stations, compare outbound and return journeys, and adjust the route drawn between stops.</p>
     <div class="links">
       {% include rail-download.html %}
       <a href="https://github.com/WQgcx/RailTimetable/releases/latest">Release notes &amp; SHA-256</a>
       <div class="source-links">
-        <a href="https://github.com/WQgcx/RailTimetable">View source on GitHub <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        <a href="https://github.com/WQgcx/RailTimetable">Windows source on GitHub <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
         <a href="https://github.com/WQgcx/RailTimetable#编译与运行">Build instructions</a>
       </div>
     </div>

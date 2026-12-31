@@ -34,7 +34,8 @@ article { display:grid; grid-template-columns: 1fr 1.18fr; gap:clamp(2rem,5vw,4r
 .links { margin-block:1.65rem 1rem; font-size:.89rem; }
 .source-links { flex-basis:100%; }
 .source-links svg { width:1em; height:1em; vertical-align:-.12em; }
-.rail-download { color:white; background:#105972; border-radius:.4rem; padding:.7rem 1rem; font-weight:600; }
+.downloads { flex-basis:100%; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.65rem; }
+.rail-download { justify-content:center; color:white; background:#105972; border-radius:.4rem; padding:.7rem .4rem; font-weight:600; }
 .rail-download:hover { color:white; background:#09655c; }
 .license,figcaption small { color:#526b78; font-size:.85rem; line-height:1.6; }
 .map,img { display:block; width:100%; height:auto; border-radius:.55rem; }
@@ -62,5 +63,5 @@ footer::before { content:""; position:absolute; inset:0 var(--space) auto; borde
   .diagram { position:absolute; z-index:-1; width:20rem; right:-8.5rem; opacity:.65; }
   .platform { font-size:.84rem; }
   .links,.source-links { gap:.65rem 1rem; font-size:.86rem; }
-  .rail-download { padding-inline:.8rem; }
+  .rail-download { padding-inline:.25rem; gap:.3rem; font-size:clamp(.78rem,3.8vw,.86rem); }
 }
