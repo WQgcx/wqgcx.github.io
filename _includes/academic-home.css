@@ -81,7 +81,17 @@ h1 { font-size:clamp(3.2rem,5.1vw,4.75rem); letter-spacing:-.032em; color:white;
 .travel p { color:#3e645d; }
 .software { background:#fff3e4; border-color:#efdbc2; }
 .software h2 { color:#894516; }
-.software p { color:#755333; }
+.software-page { display:inline-flex; align-items:center; gap:.28em; }
+.software-page::after { content:""; position:absolute; inset:0; border-radius:.87rem; }
+.rail-download {
+  position:relative; z-index:1; display:inline-grid; grid-template-columns:auto auto;
+  align-items:center; column-gap:.38em; min-height:44px; margin-top:.5rem;
+  font-size:.9rem; font-weight:600; color:#894516;
+}
+.rail-download svg { width:1.1em; height:1.1em; }
+.rail-download .format { grid-column:1/-1; color:#755333; font-size:.85rem; font-weight:400; }
+.rail-download:hover { text-decoration:none; }
+.rail-download:is(:hover,:focus-visible) span:first-of-type { text-decoration:underline; }
 @media(min-width:48.01rem) {
   .destinations { grid-template-columns:repeat(3,minmax(0,1fr)); }
   .destination { flex-direction:column-reverse; justify-content:flex-end; padding:1.15rem 1rem 1.5rem; gap:.9rem; text-align:center; }
@@ -90,10 +100,10 @@ h1 { font-size:clamp(3.2rem,5.1vw,4.75rem); letter-spacing:-.032em; color:white;
   .destinations .destination .art { width:clamp(7.5rem,12vw,9rem); }
 }
 .destination:hover { text-decoration:none; }
-.destination:is(:hover,:focus-visible) h2 { text-decoration:underline; text-underline-offset:.2em; text-decoration-thickness:1px; }
+a.destination:is(:hover,:focus-visible) h2,.software-page:is(:hover,:focus-visible) { text-decoration:underline; text-underline-offset:.2em; text-decoration-thickness:1px; }
 @media(prefers-reduced-motion:no-preference) {
   .destination .icon { transition:transform .18s ease; }
-  .destination:hover .icon { transform:translateX(.18em); }
+  a.destination:hover .icon,.software-page:hover .icon { transform:translateX(.18em); }
 }
 
 /* Contact */
@@ -112,6 +122,8 @@ h1 { font-size:clamp(3.2rem,5.1vw,4.75rem); letter-spacing:-.032em; color:white;
   .destination { min-height:9rem; padding:1.15rem; }
   .destination .art { width:26%; }
   .destination p { font-size:.87rem; }
+  .rail-download { font-size:.84rem; }
+  .rail-download .format { font-size:.8rem; }
   .field { gap:1rem; }
 }
 @media(max-width:48rem) {

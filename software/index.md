@@ -11,8 +11,12 @@ description: Research software by Chengxin Gong. Explore Chinese railway timetab
     <p>Where can you go without changing trains? Look up a station in China’s railway timetable, or combine a city’s stations to see all its direct connections on one map.</p>
     <p>Trace a single train or compare the stops on an outbound and return journey. You can adjust the route inferred from the timetable and export the map as a PNG or SVG.</p>
     <div class="links">
-      <a class="source" href="https://github.com/WQgcx/RailTimetable">View source on GitHub <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-      <a href="https://github.com/WQgcx/RailTimetable#编译与运行">Build instructions</a>
+      {% include rail-download.html %}
+      <a href="https://github.com/WQgcx/RailTimetable/releases/latest">Release notes &amp; SHA-256</a>
+      <div class="source-links">
+        <a href="https://github.com/WQgcx/RailTimetable">View source on GitHub <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        <a href="https://github.com/WQgcx/RailTimetable#编译与运行">Build instructions</a>
+      </div>
     </div>
     <p class="license">You may use, modify and share the source code and compiled versions for <a href="https://github.com/WQgcx/RailTimetable/blob/main/LICENSE">any non-commercial purpose</a>. Keep the copyright notice and license with each copy. <a href="https://github.com/WQgcx/RailTimetable/blob/main/THIRD_PARTY_NOTICES.md">Data licenses</a> apply separately.</p>
   </div>

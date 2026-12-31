@@ -68,13 +68,13 @@ description: PhD candidate at the Center for Statistical Science, Peking Univers
       </div>
       {% include home-travel.svg %}
     </a>
-    <a class="destination software" id="software" href="/software/">
+    <div class="destination software" id="software">
       <div>
-        <h2>Software <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></h2>
-        <p>Research tools, source code and examples.</p>
+        <h2><a class="software-page" href="/software/">Software <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></h2>
+        {% include rail-download.html %}
       </div>
       {% include home-software.svg %}
-    </a>
+    </div>
   </nav>
 </main>
 

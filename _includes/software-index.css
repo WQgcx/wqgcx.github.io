@@ -21,7 +21,7 @@ header { color:white; background:linear-gradient(112deg,#123d66,#115872 54%,#127
 .banner { display:flex; align-items:center; justify-content:space-between; padding-block:clamp(1.65rem,3vw,2.4rem); }
 .diagram { width:44%; margin-block:-3rem; mask-image:linear-gradient(90deg,transparent,#000 20% 80%,transparent); }
 header :focus-visible { outline-color:#ffc875; }
-.home,footer a,.source { display:inline-flex; align-items:center; min-height:44px; gap:.5rem; text-decoration:none; }
+.home,footer a,.rail-download { display:inline-flex; align-items:center; min-height:44px; gap:.5rem; text-decoration:none; }
 .home,.home:hover { color:#e0f3f6; font-size:.96rem; }
 .home:hover,footer a:hover { text-decoration:underline; }
 h1,h2 { font:400 clamp(3rem,5.1vw,4.55rem)/1.15 Georgia,"Times New Roman",serif; letter-spacing:-.03em; }
@@ -30,9 +30,12 @@ h2 { color:var(--ink); font-size:clamp(2rem,3.8vw,3rem); }
 article { display:grid; grid-template-columns: 1fr 1.18fr; gap:clamp(2rem,5vw,4rem); align-items:start; padding-block:clamp(2rem,5vw,4rem); }
 .platform { font-size:.92rem; color:#09665b; margin-top:.4rem; }
 .details p + p { margin-top:1.2rem; }
-.links { display:flex; align-items:center; flex-wrap:wrap; gap:.6rem 1.35rem; margin-block:1.65rem 1rem; font-size:.94rem; }
-.source { color:white; background:#105972; border-radius:.4rem; padding:.7rem 1rem; font-weight:600; }
-.source:hover { color:white; background:#09655c; }
+.links,.source-links { display:flex; align-items:center; flex-wrap:wrap; gap:.7rem 1.2rem; }
+.links { margin-block:1.65rem 1rem; font-size:.89rem; }
+.source-links { flex-basis:100%; }
+.source-links svg { width:1em; height:1em; vertical-align:-.12em; }
+.rail-download { color:white; background:#105972; border-radius:.4rem; padding:.7rem 1rem; font-weight:600; }
+.rail-download:hover { color:white; background:#09655c; }
 .license,figcaption small { color:#526b78; font-size:.85rem; line-height:1.6; }
 .map,img { display:block; width:100%; height:auto; border-radius:.55rem; }
 .map { overflow:hidden; box-shadow:0 3px 14px #163c5015; }
@@ -58,6 +61,6 @@ footer::before { content:""; position:absolute; inset:0 var(--space) auto; borde
   .banner { position:relative; isolation:isolate; }
   .diagram { position:absolute; z-index:-1; width:20rem; right:-8.5rem; opacity:.65; }
   .platform { font-size:.84rem; }
-  .links { gap:.7rem 1rem; font-size:.86rem; }
-  .source { padding-inline:.8rem; }
+  .links,.source-links { gap:.65rem 1rem; font-size:.86rem; }
+  .rail-download { padding-inline:.8rem; }
 }
