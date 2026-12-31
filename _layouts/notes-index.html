@@ -10,6 +10,7 @@
   <style>
     {% include index-fonts.css %}
     {% include notes-index.css %}
+    {% include copyright.css %}
   </style>
 </head>
 <body id="top">
@@ -23,7 +24,7 @@
       <div>
         <a class="home" href="/"><svg aria-hidden="true"><use href="#arrow"/></svg> Homepage</a>
         <h1>{{ page.title | escape }}</h1>
-        <p>For research and non-commercial use only.</p>
+        <p>I share my original notes under <a href="/copyright/#lecture-notes">CC BY-NC-ND 4.0</a>.</p>
       </div>
       {% include notes-surface.svg %}
     </div>
@@ -104,8 +105,9 @@
       </section>
     </div>
   </main>
-  <footer class="wrap">
+  <footer class="wrap index-footer">
     <a class="home" href="/"><svg aria-hidden="true"><use href="#arrow"/></svg>Back to homepage</a>
+    {% include copyright.html %}
     <a href="#top">Back to top <svg aria-hidden="true"><use href="#arrow"/></svg></a>
   </footer>
   <script>

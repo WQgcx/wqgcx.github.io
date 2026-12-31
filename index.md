@@ -57,7 +57,7 @@ description: PhD candidate at the Center for Statistical Science, Peking Univers
     <a class="destination notes" id="courses" href="/notes/">
       <div>
         <h2>Lecture Notes <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></h2>
-        <p>For research and <span>non-commercial</span> use only.</p>
+        <p>Course and teaching notes for <span>non-commercial</span> use.</p>
       </div>
       {% include home-notes.svg %}
     </a>
@@ -94,4 +94,5 @@ description: PhD candidate at the Center for Statistical Science, Peking Univers
       <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg>
     </a>
   </div>
+  {% include copyright.html %}
 </footer>

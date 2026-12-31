@@ -36,6 +36,7 @@ header .home { color:#e0f3f6; font-size:.96rem; }
 header :focus-visible { outline-color:#ffcf80; }
 h1 { margin:.74rem 0 .66rem; font-size:clamp(3rem,5.1vw,4.55rem); letter-spacing:-.035em; }
 .banner p { color:#d5eeef; font-size:clamp(.95rem,1.3vw,1.1rem); }
+.banner p a { text-decoration-line:underline; white-space:nowrap; }
 .surface { width:42%; margin-block:-1.55rem; }
 
 /* Semester navigation */

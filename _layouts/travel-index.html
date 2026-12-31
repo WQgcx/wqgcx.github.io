@@ -10,6 +10,7 @@
   <style>
     {% include index-fonts.css %}
     {% include travel-index.css %}
+    {% include copyright.css %}
   </style>
 </head>
 <body>
@@ -26,11 +27,12 @@
   <main id="content" class="main-content" tabindex="-1">
     {{ content }}
   </main>
-  <footer class="travel-footer">
+  <footer class="travel-footer index-footer">
     <a class="home-link" href="/">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3m7-7-7 7 7 7"/></svg>
       Back to homepage
     </a>
+    {% include copyright.html %}
     <a href="#top">
       Back to top
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg>

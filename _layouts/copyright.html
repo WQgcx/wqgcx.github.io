@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#124a65">
+  <title>{{ page.title | escape }} | Chengxin Gong</title>
+  {% seo title=false %}
+  <link rel="preload" href="/assets/fonts/open-sans-latin-v44.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    {% include index-fonts.css %}
+    * { box-sizing:border-box; }
+    body { margin:0; color:#294956; background:#fbfcfa; font:400 1rem/1.7 "Open Sans","Helvetica Neue",Arial,sans-serif; }
+    .wrap { max-width:52rem; margin-inline:auto; padding-inline:clamp(1.25rem,5vw,3rem); }
+    a { color:#115d77; text-underline-offset:.2em; text-decoration-thickness:1px; }
+    a:hover { color:#08705c; }
+    :focus-visible { outline:3px solid #16689c; outline-offset:4px; }
+    header { position:relative; isolation:isolate; color:white; background:linear-gradient(112deg,#123d66,#115872 54%,#127969); padding-block:1.5rem 2.5rem; }
+    .curves { position:absolute; inset:0; width:100%; height:100%; z-index:-1; opacity:.65; }
+    header a, header a:hover { color:#e0f3f6; }
+    header :focus-visible { outline-color:#ffc875; }
+    header a, footer a { display:inline-flex; align-items:center; gap:.5rem; min-height:44px; font-size:.94rem; text-decoration:none; }
+    header a:hover, footer a:hover { text-decoration:underline; }
+    svg:not(.curves) { width:1.2em; height:1.2em; fill:none; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; }
+    h1,h2 { font:400 clamp(2.15rem,6.6vw,4rem)/1.12 Georgia,"Times New Roman",serif; margin:.6rem 0 0; letter-spacing:-.03em; text-wrap:balance; }
+    h2 { font-size:clamp(1.55rem,3.8vw,2rem); color:#163c50; margin:0 0 .8rem; letter-spacing:-.02em; scroll-margin-top:1.8rem; }
+    h2:not(:first-child) { margin-top:1.8rem; padding-top:1.8rem; border-top:1px solid #d5e3e4; }
+    p { margin:0; overflow-wrap:anywhere; }
+    p + p { margin-top:.8rem; }
+    main { padding-block:clamp(2rem,4vw,3rem); }
+    footer div { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; border-top:1px solid #c5dadd; padding-block:1rem 1.6rem; color:#596f79; }
+  </style>
+</head>
+<body id="top">
+  <header>
+    {% include home-curves.svg %}
+    <div class="wrap">
+      <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3m7-7-7 7 7 7"/></svg>Homepage</a>
+      <h1>{{ page.title | escape }}</h1>
+    </div>
+  </header>
+  <main class="wrap">{{ content }}</main>
+  <footer class="wrap">
+    <div>
+      <small>© {{ site.time | date: "%Y" }} Chengxin Gong</small>
+      <a href="#top">Back to top <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>

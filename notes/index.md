@@ -1,7 +1,7 @@
 ---
 layout: notes-index
 title: Lecture Notes
-description: Course and teaching notes by Chengxin Gong in mathematics, statistics, physics and machine learning. For research and non-commercial use only.
+description: Course and teaching notes by Chengxin Gong in mathematics, statistics, physics and machine learning. Original notes are shared under CC BY-NC-ND 4.0.
 semesters:
   - term: Fall 2019
     courses:
