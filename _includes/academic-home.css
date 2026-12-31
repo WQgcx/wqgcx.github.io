@@ -79,6 +79,16 @@ h1 { font-size:clamp(3.2rem,5.1vw,4.75rem); letter-spacing:-.032em; color:white;
 .travel { background:#e7f5ef; border-color:#c8e6db; }
 .travel h2 { color:#076455; }
 .travel p { color:#3e645d; }
+.software { background:#fff3e4; border-color:#efdbc2; }
+.software h2 { color:#894516; }
+.software p { color:#755333; }
+@media(min-width:48.01rem) {
+  .destinations { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .destination { flex-direction:column-reverse; justify-content:flex-end; padding:1.15rem 1rem 1.5rem; gap:.9rem; text-align:center; }
+  .destination h2 { justify-content:center; font-size:clamp(1.13rem,2.1vw,1.58rem); }
+  .destination p { margin:.52rem auto 0; }
+  .destinations .destination .art { width:clamp(7.5rem,12vw,9rem); }
+}
 .destination:hover { text-decoration:none; }
 .destination:is(:hover,:focus-visible) h2 { text-decoration:underline; text-underline-offset:.2em; text-decoration-thickness:1px; }
 @media(prefers-reduced-motion:no-preference) {

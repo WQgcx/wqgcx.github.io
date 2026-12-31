@@ -1,7 +1,7 @@
 ---
 layout: academic-home
 title: Chengxin Gong
-description: PhD candidate at the Center for Statistical Science, Peking University. Research interests, lecture notes and travel journals.
+description: PhD candidate at the Center for Statistical Science, Peking University. Research interests, lecture notes, travel journals and software.
 ---
 
 <header class="profile" id="welcome-to-chengxin-gongs-homepage">
@@ -53,7 +53,7 @@ description: PhD candidate at the Center for Statistical Science, Peking Univers
       </div>
     </div>
   </section>
-  <nav class="destinations" aria-label="Lecture notes and travel journals">
+  <nav class="destinations" aria-label="Lecture notes, travel journals and software">
     <a class="destination notes" id="courses" href="/notes/">
       <div>
         <h2>Lecture Notes <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></h2>
@@ -67,6 +67,13 @@ description: PhD candidate at the Center for Statistical Science, Peking Univers
         <p>Travel journals, photo essays and annual reviews.</p>
       </div>
       {% include home-travel.svg %}
+    </a>
+    <a class="destination software" id="software" href="/software/">
+      <div>
+        <h2>Software <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></h2>
+        <p>Research tools, source code and examples.</p>
+      </div>
+      {% include home-software.svg %}
     </a>
   </nav>
 </main>

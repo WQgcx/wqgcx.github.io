@@ -18,8 +18,8 @@
   }
 
   function start() {
-    // All three HTML documents are small. Never follow PDF or journal links.
-    for (const url of ['/', '/notes/', '/travel/']) {
+    // Warm the small index pages. Never follow PDF or journal links.
+    for (const url of ['/', '/notes/', '/travel/', '/software/']) {
       if (url === path) continue;
       fetch(url, { mode: 'same-origin', priority: 'low' })
         .then(response => {

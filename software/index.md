@@ -1,0 +1,29 @@
+---
+layout: software-index
+title: Software
+description: Research software by Chengxin Gong. Explore Chinese railway timetables, direct connections and train routes with RailTimetable.
+---
+
+<article id="railtimetable" aria-labelledby="rail-title">
+  <div class="details">
+    <h2 id="rail-title">RailTimetable</h2>
+    <p class="platform">Windows &nbsp;·&nbsp; C# &nbsp;·&nbsp; .NET Framework 4.8</p>
+    <p>Where can you go without changing trains? Look up a station in China’s railway timetable, or combine a city’s stations to see all its direct connections on one map.</p>
+    <p>Trace a single train or compare the stops on an outbound and return journey. You can adjust the route inferred from the timetable and export the map as a PNG or SVG.</p>
+    <div class="links">
+      <a class="source" href="https://github.com/WQgcx/RailTimetable">View source on GitHub <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      <a href="https://github.com/WQgcx/RailTimetable#编译与运行">Build instructions</a>
+    </div>
+    <p class="license">Source code for <a href="https://github.com/WQgcx/RailTimetable/blob/main/LICENSE">non-commercial research only</a>. Redistribution is prohibited except as permitted by GitHub’s terms. <a href="https://github.com/WQgcx/RailTimetable/blob/main/THIRD_PARTY_NOTICES.md">Data licenses</a> apply separately.</p>
+  </div>
+  <figure>
+    <a class="map" href="https://github.com/WQgcx/RailTimetable/blob/main/docs/shanghai-lhasa.png" aria-label="View the full Shanghai–Lhasa route map on GitHub">
+      <img src="/software/shanghai-lhasa.png" width="820" height="554" alt="Z164 and Z166 between Shanghai and Lhasa. The Shanghai departure also stops at Luoyang, Xianyang and Baoji.">
+    </a>
+    <figcaption>
+      <strong>Shanghai ↔ Lhasa</strong> &nbsp;·&nbsp; Z164 and Z166
+      <span class="legend"><span>14 shared stops</span><span>3 stops on Z164 only</span></span>
+      <small>Timetable from <a href="https://github.com/wensimehrp/chinese-railway-gtfs">Chinese Railway GTFS</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). Tracks © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Terrain by Natural Earth.</small>
+    </figcaption>
+  </figure>
+</article>

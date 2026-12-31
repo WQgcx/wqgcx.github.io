@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#124a65">
+  <title>{{ page.title | escape }} | Chengxin Gong</title>
+  {% seo title=false %}
+  <link rel="preload" href="/assets/fonts/open-sans-latin-v44.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    {% include index-fonts.css %}
+    {% include software-index.css %}
+  </style>
+</head>
+<body id="top">
+  <a id="skip-to-content" href="#content">Skip to software</a>
+  <header>
+    <div class="wrap banner">
+      <div>
+        <a class="home" href="/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg>Homepage</a>
+        <h1>{{ page.title | escape }}</h1>
+      </div>
+      <svg class="diagram" viewBox="0 0 462 200" fill="none" aria-hidden="true">
+        <defs>
+          <pattern id="grid" width="36" height="28" patternUnits="userSpaceOnUse"><path d="M36 0H0V28" stroke="#dcfff7" stroke-opacity=".3"/></pattern>
+        </defs>
+        <rect x="1" y="1" width="460" height="198" fill="url(#grid)"/>
+        <g stroke="#c7f5ea" opacity=".42" stroke-width="1.5">
+          <path d="m0 112 72-56h16l72-56M0 168l108-84h36L252 0M36 196l72-56h36l108-84h16l72-56M216 196l72-56h24l144-112M324 196l72-56h16l50-39"/>
+          <path d="m0 28 72 56h18l144 112M144 0l72 56h20l108 84h16l72 56M252 0l108 84h18l84 65"/>
+        </g>
+        <path d="m0 0 108 84h18l72 56h42l78 60" stroke="#7ee1d6" stroke-width="3"/>
+        <path d="M0 196h36l108-84h36l108-84h36l36-28" stroke="#ffcd75" stroke-width="3.5"/>
+        <g fill="#135e68" stroke-width="3">
+          <path d="M108 84h18m72 56h42" stroke="#7ee1d6" stroke-width="10" stroke-linecap="round"/>
+          <g stroke="#ffcd75"><circle cx="72" cy="168" r="5"/><circle cx="144" cy="112" r="5"/><circle cx="180" cy="112" r="5"/><circle cx="252" cy="56" r="5"/><circle cx="324" cy="28" r="5"/></g>
+        </g>
+      </svg>
+    </div>
+  </header>
+  <main class="wrap" id="content" tabindex="-1">
+    {{ content }}
+  </main>
+  <footer class="wrap">
+    <a href="/">Chengxin Gong</a>
+    <a href="#top">Back to top <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a>
+  </footer>
+  <script>
+    {% include index-warmup.js %}
+  </script>
+</body>
+</html>
