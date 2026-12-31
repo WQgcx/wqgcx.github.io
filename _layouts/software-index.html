@@ -10,6 +10,7 @@
   <style>
     {% include index-fonts.css %}
     {% include software-index.css %}
+    {% include copyright.css %}
   </style>
 </head>
 <body id="top">
@@ -41,11 +42,12 @@
   <main class="wrap" id="content" tabindex="-1">
     {{ content }}
   </main>
-  <footer class="wrap">
+  <footer class="wrap index-footer">
     <a class="home-link" href="/">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3m7-7-7 7 7 7"/></svg>
       Back to homepage
     </a>
+    {% include copyright.html %}
     <a href="#top">Back to top <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a>
   </footer>
   <script>
